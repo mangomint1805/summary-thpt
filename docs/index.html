@@ -1,0 +1,32 @@
+<!doctype html><html lang="vi"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light">
+<meta name="robots" content="noindex,nofollow">
+<title>Lớp MIX THPT · Tóm tắt & Chữa bài</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=1"><link rel="icon" type="image/png" href="icons/fav-64.png">
+<script src="lich.js?v=1"></script>
+</head><body>
+<main>
+<p class="kicker">Minto English · High School Fighter</p>
+<h1>Lớp MIX THPT</h1>
+<p class="sub">Ôn dạng bài đọc điền của đề thi tốt nghiệp THPT. Mỗi buổi có <b>bài tóm tắt</b> để ôn lại, <b>chữa bài trong sách</b> có lời giải chi tiết và link <b>bài tập về nhà</b>.</p>
+<div class="lessons" id="ls"></div>
+<div class="tip"><b>Cách học hiệu quả:</b> đọc bài tóm tắt, tự làm lại các bài trong sách rồi mới mở lời giải để so. Câu nào sai thì đọc kỹ phần loại trừ, sau đó làm bài tập về nhà nhé!</div>
+</main>
+<footer>Thầy Minto · Lớp MIX THPT</footer>
+<script>
+(function () {
+  var h = '';
+  MIX_LESSONS.forEach(function (l) {
+    var op = MIX.isOpen(l);
+    h += '<div class="card' + (op ? '' : ' lock') + '"><span class="no">Buổi ' + l.buoi + ' · ' + MIX.fmt(l) + (l.gio ? ' · ' + l.gio : '') + '</span>' +
+      '<h3>' + l.ten + '</h3><p>' + l.mo_ta + '</p>' +
+      '<div class="btns"><a class="btn" href="' + l.tom + '">📘 Tóm tắt bài học</a><a class="btn" href="' + l.chua + '">📝 Chữa bài trong sách</a>' +
+      (l.form ? '<a class="btn main" href="' + l.form + '" target="_blank" rel="noopener">✍️ Làm bài tập về nhà</a>' : '') + '</div>' +
+      (l.form ? '' : '<p class="hwnote">✍️ Bài tập về nhà: thầy gửi link Google Form trong nhóm Zalo lớp.</p>') +
+      '<span class="soon">🔒 Mở vào ' + MIX.fmt(l) + '</span></div>';
+  });
+  document.getElementById('ls').innerHTML = h;
+})();
+</script>
+</body></html>
