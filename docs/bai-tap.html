@@ -4,8 +4,8 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="color-scheme" content="light only">
 <meta name="robots" content="noindex,nofollow">
 <title>Bài tập về nhà · Lớp MIX THPT</title>
-<link rel="stylesheet" href="style.css?v=3"><link rel="icon" type="image/png" href="icons/fav-64.png">
-<script src="lich.js?v=2"></script><script src="gate.js?v=1"></script><script src="bai-tap-data.js?v=1"></script>
+<link rel="stylesheet" href="style.css?v=4"><link rel="icon" type="image/png" href="icons/fav-64.png">
+<script src="lich.js?v=3"></script><script src="gate.js?v=1"></script><script src="bai-tap-data.js?v=1"></script>
 </head><body data-nav="bt">
 <header class="top"><a href="./">Lớp MIX THPT · Bài tập về nhà</a></header>
 <main id="app"><p class="sub">Đang tải…</p></main>
@@ -69,7 +69,7 @@
       });
       h += '</div></div></section>';
     });
-    h += '<div class="bar" id="bar"><div class="dots" id="dots">' + items.map(function (it) { return '<button type="button" class="dot" data-j="' + it.id + '"></button>'; }).join('') +
+    h += '<div class="bar" id="bar"><div class="dots" id="dots">' + items.map(function (it) { return '<button type="button" class="pdot" data-j="' + it.id + '"></button>'; }).join('') +
       '</div><span class="cnt" id="cnt"></span><button type="button" class="btn main" id="nop">Nộp bài</button></div>';
     app.innerHTML = h;
     var tenEl = document.getElementById('ten'), wst = document.getElementById('wst');
@@ -94,7 +94,7 @@
     function fill(id) {
       var g = $g(id), it = items.filter(function (x) { return x.id === id; })[0], v = st[id];
       if (g) { g.querySelector('i').textContent = v ? it.o[L.indexOf(v)] : '______'; g.classList.toggle('has', !!v); }
-      var d = app.querySelector('.dot[data-j="' + id + '"]'); if (d) d.classList.toggle('on', !!v);
+      var d = app.querySelector('.pdot[data-j="' + id + '"]'); if (d) d.classList.toggle('on', !!v);
     }
     function count() { var d = items.filter(function (it) { return st[it.id]; }).length; document.getElementById('cnt').textContent = d + '/' + items.length + ' câu'; return d; }
     items.forEach(function (it) { if (st[it.id]) app.querySelectorAll('.opt[data-q="' + it.id + '"][data-v="' + st[it.id] + '"]').forEach(function (x) { x.classList.add('on'); }); fill(it.id); });
@@ -121,7 +121,7 @@
       var pm = e.target.closest('.pmin');
       if (pm) { var pn = pm.closest('.pane'); pn.classList.toggle('mini'); pm.textContent = pn.classList.contains('mini') ? 'Mở rộng' : 'Thu nhỏ'; if (cur) { var gg = $g(cur); if (gg) setTimeout(function () { inPane(gg); }, 50); } return; }
       var g = e.target.closest('.gap'); if (g) { activate(g.getAttribute('data-g'), true); return; }
-      var d = e.target.closest('.dot'); if (d) { activate(d.getAttribute('data-j'), true); return; }
+      var d = e.target.closest('.pdot'); if (d) { activate(d.getAttribute('data-j'), true); return; }
       var b = e.target.closest('.opt');
       if (b && !res) {
         var id = b.getAttribute('data-q');
@@ -149,7 +149,7 @@
         var q = $q(it.id); q.classList.add(ok ? 'right' : 'wrong');
         q.insertAdjacentHTML('beforeend', '<details class="why"' + (ok ? '' : ' open') + '><summary>' + (ok ? '✅ Đúng rồi! Xem lời giải' : '❌ Đáp án đúng: <b>' + it.a + '. ' + esc(it.o[L.indexOf(it.a)]) + '</b>') + '</summary>' + why(it.c.g) + '</details>');
         var g = $g(it.id); if (g) { g.classList.add(ok ? 'ok' : 'bad'); if (!ok) g.querySelector('i').textContent = it.o[L.indexOf(it.a)]; }
-        var d = app.querySelector('.dot[data-j="' + it.id + '"]'); if (d) d.classList.add(ok ? 'ok' : 'bad');
+        var d = app.querySelector('.pdot[data-j="' + it.id + '"]'); if (d) d.classList.add(ok ? 'ok' : 'bad');
       });
       var total = items.length, diem = Math.round(got / total * 100) / 10, old = J(key + '.kq', null), n = old ? old.n + 1 : 1;
       res = { got: got, total: total, diem: diem, n: n, best: Math.max(diem, old ? old.best : 0) };

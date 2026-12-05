@@ -3,7 +3,7 @@
 Web ôn bài cho lớp **MIX THPT offline** (High School Fighter, 66B Hoàng Diệu, T7–CN 14h30–16h) của thầy Minto.
 
 🏠 Trang chủ: https://mangomint1805.github.io/summary-thpt/
-👩‍🏫 Xem mọi bài (kể cả bài chưa tới ngày): https://mangomint1805.github.io/summary-thpt/?gv (mở 1 lần trên máy thầy)
+👩‍🏫 Xem mọi bài (kể cả bài chưa tới ngày): https://mangomint1805.github.io/summary-thpt/?gv (mở 1 lần trên máy thầy; sau đó góc dưới trái có nút “Xem như học sinh” để thấy đúng như học viên, bấm lại để về chế độ thầy)
 
 ## Mỗi buổi có
 

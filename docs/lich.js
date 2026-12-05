@@ -1,7 +1,8 @@
 /* Lịch lớp MIX THPT – sửa ở đây khi có buổi mới.
    ngay: ngày học (YYYY-MM-DD). Bài tóm tắt và chữa bài mở từ 0h ngày học.
    hw: mã bài tập về nhà trong bai-tap-data.js (làm online, chấm điểm và xem lời giải liền).
-   Mở link có ?gv một lần trên máy thầy để xem mọi bài (khóa đơn giản trên trình duyệt). */
+   Mở link có ?gv một lần trên máy thầy để xem mọi bài (khóa đơn giản trên trình duyệt).
+   Máy thầy có nút nổi góc dưới trái để chuyển sang "xem như học sinh" (thấy bài khóa đúng như học viên) và quay lại. */
 var MIX_LESSONS = [
   { buoi: 1, ngay: '2026-12-05', gio: '', ten: 'Cloze Test', mo_ta: 'Đọc tờ rơi, quảng cáo, thông báo · điền 6 chỗ trống · kỹ thuật C – E – P',
     tom: 'bai/buoi-1-cloze-test.html', chua: 'bai/buoi-1-chua-bai.html', hw: 'b1' },
@@ -12,7 +13,16 @@ var MIX = (function () {
   var gv = false;
   try {
     if (/[?&]gv(=|&|$)/.test(location.search)) localStorage.setItem('mix.gv', '1');
-    gv = localStorage.getItem('mix.gv') === '1';
+    if (/[?&]hs(=|&|$)/.test(location.search) && localStorage.getItem('mix.gv')) localStorage.setItem('mix.gv', 'hs');
+    var mode = localStorage.getItem('mix.gv');
+    gv = mode === '1';
+    // máy thầy: nút nổi để đổi qua lại "chế độ thầy" / "xem như học sinh"
+    if (mode === '1' || mode === 'hs') document.addEventListener('DOMContentLoaded', function () {
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'gv-pill' + (gv ? '' : ' hs');
+      b.innerHTML = gv ? '👩‍🏫 Chế độ thầy · <u>Xem như học sinh</u>' : '👀 Đang xem như học sinh · <u>Về chế độ thầy</u>';
+      b.onclick = function () { try { localStorage.setItem('mix.gv', gv ? 'hs' : '1'); } catch (e) {} location.replace(location.pathname + location.search.replace(/([?&])(gv|hs)(=[^&]*)?(&|$)/g, '$1').replace(/[?&]$/, '') + location.hash); };
+      document.body.appendChild(b);
+    });
   } catch (e) {}
   function openAt(l) { var p = l.ngay.split('-'); return new Date(+p[0], p[1] - 1, +p[2], 0, 0, 0); }
   function isOpen(l) { return gv || new Date() >= openAt(l); }
