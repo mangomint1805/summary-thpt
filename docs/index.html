@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
+<script>try{var d=document.documentElement,k=JSON.parse(localStorage.getItem('mt.skin')||'""');if(k==='scifi')d.setAttribute('data-theme','dark');if(k)d.setAttribute('data-skin',k)}catch(e){}</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light only">
@@ -10,7 +11,7 @@
 <link rel="icon" type="image/png" href="icons/fav-64.png">
 <script src="lich.js?v=2"></script>
 </head>
-<body>
+<body data-nav="home">
 <div class="wrap">
   <header class="hero">
     <h1>Lớp MIX THPT</h1>
@@ -47,5 +48,6 @@
   document.getElementById('path').innerHTML = h;
 })();
 </script>
+<script>window.MNAV_LABEL='THPT';window.MNAV_LINKS=[['home','','Bài học','book'],['bt','bai-tap.html','Bài tập về nhà','pen']];</script><script src="assets/ui.js?v=18" data-site="summary"></script>
 </body>
 </html>
