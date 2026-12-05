@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="vi"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="color-scheme" content="light only">
+<meta name="robots" content="noindex,nofollow">
+<title>Kết quả bài tập về nhà · Lớp MIX THPT (giáo viên)</title>
+<link rel="stylesheet" href="style.css?v=2"><link rel="icon" type="image/png" href="icons/fav-64.png">
+<script src="lich.js?v=2"></script><script src="bai-tap-data.js?v=1"></script><script src="assets/acc.js?v=10"></script>
+<style>
+main{max-width:1100px}
+.tbl{width:100%;border-collapse:collapse;background:var(--card);font-size:15px;margin:14px 0}
+.tbl th,.tbl td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.tbl th{background:var(--amber-soft);color:var(--amber-ink)}
+.tbl td.s{white-space:nowrap;font-weight:700}
+.tbl small{color:var(--dim)}
+.good{color:var(--teal)}.mid{color:#b07d00}.low{color:#c2410c}
+.accbox{max-width:420px;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:16px;margin:16px 0}
+details.att{margin:6px 0}
+</style>
+</head><body data-nav="home">
+<header class="top"><a href="./">Lớp MIX THPT · Trang giáo viên</a></header>
+<main>
+<h1>Kết quả bài tập về nhà</h1>
+<p class="sub">Đăng nhập bằng tài khoản Google của thầy để xem. Kết quả tự gửi về khi học sinh nộp bài (lấy điểm cao nhất, kèm số lần nộp).</p>
+<div id="acc" class="accbox"><span class="sub">Đang tải…</span></div>
+<div id="out"></div>
+</main>
+<script>
+(function () {
+  'use strict';
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  var out = document.getElementById('out');
+  function cls(d) { return d >= 8 ? 'good' : d >= 5 ? 'mid' : 'low'; }
+  function fmt(t) { var d = new Date(t); return ('0' + d.getDate()).slice(-2) + '/' + ('0' + (d.getMonth() + 1)).slice(-2) + ' ' + ('0' + d.getHours()).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2); }
+  function load() {
+    out.innerHTML = '<p class="sub">Đang tải kết quả…</p>';
+    window.MACC.fs().then(function (x) {
+      if (!x.user) { out.innerHTML = '<p class="sub">Thầy đăng nhập Google ở khung trên trước nhé.</p>'; return; }
+      return x.F.getDocs(x.F.collection(x.db, 'users')).then(function (snap) {
+        var rows = [];
+        snap.forEach(function (doc) {
+          var u = doc.data(), d = u.d || {}, raw = d['mt.mixhw.log']; if (!raw) return;
+          var log = []; try { log = JSON.parse(raw) || []; } catch (e) {}
+          if (!log.length) return;
+          rows.push({ name: (log[log.length - 1].ten || u.name || ''), email: u.email || log[0].email || '', g: u.name || '', log: log });
+        });
+        rows.sort(function (a, b) { return a.name.localeCompare(b.name, 'vi'); });
+        if (!rows.length) { out.innerHTML = '<p class="sub">Chưa có học sinh nào nộp bài.</p>'; return; }
+        var h = '<p class="sub">' + rows.length + ' học sinh đã nộp bài.</p><table class="tbl"><tr><th>Họ tên</th><th>Tài khoản Google</th>';
+        HW_LIST.forEach(function (hw) { h += '<th>' + esc(hw.tieuDe) + '</th>'; });
+        h += '<th>Chi tiết</th></tr>';
+        rows.forEach(function (r) {
+          h += '<tr><td><b>' + esc(r.name) + '</b></td><td><small>' + esc(r.g) + '<br>' + esc(r.email) + '</small></td>';
+          HW_LIST.forEach(function (hw) {
+            var a = r.log.filter(function (x) { return x.b === hw.id; });
+            if (!a.length) { h += '<td><small>—</small></td>'; return; }
+            var best = Math.max.apply(null, a.map(function (x) { return x.diem; }));
+            h += '<td class="s"><span class="' + cls(best) + '">' + best + '/10</span><br><small>' + a.length + ' lần · ' + fmt(a[a.length - 1].at) + '</small></td>';
+          });
+          h += '<td><details class="att"><summary>' + r.log.length + ' lần nộp</summary>' + r.log.map(function (x) {
+            return '<div><small>' + fmt(x.at) + ' · ' + esc(x.bai) + ' · <b>' + x.got + '/' + x.total + '</b>' + (x.sai ? ' · sai: ' + esc(x.sai) : '') + '</small></div>';
+          }).join('') + '</details></td></tr>';
+        });
+        out.innerHTML = h + '</table><p><button class="btn" id="re">↻ Tải lại</button></p>';
+        document.getElementById('re').onclick = load;
+      });
+    }).catch(function (e) {
+      out.innerHTML = '<p class="sub">Không đọc được kết quả (' + esc(e && e.code || e) + '). Thầy kiểm tra đã đăng nhập đúng tài khoản giáo viên chưa nhé.</p>';
+    });
+  }
+  function start() {
+    window.MACC.render(document.getElementById('acc'));
+    window.MACC.load().then(function (fb) { fb.A.onAuthStateChanged(fb.auth, function (u) { if (u) load(); else out.innerHTML = ''; }); });
+  }
+  if (window.MACC) start(); else window.addEventListener('load', start);
+})();
+</script>
+</body></html>

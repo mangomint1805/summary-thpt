@@ -9,7 +9,7 @@
 <title>Lớp MIX THPT · Tóm tắt, chữa bài & bài tập</title>
 <link rel="stylesheet" href="style.css?v=2">
 <link rel="icon" type="image/png" href="icons/fav-64.png">
-<script src="lich.js?v=2"></script>
+<script src="lich.js?v=2"></script><script src="gate.js?v=1"></script>
 </head>
 <body data-nav="home">
 <div class="wrap">
@@ -36,7 +36,7 @@
   function J(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }
   var h = '';
   MIX_LESSONS.forEach(function (l) {
-    var op = MIX.isOpen(l), r = J('mix.hw.' + l.hw + '.kq');
+    var op = MIX.isOpen(l), r = J('mt.mixhw.' + l.hw + '.kq');
     h += '<li class="stop ' + (op ? 'open' : 'locked') + '"><div class="dot" role="img" aria-label="Buổi ' + l.buoi + '"><small>Buổi</small><b>' + l.buoi + '</b></div><div class="body">' +
       '<p class="name">' + l.ten + (r ? '<span class="badge">BTVN ' + r.best + '/10</span>' : '') + '</p>' +
       '<p class="meta">' + MIX.fmt(l) + (l.gio ? ' · ' + l.gio : '') + ' · ' + l.mo_ta + '</p>' +

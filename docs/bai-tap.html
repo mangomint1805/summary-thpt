@@ -5,14 +5,14 @@
 <meta name="robots" content="noindex,nofollow">
 <title>Bài tập về nhà · Lớp MIX THPT</title>
 <link rel="stylesheet" href="style.css?v=2"><link rel="icon" type="image/png" href="icons/fav-64.png">
-<script src="lich.js?v=2"></script><script src="bai-tap-data.js?v=1"></script>
+<script src="lich.js?v=2"></script><script src="gate.js?v=1"></script><script src="bai-tap-data.js?v=1"></script>
 </head><body data-nav="bt">
 <header class="top"><a href="./">Lớp MIX THPT · Bài tập về nhà</a></header>
 <main id="app"><p class="sub">Đang tải…</p></main>
 <script>
 (function () {
   'use strict';
-  var app = document.getElementById('app'), P = 'mix.hw.', L = ['A', 'B', 'C', 'D'];
+  var app = document.getElementById('app'), P = 'mt.mixhw.', L = ['A', 'B', 'C', 'D'];
   function J(k, d) { try { var v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } }
   function S(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -49,13 +49,15 @@
       h += '<section class="part"><h2>' + esc(p.ten) + '</h2><p class="hd">' + esc(p.hd) + '</p><div class="passage">' + p.doan + '</div>';
       p.cau.forEach(function (c, ci) {
         var id = pi + '-' + ci, long = c.o.some(function (x) { return x.length > 28; });
-        items.push({ id: id, a: c.a, c: c });
+        items.push({ id: id, a: c.a, c: c, lab: 'E' + (pi + 1) + '.' + (ci + 1) });
         h += '<div class="q" data-id="' + id + '"><p class="stem">Câu ' + (ci + 1) + '</p><div class="opts' + (long ? ' long' : '') + '">';
         c.o.forEach(function (o, i) { h += '<button type="button" class="opt' + (st[id] === L[i] ? ' on' : '') + '" data-q="' + id + '" data-v="' + L[i] + '"><span class="l">' + L[i] + '.</span><span>' + esc(o) + '</span></button>'; });
         h += '</div></div>';
       });
       h += '</section>';
     });
+    var acc = J('mt.acc', {}), nm = J(P + 'ten', '') || acc.name || '';
+    h += '<div class="part"><h2>Thông tin của em</h2><p class="hd">Điền họ tên thật để thầy biết ai đã làm bài nhé.</p><div class="name"><label for="ten"><b>Họ và tên:</b></label><input id="ten" value="' + esc(nm) + '" placeholder="VD: Nguyễn Văn An" autocomplete="name"></div></div>';
     h += '<div class="bar"><button type="button" class="btn main" id="nop">Nộp bài</button><span class="cnt" id="cnt"></span></div><div id="kq"></div>';
     app.innerHTML = h;
     function count() { var d = items.filter(function (it) { return st[it.id]; }).length; document.getElementById('cnt').textContent = 'Đã làm ' + d + '/' + items.length + ' câu'; return d; }
@@ -68,20 +70,28 @@
     });
     document.getElementById('nop').onclick = function () {
       if (res) { st = {}; S(key + '.dang', st); exam(hw); window.scrollTo(0, 0); return; }
+      var tenEl = document.getElementById('ten'), ten = tenEl.value.trim().replace(/\s+/g, ' ');
+      if (ten.split(' ').length < 2) { alert('Em điền đầy đủ họ và tên trước khi nộp bài nhé!'); tenEl.focus(); return; }
+      S(P + 'ten', ten);
       var left = items.length - count();
       if (left && !confirm('Còn ' + left + ' câu chưa làm. Nộp bài luôn nhé?')) return;
-      var got = 0; app.classList.add('done');
+      var got = 0, sai = []; app.classList.add('done'); tenEl.disabled = true;
       items.forEach(function (it) {
-        var v = st[it.id], ok = v === it.a; if (ok) got++;
+        var v = st[it.id], ok = v === it.a; if (ok) got++; else sai.push(it.lab + ':' + (v || '—') + '>' + it.a);
         app.querySelectorAll('.opt[data-q="' + it.id + '"]').forEach(function (x) { var t = x.getAttribute('data-v'); if (t === it.a) x.classList.add('ok'); else if (t === v) x.classList.add('bad'); });
         app.querySelector('.q[data-id="' + it.id + '"]').insertAdjacentHTML('beforeend', '<div class="why">' + (ok ? '✅ Đúng rồi! ' : '❌ Đáp án đúng: <b>' + it.a + '</b>') + why(it.c.g) + '</div>');
       });
       var total = items.length, diem = Math.round(got / total * 100) / 10, old = J(key + '.kq', null), n = old ? old.n + 1 : 1;
       res = { got: got, total: total, diem: diem, n: n, best: Math.max(diem, old ? old.best : 0) };
       S(key + '.kq', res);
+      var log = J(P + 'log', []); log.push({ at: new Date().toISOString(), ten: ten, email: acc.email || '', b: hw.id, bai: hw.tieuDe, got: got, total: total, diem: diem, lan: n, sai: sai.join(', ') });
+      S(P + 'log', log);
       document.getElementById('nop').textContent = 'Làm lại từ đầu';
       var box = document.getElementById('kq');
-      box.innerHTML = '<div class="score"><div class="big">' + got + ' / ' + total + '</div><p>Điểm: <b>' + diem + ' / 10</b> · lần nộp thứ ' + n + '</p><p>Kéo lên xem lời giải dưới từng câu nhé! Câu sai thì đọc kỹ phần loại trừ.</p></div>';
+      box.innerHTML = '<div class="score"><div class="big">' + got + ' / ' + total + '</div><p>Điểm: <b>' + diem + ' / 10</b> · lần nộp thứ ' + n + '</p><p>Kéo lên xem lời giải dưới từng câu nhé! Câu sai thì đọc kỹ phần loại trừ.</p><p id="sent">⏳ Đang gửi kết quả cho thầy…</p></div>';
+      var sent = document.getElementById('sent');
+      if (window.MACC && J('mt.acc', null)) window.MACC.sync().then(function () { sent.textContent = '✅ Đã gửi kết quả cho thầy (' + ten + ')'; }, function () { sent.textContent = '⚠️ Chưa gửi được, kiểm tra mạng rồi mở lại trang này nhé.'; });
+      else sent.textContent = '⚠️ Em chưa đăng nhập Google nên thầy chưa nhận được kết quả.';
       box.scrollIntoView({ behavior: 'smooth', block: 'center' });
     };
   }

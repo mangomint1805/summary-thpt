@@ -21,3 +21,9 @@ Web ôn bài cho lớp **MIX THPT offline** (High School Fighter, 66B Hoàng Di�
 ## Thêm buổi mới
 
 Sửa `docs/lich.js` (`MIX_LESSONS`) thêm một dòng cho buổi mới, rồi thêm bài tập vào `docs/bai-tap-data.js`. Bài mở từ 0h ngày học. Giao diện dùng chung `style.css` với summary-new.
+
+## Đăng nhập & kết quả bài tập
+
+- Mọi trang bắt **đăng nhập Google** trước khi xem (`docs/gate.js`, dùng `assets/acc.js` — Firebase minto-english, giống summary-new).
+- Học sinh phải điền **họ tên** khi nộp bài tập về nhà. Kết quả lưu vào `mt.mixhw.log` trên máy và tự đồng bộ lên tài khoản (Firestore `users/{uid}`).
+- 👩‍🏫 Thầy xem kết quả: https://mangomint1805.github.io/thpt-english/gv.html (đăng nhập bằng tài khoản giáo viên).
