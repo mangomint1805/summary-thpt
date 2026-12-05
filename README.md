@@ -2,8 +2,8 @@
 
 Web ôn bài cho lớp **MIX THPT offline** (High School Fighter, 66B Hoàng Diệu, T7–CN 14h30–16h) của thầy Minto.
 
-🏠 Trang chủ: https://mangomint1805.github.io/thpt-english/
-👩‍🏫 Xem mọi bài (kể cả bài chưa tới ngày): https://mangomint1805.github.io/thpt-english/?gv (mở 1 lần trên máy thầy)
+🏠 Trang chủ: https://mangomint1805.github.io/summary-thpt/
+👩‍🏫 Xem mọi bài (kể cả bài chưa tới ngày): https://mangomint1805.github.io/summary-thpt/?gv (mở 1 lần trên máy thầy)
 
 ## Mỗi buổi có
 
@@ -26,4 +26,4 @@ Sửa `docs/lich.js` (`MIX_LESSONS`) thêm một dòng cho buổi mới, rồi t
 
 - Mọi trang bắt **đăng nhập Google** trước khi xem (`docs/gate.js`, dùng `assets/acc.js` — Firebase minto-english, giống summary-new).
 - Học sinh phải điền **họ tên** khi nộp bài tập về nhà. Kết quả lưu vào `mt.mixhw.log` trên máy và tự đồng bộ lên tài khoản (Firestore `users/{uid}`).
-- 👩‍🏫 Thầy xem kết quả: https://mangomint1805.github.io/thpt-english/gv.html (đăng nhập bằng tài khoản giáo viên).
+- 👩‍🏫 Thầy xem kết quả: https://mangomint1805.github.io/summary-thpt/gv.html (đăng nhập bằng tài khoản giáo viên).
