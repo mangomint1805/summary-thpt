@@ -1,32 +1,51 @@
-<!doctype html><html lang="vi"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light">
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light only">
 <meta name="robots" content="noindex,nofollow">
-<title>Lớp MIX THPT · Tóm tắt & Chữa bài</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=1"><link rel="icon" type="image/png" href="icons/fav-64.png">
-<script src="lich.js?v=1"></script>
-</head><body>
-<main>
-<p class="kicker">Minto English · High School Fighter</p>
-<h1>Lớp MIX THPT</h1>
-<p class="sub">Ôn dạng bài đọc điền của đề thi tốt nghiệp THPT. Mỗi buổi có <b>bài tóm tắt</b> để ôn lại, <b>chữa bài trong sách</b> có lời giải chi tiết và link <b>bài tập về nhà</b>.</p>
-<div class="lessons" id="ls"></div>
-<div class="tip"><b>Cách học hiệu quả:</b> đọc bài tóm tắt, tự làm lại các bài trong sách rồi mới mở lời giải để so. Câu nào sai thì đọc kỹ phần loại trừ, sau đó làm bài tập về nhà nhé!</div>
-</main>
-<footer>Thầy Minto · Lớp MIX THPT</footer>
+<title>Lớp MIX THPT · Tóm tắt, chữa bài & bài tập</title>
+<link rel="stylesheet" href="style.css?v=2">
+<link rel="icon" type="image/png" href="icons/fav-64.png">
+<script src="lich.js?v=2"></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <h1>Lớp MIX THPT</h1>
+    <p>Ôn dạng bài đọc điền của đề thi tốt nghiệp THPT. Mỗi buổi có bài tóm tắt, lời giải bài tập trong sách và bài tập về nhà làm online, chấm điểm liền. Bài mới tự mở vào ngày học.</p>
+  </header>
+
+  <h2 class="sec">Lộ trình theo buổi học</h2>
+  <ol class="path" id="path"></ol>
+
+  <section class="tips">
+    <h2>Học sao cho hiệu quả?</h2>
+    <ul>
+      <li>Đọc <b>tóm tắt bài học</b> trước để nhớ lại kỹ thuật.</li>
+      <li>Tự làm lại bài trong sách rồi mới mở <b>lời giải</b> để so.</li>
+      <li>Làm <b>bài tập về nhà</b>, câu nào sai thì đọc kỹ phần loại trừ rồi làm lại tới khi được 10 điểm nhé!</li>
+    </ul>
+  </section>
+  <footer>Thầy Minto · Lớp MIX THPT · High School Fighter</footer>
+</div>
 <script>
 (function () {
+  function J(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }
   var h = '';
   MIX_LESSONS.forEach(function (l) {
-    var op = MIX.isOpen(l);
-    h += '<div class="card' + (op ? '' : ' lock') + '"><span class="no">Buổi ' + l.buoi + ' · ' + MIX.fmt(l) + (l.gio ? ' · ' + l.gio : '') + '</span>' +
-      '<h3>' + l.ten + '</h3><p>' + l.mo_ta + '</p>' +
-      '<div class="btns"><a class="btn" href="' + l.tom + '">📘 Tóm tắt bài học</a><a class="btn" href="' + l.chua + '">📝 Chữa bài trong sách</a>' +
-      (l.form ? '<a class="btn main" href="' + l.form + '" target="_blank" rel="noopener">✍️ Làm bài tập về nhà</a>' : '') + '</div>' +
-      (l.form ? '' : '<p class="hwnote">✍️ Bài tập về nhà: thầy gửi link Google Form trong nhóm Zalo lớp.</p>') +
-      '<span class="soon">🔒 Mở vào ' + MIX.fmt(l) + '</span></div>';
+    var op = MIX.isOpen(l), r = J('mix.hw.' + l.hw + '.kq');
+    h += '<li class="stop ' + (op ? 'open' : 'locked') + '"><div class="dot" role="img" aria-label="Buổi ' + l.buoi + '"><small>Buổi</small><b>' + l.buoi + '</b></div><div class="body">' +
+      '<p class="name">' + l.ten + (r ? '<span class="badge">BTVN ' + r.best + '/10</span>' : '') + '</p>' +
+      '<p class="meta">' + MIX.fmt(l) + (l.gio ? ' · ' + l.gio : '') + ' · ' + l.mo_ta + '</p>' +
+      '<a class="go" href="' + l.tom + '"><span>📘 Tóm tắt bài học</span><i>Kỹ thuật & mẹo</i></a>' +
+      '<a class="go" href="' + l.chua + '"><span>📝 Chữa bài trong sách</span><i>Đáp án + lời giải</i></a>' +
+      '<a class="go hw" href="bai-tap.html?b=' + l.hw + '"><span>✍️ Bài tập về nhà</span><i>Làm online, chấm liền</i></a>' +
+      '<span class="soon">🔒 Mở vào ' + MIX.fmt(l) + '</span></div></li>';
   });
-  document.getElementById('ls').innerHTML = h;
+  document.getElementById('path').innerHTML = h;
 })();
 </script>
-</body></html>
+</body>
+</html>

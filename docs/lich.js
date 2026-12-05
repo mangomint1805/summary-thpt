@@ -1,12 +1,12 @@
 /* Lịch lớp MIX THPT – sửa ở đây khi có buổi mới.
    ngay: ngày học (YYYY-MM-DD). Bài tóm tắt và chữa bài mở từ 0h ngày học.
-   form: link Google Form bài tập về nhà (để trống thì trang chủ ghi "thầy gửi link trong nhóm Zalo").
+   hw: mã bài tập về nhà trong bai-tap-data.js (làm online, chấm điểm và xem lời giải liền).
    Mở link có ?gv một lần trên máy thầy để xem mọi bài (khóa đơn giản trên trình duyệt). */
 var MIX_LESSONS = [
   { buoi: 1, ngay: '2026-12-05', gio: '', ten: 'Cloze Test', mo_ta: 'Đọc tờ rơi, quảng cáo, thông báo · điền 6 chỗ trống · kỹ thuật C – E – P',
-    tom: 'bai/buoi-1-cloze-test.html', chua: 'bai/buoi-1-chua-bai.html', form: '' },
+    tom: 'bai/buoi-1-cloze-test.html', chua: 'bai/buoi-1-chua-bai.html', hw: 'b1' },
   { buoi: 2, ngay: '2026-12-06', gio: '14h30', ten: 'Text Completion', mo_ta: 'Điền cụm từ, mệnh đề, câu vào đoạn văn · kỹ thuật 3 lớp lọc',
-    tom: 'bai/buoi-2-text-completion.html', chua: 'bai/buoi-2-chua-bai.html', form: '' }
+    tom: 'bai/buoi-2-text-completion.html', chua: 'bai/buoi-2-chua-bai.html', hw: 'b2' }
 ];
 var MIX = (function () {
   var gv = false;

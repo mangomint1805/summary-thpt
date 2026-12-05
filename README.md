@@ -1,4 +1,4 @@
-# Lớp MIX THPT · Tóm tắt & Chữa bài
+# Lớp MIX THPT · Tóm tắt, chữa bài & bài tập về nhà
 
 Web ôn bài cho lớp **MIX THPT offline** (High School Fighter, 66B Hoàng Diệu, T7–CN 14h30–16h) của thầy Minto.
 
@@ -10,14 +10,14 @@ Web ôn bài cho lớp **MIX THPT offline** (High School Fighter, 66B Hoàng Di�
 | Mục | Nội dung |
 |---|---|
 | 📘 Tóm tắt bài học | Dạng bài, kiến thức kiểm tra, kỹ thuật, mẹo nhớ nhanh |
-| 📝 Chữa bài trong sách | Đáp án + lời giải: Lesson preparation, Check up, Practice (lấy từ file Key của trung tâm) |
-| ✍️ Bài tập về nhà | Link Google Form. **Phần "Let's do homework" trong sách không đưa lên web** (trùng với Google Form) |
+| 📝 Chữa bài trong sách | Đáp án + lời giải: Lesson preparation, Check up, Practice (lấy từ file Key của trung tâm; phần Homework để làm online, không đưa lời giải ra đây) |
+| ✍️ Bài tập về nhà | `bai-tap.html`: phần "Let's do homework" trong sách làm online, nộp xong chấm điểm và hiện lời giải từng câu (dữ liệu trong `docs/bai-tap-data.js`) |
 
 | Buổi | Ngày | Bài |
 |---|---|---|
 | 1 | T7 05/12/2026 | Cloze Test · kỹ thuật C – E – P |
 | 2 | CN 06/12/2026 | Text Completion · 3-Layer Elimination |
 
-## Thêm buổi mới / link Google Form
+## Thêm buổi mới
 
-Sửa `docs/lich.js` (`MIX_LESSONS`): thêm một dòng cho buổi mới; điền `form: 'https://forms.gle/...'` để hiện nút **Làm bài tập về nhà**. Bài mở từ 0h ngày học.
+Sửa `docs/lich.js` (`MIX_LESSONS`) thêm một dòng cho buổi mới, rồi thêm bài tập vào `docs/bai-tap-data.js`. Bài mở từ 0h ngày học. Giao diện dùng chung `style.css` với summary-new.
