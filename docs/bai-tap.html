@@ -4,7 +4,7 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="color-scheme" content="light only">
 <meta name="robots" content="noindex,nofollow">
 <title>Bài tập về nhà · Lớp MIX THPT</title>
-<link rel="stylesheet" href="style.css?v=2"><link rel="icon" type="image/png" href="icons/fav-64.png">
+<link rel="stylesheet" href="style.css?v=3"><link rel="icon" type="image/png" href="icons/fav-64.png">
 <script src="lich.js?v=2"></script><script src="gate.js?v=1"></script><script src="bai-tap-data.js?v=1"></script>
 </head><body data-nav="bt">
 <header class="top"><a href="./">Lớp MIX THPT · Bài tập về nhà</a></header>
@@ -43,35 +43,102 @@
     var l = lesson(hw);
     if (!MIX.isOpen(l)) { app.innerHTML = '<p class="sub"><a href="./bai-tap.html">← Tất cả bài tập</a></p><h1>🔒 Bài chưa mở</h1><p class="sub">Bài này mở vào ' + MIX.fmt(l) + '.</p>'; return; }
     document.title = hw.tieuDe + ' · Bài tập về nhà';
+    document.body.classList.add('hw-wide');
     var key = P + hw.id, st = J(key + '.dang', {}), res = null, items = [];
-    var h = '<p class="sub"><a href="./bai-tap.html">← Tất cả bài tập</a> · <a href="' + l.tom + '">📘 Xem lại tóm tắt</a></p><h1>' + esc(hw.tieuDe) + '</h1>';
+    var acc = J('mt.acc', null) || {}, nm = J(P + 'ten', '') || acc.name || '';
+    var nq = 0; hw.phan.forEach(function (p) { nq += p.cau.length; });
+    var h = '<p class="sub"><a href="./bai-tap.html">← Tất cả bài tập</a> · <a href="' + l.tom + '">📘 Xem lại tóm tắt</a></p>' +
+      '<div class="hw-head"><span class="kick">Buổi ' + hw.buoi + ' · Bài tập về nhà</span><h1>' + esc(hw.tieuDe.replace(/^Buổi \d+ · /, '')) + '</h1>' +
+      '<p class="meta">📝 ' + nq + ' câu · ' + hw.phan.length + ' đoạn văn · làm bao nhiêu lần cũng được</p></div>' +
+      '<section class="who" id="who"><div class="ava">' + (acc.photo ? '<img src="' + esc(acc.photo) + '" alt="">' : '👋') + '</div><div class="wf">' +
+      '<label for="ten">Họ và tên của em</label><input id="ten" value="' + esc(nm) + '" placeholder="VD: Nguyễn Văn An" autocomplete="name" enterkeyhint="done">' +
+      '<p class="wst" id="wst"></p></div></section><div id="kq"></div>';
     hw.phan.forEach(function (p, pi) {
-      h += '<section class="part"><h2>' + esc(p.ten) + '</h2><p class="hd">' + esc(p.hd) + '</p><div class="passage">' + p.doan + '</div>';
+      var k = 0, doan = p.doan.replace(/<b class="bl">\((\d+)\)<\/b>\s*_+/g, function (m0, n) {
+        var id = pi + '-' + (k++); return '<span class="gap" data-g="' + id + '" role="button" tabindex="0"><b>' + n + '</b><i>______</i></span>';
+      });
+      h += '<section class="part"><div class="ph"><h2>' + esc(p.ten) + '</h2><p class="hd">' + esc(p.hd) + '</p></div><div class="split">' +
+        '<div class="pane"><div class="pbar"><span>📖 Bài đọc</span><button type="button" class="pmin" aria-label="Thu nhỏ bài đọc">Thu nhỏ</button></div><div class="passage">' + doan + '</div></div><div class="qs">';
       p.cau.forEach(function (c, ci) {
-        var id = pi + '-' + ci, long = c.o.some(function (x) { return x.length > 28; });
-        items.push({ id: id, a: c.a, c: c, lab: 'E' + (pi + 1) + '.' + (ci + 1) });
-        h += '<div class="q" data-id="' + id + '"><p class="stem">Câu ' + (ci + 1) + '</p><div class="opts' + (long ? ' long' : '') + '">';
-        c.o.forEach(function (o, i) { h += '<button type="button" class="opt' + (st[id] === L[i] ? ' on' : '') + '" data-q="' + id + '" data-v="' + L[i] + '"><span class="l">' + L[i] + '.</span><span>' + esc(o) + '</span></button>'; });
+        var id = pi + '-' + ci, n = (doan.match(new RegExp('data-g="' + id + '"[^>]*><b>(\\d+)')) || [])[1] || (ci + 1);
+        var short = c.o.every(function (x) { return x.length <= 20; });
+        items.push({ id: id, a: c.a, c: c, lab: 'E' + (pi + 1) + '.' + (ci + 1), o: c.o });
+        h += '<div class="q" data-id="' + id + '"><div class="qh"><span class="qn">' + n + '</span><span class="qt">Chỗ trống (' + n + ')</span></div><div class="opts' + (short ? ' short' : '') + '">';
+        c.o.forEach(function (o, i) { h += '<button type="button" class="opt" data-q="' + id + '" data-v="' + L[i] + '"><span class="l">' + L[i] + '</span><span class="tx">' + esc(o) + '</span></button>'; });
         h += '</div></div>';
       });
-      h += '</section>';
+      h += '</div></div></section>';
     });
-    var acc = J('mt.acc', {}), nm = J(P + 'ten', '') || acc.name || '';
-    h += '<div class="part"><h2>Thông tin của em</h2><p class="hd">Điền họ tên thật để thầy biết ai đã làm bài nhé.</p><div class="name"><label for="ten"><b>Họ và tên:</b></label><input id="ten" value="' + esc(nm) + '" placeholder="VD: Nguyễn Văn An" autocomplete="name"></div></div>';
-    h += '<div class="bar"><button type="button" class="btn main" id="nop">Nộp bài</button><span class="cnt" id="cnt"></span></div><div id="kq"></div>';
+    h += '<div class="bar" id="bar"><div class="dots" id="dots">' + items.map(function (it) { return '<button type="button" class="dot" data-j="' + it.id + '"></button>'; }).join('') +
+      '</div><span class="cnt" id="cnt"></span><button type="button" class="btn main" id="nop">Nộp bài</button></div>';
     app.innerHTML = h;
-    function count() { var d = items.filter(function (it) { return st[it.id]; }).length; document.getElementById('cnt').textContent = 'Đã làm ' + d + '/' + items.length + ' câu'; return d; }
+    var tenEl = document.getElementById('ten'), wst = document.getElementById('wst');
+    function $q(id) { return app.querySelector('.q[data-id="' + id + '"]'); }
+    function $g(id) { return app.querySelector('.gap[data-g="' + id + '"]'); }
+    function phone() { return window.innerWidth <= 900; }
+    function navH() { var n = document.querySelector('.mnav'); return n ? n.getBoundingClientRect().bottom : 0; }
+    function layout() {
+      document.documentElement.style.setProperty('--navH', Math.max(0, navH()) + 'px');
+      var ml = document.querySelector('.mlinks'), fb = ml && getComputedStyle(ml).position === 'fixed' ? ml.offsetHeight : 0;
+      document.documentElement.style.setProperty('--navB', fb + 'px');
+      document.documentElement.style.setProperty('--barH', document.getElementById('bar').offsetHeight + 'px');
+    }
+    layout(); window.addEventListener('resize', layout); setTimeout(layout, 600);
+    function greet() {
+      var t = tenEl.value.trim().replace(/\s+/g, ' '), ok = t.split(' ').length >= 2;
+      document.getElementById('who').classList.toggle('ok', ok);
+      wst.innerHTML = ok ? 'Chào <b>' + esc(t.split(' ').pop()) + '</b>! Làm bài vui nha 💪' + (acc.email ? ' · <span class="g">✓ ' + esc(acc.email) + '</span>' : ' · <span class="w">chưa đăng nhập Google</span>')
+        : 'Điền <b>đầy đủ họ tên</b> để thầy biết ai làm bài nhé.';
+    }
+    tenEl.addEventListener('input', greet); greet();
+    function fill(id) {
+      var g = $g(id), it = items.filter(function (x) { return x.id === id; })[0], v = st[id];
+      if (g) { g.querySelector('i').textContent = v ? it.o[L.indexOf(v)] : '______'; g.classList.toggle('has', !!v); }
+      var d = app.querySelector('.dot[data-j="' + id + '"]'); if (d) d.classList.toggle('on', !!v);
+    }
+    function count() { var d = items.filter(function (it) { return st[it.id]; }).length; document.getElementById('cnt').textContent = d + '/' + items.length + ' câu'; return d; }
+    items.forEach(function (it) { if (st[it.id]) app.querySelectorAll('.opt[data-q="' + it.id + '"][data-v="' + st[it.id] + '"]').forEach(function (x) { x.classList.add('on'); }); fill(it.id); });
     count();
+    var cur = null;
+    function inPane(g) {
+      var pa = g.closest('.passage'); if (!pa) return;
+      var r = g.getBoundingClientRect(), pr = pa.getBoundingClientRect();
+      if (r.top < pr.top + 8 || r.bottom > pr.bottom - 8) pa.scrollTo({ top: pa.scrollTop + (r.top - pr.top) - pa.clientHeight / 3, behavior: 'smooth' });
+    }
+    function showQ(q) {
+      var top = phone() ? (q.closest('.split').querySelector('.pane').getBoundingClientRect().bottom + 10) : navH() + 14;
+      var bot = window.innerHeight - (document.getElementById('bar').offsetHeight + (parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--navB')) || 0)) - 10;
+      var r = q.getBoundingClientRect();
+      if (r.top < top || r.bottom > bot) window.scrollBy({ top: r.top - top, behavior: 'smooth' });
+    }
+    function activate(id, scrollQ) {
+      if (cur) { var a = $q(cur), b = $g(cur); if (a) a.classList.remove('act'); if (b) b.classList.remove('act'); }
+      cur = id; var q = $q(id), g = $g(id);
+      if (q) q.classList.add('act'); if (g) { g.classList.add('act'); inPane(g); }
+      if (scrollQ && q) showQ(q);
+    }
     app.addEventListener('click', function (e) {
-      var b = e.target.closest('.opt'); if (!b || res) return;
-      var id = b.getAttribute('data-q');
-      app.querySelectorAll('.opt[data-q="' + id + '"]').forEach(function (x) { x.classList.toggle('on', x === b); });
-      st[id] = b.getAttribute('data-v'); S(key + '.dang', st); count();
+      var pm = e.target.closest('.pmin');
+      if (pm) { var pn = pm.closest('.pane'); pn.classList.toggle('mini'); pm.textContent = pn.classList.contains('mini') ? 'Mở rộng' : 'Thu nhỏ'; if (cur) { var gg = $g(cur); if (gg) setTimeout(function () { inPane(gg); }, 50); } return; }
+      var g = e.target.closest('.gap'); if (g) { activate(g.getAttribute('data-g'), true); return; }
+      var d = e.target.closest('.dot'); if (d) { activate(d.getAttribute('data-j'), true); return; }
+      var b = e.target.closest('.opt');
+      if (b && !res) {
+        var id = b.getAttribute('data-q');
+        app.querySelectorAll('.opt[data-q="' + id + '"]').forEach(function (x) { x.classList.toggle('on', x === b); });
+        st[id] = b.getAttribute('data-v'); S(key + '.dang', st); fill(id); count();
+        var ix = items.map(function (x) { return x.id; }).indexOf(id), nx = items[ix + 1];
+        if (nx && nx.id.split('-')[0] === id.split('-')[0] && !st[nx.id]) setTimeout(function () { activate(nx.id, true); }, 260);
+        else activate(id, false);
+        return;
+      }
+      var qq = e.target.closest('.q'); if (qq) activate(qq.getAttribute('data-id'), false);
     });
+    app.addEventListener('keydown', function (e) { var g = e.target.closest && e.target.closest('.gap'); if (g && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); activate(g.getAttribute('data-g'), true); } });
     document.getElementById('nop').onclick = function () {
       if (res) { st = {}; S(key + '.dang', st); exam(hw); window.scrollTo(0, 0); return; }
-      var tenEl = document.getElementById('ten'), ten = tenEl.value.trim().replace(/\s+/g, ' ');
-      if (ten.split(' ').length < 2) { alert('Em điền đầy đủ họ và tên trước khi nộp bài nhé!'); tenEl.focus(); return; }
+      var ten = tenEl.value.trim().replace(/\s+/g, ' ');
+      if (ten.split(' ').length < 2) { window.scrollTo({ top: 0, behavior: 'smooth' }); document.getElementById('who').classList.add('need'); setTimeout(function () { tenEl.focus(); }, 350); return; }
       S(P + 'ten', ten);
       var left = items.length - count();
       if (left && !confirm('Còn ' + left + ' câu chưa làm. Nộp bài luôn nhé?')) return;
@@ -79,20 +146,23 @@
       items.forEach(function (it) {
         var v = st[it.id], ok = v === it.a; if (ok) got++; else sai.push(it.lab + ':' + (v || '—') + '>' + it.a);
         app.querySelectorAll('.opt[data-q="' + it.id + '"]').forEach(function (x) { var t = x.getAttribute('data-v'); if (t === it.a) x.classList.add('ok'); else if (t === v) x.classList.add('bad'); });
-        app.querySelector('.q[data-id="' + it.id + '"]').insertAdjacentHTML('beforeend', '<div class="why">' + (ok ? '✅ Đúng rồi! ' : '❌ Đáp án đúng: <b>' + it.a + '</b>') + why(it.c.g) + '</div>');
+        var q = $q(it.id); q.classList.add(ok ? 'right' : 'wrong');
+        q.insertAdjacentHTML('beforeend', '<details class="why"' + (ok ? '' : ' open') + '><summary>' + (ok ? '✅ Đúng rồi! Xem lời giải' : '❌ Đáp án đúng: <b>' + it.a + '. ' + esc(it.o[L.indexOf(it.a)]) + '</b>') + '</summary>' + why(it.c.g) + '</details>');
+        var g = $g(it.id); if (g) { g.classList.add(ok ? 'ok' : 'bad'); if (!ok) g.querySelector('i').textContent = it.o[L.indexOf(it.a)]; }
+        var d = app.querySelector('.dot[data-j="' + it.id + '"]'); if (d) d.classList.add(ok ? 'ok' : 'bad');
       });
       var total = items.length, diem = Math.round(got / total * 100) / 10, old = J(key + '.kq', null), n = old ? old.n + 1 : 1;
       res = { got: got, total: total, diem: diem, n: n, best: Math.max(diem, old ? old.best : 0) };
       S(key + '.kq', res);
       var log = J(P + 'log', []); log.push({ at: new Date().toISOString(), ten: ten, email: acc.email || '', b: hw.id, bai: hw.tieuDe, got: got, total: total, diem: diem, lan: n, sai: sai.join(', ') });
       S(P + 'log', log);
-      document.getElementById('nop').textContent = 'Làm lại từ đầu';
+      document.getElementById('nop').textContent = 'Làm lại';
       var box = document.getElementById('kq');
-      box.innerHTML = '<div class="score"><div class="big">' + got + ' / ' + total + '</div><p>Điểm: <b>' + diem + ' / 10</b> · lần nộp thứ ' + n + '</p><p>Kéo lên xem lời giải dưới từng câu nhé! Câu sai thì đọc kỹ phần loại trừ.</p><p id="sent">⏳ Đang gửi kết quả cho thầy…</p></div>';
+      box.innerHTML = '<div class="score"><div class="big">' + got + '<small> / ' + total + '</small></div><p class="d">Điểm <b>' + diem + ' / 10</b> · lần nộp thứ ' + n + '</p><p>Câu sai có viền đỏ, lời giải mở sẵn bên dưới. Trong bài đọc, chỗ trống đỏ đã được điền đáp án đúng.</p><p id="sent" class="sent">⏳ Đang gửi kết quả cho thầy…</p></div>';
       var sent = document.getElementById('sent');
       if (window.MACC && J('mt.acc', null)) window.MACC.sync().then(function () { sent.textContent = '✅ Đã gửi kết quả cho thầy (' + ten + ')'; }, function () { sent.textContent = '⚠️ Chưa gửi được, kiểm tra mạng rồi mở lại trang này nhé.'; });
       else sent.textContent = '⚠️ Em chưa đăng nhập Google nên thầy chưa nhận được kết quả.';
-      box.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      window.scrollTo({ top: box.getBoundingClientRect().top + window.scrollY - navH() - 12, behavior: 'smooth' });
     };
   }
 
