@@ -18,6 +18,11 @@
     '.sn-auth-box .mp-acc{text-align:left;margin-top:16px;border-top:1px dashed var(--line,#e2dbcd);padding-top:14px;font-size:15px}' +
     '.sn-auth-box .mp-acc .ma-g{font-size:15.5px;padding:13px}' +
     '.sn-auth-box .mp-acc .ma-t{display:none}' +
+    '.sn-auth-box .ia-t{display:block;font-size:16px;color:#c2410c;margin-bottom:4px}.sn-auth-box .ia-p{margin:0 0 6px!important;font-size:15px!important}' +
+    '.sn-auth-box .ia-s{margin:0 0 12px;padding-left:20px;font-size:15px;line-height:1.6}' +
+    '.sn-auth-box .ia-b{display:block;width:100%;box-sizing:border-box;text-align:center;margin-top:8px;font:600 15.5px/1 inherit;padding:13px;border-radius:12px;border:1.5px solid var(--amber,#a8691a);background:var(--card,#fff);color:var(--amber-ink,#6b4410);cursor:pointer;text-decoration:none}' +
+    '.sn-auth-box a.ia-b{background:var(--amber,#a8691a);color:#fff}.sn-auth-box .ia-ok{display:block;margin-top:8px;color:var(--teal,#1f8a86);font-weight:600}' +
+    '.sn-auth-box .ia-ok[hidden]{display:none}.sn-auth-box .ia-b{font-family:inherit}.sn-auth-box .ios-tip{display:block;margin-top:10px;color:var(--dim,#666e7a);font-size:13px}' +
     '.sn-auth-box .wait{color:var(--dim,#666e7a);font-size:14.5px}' +
     '.sn-auth-box .retry{margin-top:10px;font:600 14.5px/1 inherit;padding:10px 16px;border-radius:10px;border:1.5px solid var(--amber,#a8691a);background:var(--card,#fff);color:var(--amber-ink,#6b4410);cursor:pointer}';
   document.head.appendChild(css);
@@ -32,7 +37,26 @@
       document.body.appendChild(box);
     }
     var acc = box.querySelector('.mp-acc');
+    if (INAPP) { inApp(acc); return; }
     if (window.MACC) window.MACC.render(acc);
+    if (!acc.querySelector('.ios-tip') && /iPhone|iPad|iPod/.test(UA)) acc.insertAdjacentHTML('beforeend', '<small class="ios-tip">Bấm đăng nhập mà báo lỗi “missing initial state” thì em mở link này bằng <b>Safari</b> nhé.</small>');
+  }
+  // Đăng nhập Google không chạy trong trình duyệt gắn sẵn của Zalo, Messenger, Facebook…
+  var UA = navigator.userAgent || '';
+  var INAPP = /Zalo|FBAN|FBAV|FB_IAB|FBIOS|Messenger|Instagram|Line\/|TikTok|musical_ly|Snapchat|; wv\)/i.test(UA);
+  function inApp(acc) {
+    var ios = /iPhone|iPad|iPod/.test(UA), app = /Zalo/i.test(UA) ? 'Zalo' : /Messenger|FBAN|FBAV|FB_IAB|FBIOS/i.test(UA) ? 'Messenger / Facebook' : 'ứng dụng này';
+    var url = location.href.split('#')[0];
+    acc.innerHTML = '<b class="ia-t">⚠️ Em đang mở web trong ' + app + '</b>' +
+      '<p class="ia-p">Google không cho đăng nhập ở đây. Em mở web bằng <b>' + (ios ? 'Safari' : 'Chrome') + '</b> nhé:</p>' +
+      '<ol class="ia-s"><li>Bấm nút <b>⋯</b> (hoặc <b>⋮</b>) ở góc ' + (ios ? 'dưới hoặc trên' : 'trên') + ' bên phải.</li><li>Chọn <b>“Mở bằng trình duyệt”</b> / <b>“Mở trong ' + (ios ? 'Safari' : 'Chrome') + '”</b>.</li></ol>' +
+      (ios ? '' : '<a class="ia-b" href="intent://' + url.replace(/^https?:\/\//, '') + '#Intent;scheme=https;package=com.android.chrome;end">Mở bằng Chrome</a>') +
+      '<button type="button" class="ia-b ia-c">📋 Sao chép link</button><small class="ia-ok" hidden>Đã chép! Mở ' + (ios ? 'Safari' : 'Chrome') + ' rồi dán link vào ô địa chỉ.</small>';
+    acc.querySelector('.ia-c').onclick = function () {
+      var ok = function () { acc.querySelector('.ia-ok').hidden = false; };
+      if (navigator.clipboard) navigator.clipboard.writeText(url).then(ok, function () { prompt('Chép link này:', url); });
+      else prompt('Chép link này:', url);
+    };
   }
   function lock() { locked = true; root.classList.add('sn-auth'); if (document.body) draw(); else document.addEventListener('DOMContentLoaded', draw); }
   function unlock() { locked = false; root.classList.remove('sn-auth'); if (box) { box.remove(); box = null; } }
