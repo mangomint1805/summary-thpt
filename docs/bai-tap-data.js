@@ -585,5 +585,225 @@ var HW_LIST = [
     ]
    }
   ]
- }
+ },
+{
+ "id": "b3",
+ "buoi": 3,
+ "tieuDe": "Buổi 3 · Reading for Specific Details",
+ "phan": [
+  {
+   "ten": "Exercise 1 ⭐",
+   "hd": "Read the passage and circle the letter A, B, C or D to indicate the best answer to each of the following questions from 1 to 4.",
+   "doan": "<h4>Vietnamese Family Day</h4><p><b>[1]</b> Some holidays are celebrated in honor of family members like mothers or fathers. In Viet Nam, June 28th is a day for the whole family. Although Family Day is not an official national holiday, it is very popular and widely celebrated throughout the country. Its aim is to honour and spread traditional family values, and provide an opportunity for family members to get together, and also connect with their cultural roots.</p><p><b>[2]</b> Viet Nam, as a nation, prides itself on preserving its core cultural ideals, with a profound emphasis on the enduring values of family loyalty and harmony. In Vietnamese culture, the family is viewed as a unit, and children are expected to demonstrate the utmost respect to their parents. Established on June 28th, 2001 by the Deputy Prime Minister, Family Day becomes a reminder of these values.</p><p><b>[3]</b> Various cultural activities are organised in cities all across Viet Nam. This year's celebrations are themed 'Peaceful Family, Happy Society', and include sports, cooking and singing contests. The event will also feature educational seminars on family values and parenting skills, as well as workshops on financial planning and career development. Families can participate in fun games and activities such as scavenger hunts, obstacle courses, and relay races that promote teamwork and bonding. The highlight of the day will be a concert featuring popular local artists, where families can enjoy live music performances and spend quality time together. The Family Day celebration is truly an opportunity for families to connect with each other in a meaningful way.</p>",
+   "cau": [
+    {
+     "q": "According to the first paragraph, what is the main aim of Family Day in Viet Nam?",
+     "o": [
+      "To become an official national holiday.",
+      "To replace holidays that honor only mothers or fathers.",
+      "To honour and spread traditional family values.",
+      "To organize nationwide sports and singing contests."
+     ],
+     "a": "C",
+     "g": [
+      "K: main aim, Family Day (dạng Factual Detail, đã khoanh đoạn 1).",
+      "S: đoạn 1, câu cuối: “Its aim is to honour and spread traditional family values…”.",
+      "M: aim = main aim; honour and spread traditional family values khớp nguyên văn với C. A sai (bài nói Family Day is NOT an official national holiday); B không có trong bài; D là hoạt động ở đoạn 3, không phải mục đích.",
+      "VN: Mục đích chính của Ngày Gia đình là tôn vinh và lan tỏa các giá trị gia đình truyền thống."
+     ]
+    },
+    {
+     "q": "All of the following activities are mentioned as part of this year's Family Day celebrations EXCEPT ________.",
+     "o": [
+      "live music performances by popular local artists.",
+      "educational seminars on healthcare and medical skills.",
+      "fun games like scavenger hunts and obstacle courses.",
+      "workshops on financial planning and career development."
+     ],
+     "a": "B",
+     "g": [
+      "K: EXCEPT → dạng NOT mentioned: đáp án nào CÓ trong bài thì loại.",
+      "S: đoạn 3 liệt kê các hoạt động.",
+      "M: A ✓ (a concert featuring popular local artists… live music performances); C ✓ (scavenger hunts, obstacle courses); D ✓ (workshops on financial planning and career development). B: bài chỉ nói seminars on family values and parenting skills (giá trị gia đình, kỹ năng nuôi dạy con), KHÔNG phải healthcare and medical skills → chọn B.",
+      "VN: Hội thảo trong bài là về giá trị gia đình và kỹ năng làm cha mẹ, không phải về y tế."
+     ]
+    },
+    {
+     "q": "Which of the following is TRUE according to the passage?",
+     "o": [
+      "Family Day is recognized as an official national holiday in Viet Nam.",
+      "Family Day was officially established by the Prime Minister in 2001.",
+      "The highlight of Family Day is a relay race that promotes teamwork.",
+      "In Vietnamese culture, children are expected to show great respect to their parents."
+     ],
+     "a": "D",
+     "g": [
+      "K: TRUE → đối chiếu từng đáp án: official national holiday / Prime Minister 2001 / highlight / respect.",
+      "S: A → đoạn 1; B, D → đoạn 2; C → đoạn 3.",
+      "M: A sai (not an official national holiday). B sai (Deputy Prime Minister – Phó Thủ tướng, không phải Prime Minister). C sai (highlight là a concert, relay races chỉ là một trò chơi). D đúng: “children are expected to demonstrate the utmost respect to their parents” → show great respect (paraphrase).",
+      "VN: Trong văn hóa Việt Nam, con cái được mong đợi phải hết mực kính trọng cha mẹ."
+     ]
+    },
+    {
+     "q": "In which paragraph does the writer mention the specific year when Vietnamese Family Day was established?",
+     "o": [
+      "Paragraph 1",
+      "Paragraph 2",
+      "Paragraph 3",
+      "None of the above"
+     ],
+     "a": "B",
+     "g": [
+      "K: specific year, established → tìm một con số năm.",
+      "S: con số 2001 nằm ở đoạn 2: “Established on June 28th, 2001…”.",
+      "M: dạng Paragraph location – thấy từ khóa là chọn đoạn đó. Chốt B.",
+      "VN: Năm thành lập (2001) được nhắc ở đoạn 2."
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Exercise 2 ⭐⭐",
+   "hd": "Read the passage and circle the letter A, B, C or D to indicate the best answer to each of the following questions from 1 to 4.",
+   "doan": "<h4>Rules or role models?</h4><p><b>[1]</b> Throughout the years, the role of parents in children’s lives has become quite the topic of discussion. During a radio debate, giving rules and setting an example by being a role model as a parent were the two strategies that were discussed.</p><p><b>[2]</b> A key to a child’s upbringing is setting ground rules. They might provoke a sense of rebellion in the kids’ mentality, making their actions contradictory to the rules, as a result of the high adrenaline in the blood during the teenage years. Of course, this situation could be avoided by not setting rigorous principles, instead making them habits, which will lead to harmony in the household.</p><p><b>[3]</b> Making the parents a role model for the children is another example of a successful upbringing. One of the expressed opinions in the discussion was that everyone looks up to their idol. They want to be like him, so they follow his footsteps and start taking up elements of his behaviour. The success rate of this strategy really depends on the parent’s manners; as a result, both generations will try their best in being the best version of themselves.</p><p><b>[4]</b> Despite the fact that rules undoubtedly play a huge role in young people's personal development, I firmly believe that setting an example as a parent is more effective. The younger generations not just honour their parents, but both groups are encouraging themselves to grow together.</p>",
+   "cau": [
+    {
+     "q": "According to paragraph 2, how can parents avoid provoking a sense of rebellion when establishing rules?",
+     "o": [
+      "By relying on the high adrenaline present in teenagers' blood.",
+      "By avoiding rigorous principles and turning rules into habits instead.",
+      "By acting as an idol so their children can follow in their footsteps.",
+      "By setting very strict ground rules to ensure complete household harmony."
+     ],
+     "a": "B",
+     "g": [
+      "K: avoid, rebellion, rules (đoạn 2).",
+      "S: câu cuối đoạn 2: “this situation could be avoided by not setting rigorous principles, instead making them habits”.",
+      "M: B paraphrase đúng ý. A: adrenaline là NGUYÊN NHÂN gây nổi loạn, không phải cách tránh. C là chiến lược ở đoạn 3. D ngược lại (very strict ≠ not rigorous).",
+      "VN: Tránh đặt nguyên tắc quá khắt khe, thay vào đó biến chúng thành thói quen."
+     ]
+    },
+    {
+     "q": "According to paragraph 3, all of the following are true about the \"role model\" strategy EXCEPT ________.",
+     "o": [
+      "It involves children wanting to adopt elements of their idol's behavior.",
+      "It encourages both parents and children to become better versions of themselves.",
+      "It guarantees a successful upbringing regardless of the parents' actual manners.",
+      "It is based on the idea that children look up to their parents and want to be like them."
+     ],
+     "a": "C",
+     "g": [
+      "K: EXCEPT → tìm đáp án SAI / không có trong đoạn 3.",
+      "S: đoạn 3.",
+      "M: A ✓ (taking up elements of his behaviour); B ✓ (both generations… best version of themselves); D ✓ (everyone looks up to their idol… want to be like him). C sai: bài nói “The success rate of this strategy really depends on the parent’s manners” – phụ thuộc vào cách cư xử của cha mẹ, chứ không “guarantees… regardless of manners”. Bẫy tuyệt đối hóa (guarantee).",
+      "VN: Hiệu quả của cách làm gương phụ thuộc vào cách cư xử của cha mẹ."
+     ]
+    },
+    {
+     "q": "Which of the following is TRUE according to the passage?",
+     "o": [
+      "The radio debate mentioned in the first paragraph discussed three different parenting strategies.",
+      "Teenagers often rebel against ground rules because they do not have enough adrenaline in their blood.",
+      "The author believes that setting an example is a less effective strategy than establishing strict rules.",
+      "The author firmly believes that being a role model is the more effective approach to personal development."
+     ],
+     "a": "D",
+     "g": [
+      "K: three strategies / adrenaline / less effective / more effective.",
+      "S: A → đoạn 1; B → đoạn 2; C, D → đoạn 4.",
+      "M: A sai (the two strategies). B sai (high adrenaline, không phải thiếu). C ngược ý tác giả. D đúng: “I firmly believe that setting an example as a parent is more effective”.",
+      "VN: Tác giả tin chắc rằng làm gương hiệu quả hơn."
+     ]
+    },
+    {
+     "q": "In which paragraph does the writer state their final personal conclusion on which of the two parenting strategies is better?",
+     "o": [
+      "Paragraph 1",
+      "Paragraph 2",
+      "Paragraph 3",
+      "Paragraph 4"
+     ],
+     "a": "D",
+     "g": [
+      "K: personal conclusion, better → tìm “I believe / I think”.",
+      "S: “I firmly believe…” chỉ xuất hiện ở đoạn 4.",
+      "M: Chốt D.",
+      "VN: Kết luận cá nhân của tác giả nằm ở đoạn cuối (đoạn 4)."
+     ]
+    }
+   ]
+  },
+  {
+   "ten": "Exercise 3 ⭐⭐⭐",
+   "hd": "Read the passage and circle the letter A, B, C or D to indicate the best answer to each of the following questions from 1 to 4.",
+   "doan": "<h4>The generation gap</h4><p><b>[1]</b> The so-called generation gap has arguably never been wider, yet it has never been more misunderstood. Picture a family dinner at which a grandparent laments that young people are glued to screens, while a grandchild concludes the elder is irrelevant. Both retreat into their own certainties, leaving their misalignment of values, priorities, and lived experiences entirely unexamined. Commentators habitually frame this estrangement as a consequence of technological acceleration: older generations struggle to master tools that younger ones absorb instinctively, and each side interprets the other's unfamiliarity as evidence of deeper inadequacy.</p><p><b>[2]</b> Social media has transformed what was once a private tension into an intractable cultural spectacle. Viral videos pit young professionals against exasperated older voices, harvesting engagement through generational grievance. Older adults are mocked as technologically incompetent and emotionally rigid; younger generations are dismissed as entitled and incapable of sustained effort. Media features and corporate reports amplify these caricatures into boardrooms, classrooms, and policy chambers, where consequential decisions about employment, education, and social provision are made.</p><p><b>[3]</b> The term 'generation gap' entered popular discourse in the 1960s, but the practice of treating generational difference as fixed, oppositional, and insurmountable has intensified in recent decades. Employers who dismiss younger workers as entitled simultaneously overlook their own rigidity in the face of change. Researchers have documented how the burden of proof is disproportionately assigned to the young: it is consistently they who must adapt their communication styles, suppress their expectations, and perform gratitude for opportunities previous generations received without question. Performance review culture illustrates this imbalance most vividly, as assessments of 'professionalism' routinely encode the preferences of whoever holds the senior position.</p><p><b>[4]</b> Why does this matter beyond interpersonal friction? Surface-level interventions — reverse-mentoring programmes and generational awareness workshops — are adopted by HR departments eager to signal modernity while leaving underlying power hierarchies untouched. Expecting harmony between generations without fostering conditions for genuine mutual listening resembles asking two musicians to perform in unison when neither has agreed to hear the other's melody. Collaborative possibilities remain squandered, not because the divide is unbridgeable, but because addressing it seriously would require organisations to redistribute power rather than merely rebrand it. Bridging the generation gap authentically — through enforceable equity, transparent dialogue, and a genuine willingness to revise inherited assumptions — is indispensable if workplaces and families are to harness the full range of human experience across age.</p>",
+   "cau": [
+    {
+     "q": "What challenge do younger workers face in professional environments, according to paragraph 3?",
+     "o": [
+      "A systematic exclusion from senior promotional pathways regardless of demonstrated performance",
+      "A widespread tendency among peers of the same generation to undermine one another's efforts",
+      "An unequal expectation that they must be the ones to adjust their behaviour to fit existing norms",
+      "A legal framework that actively prevents them from challenging outdated professional standards"
+     ],
+     "a": "C",
+     "g": [
+      "K: younger workers, challenge (đoạn 3).",
+      "S: “the burden of proof is disproportionately assigned to the young: it is consistently they who must adapt their communication styles, suppress their expectations…”.",
+      "M: disproportionately = unequal; they who must adapt = they must be the ones to adjust → C. A (bị loại khỏi thăng tiến), B (đồng nghiệp cùng thế hệ chơi xấu nhau), D (khung pháp lý) đều không có trong bài.",
+      "VN: Người trẻ bị đòi hỏi một cách bất công rằng chính họ phải thay đổi để hợp với chuẩn mực có sẵn."
+     ]
+    },
+    {
+     "q": "According to paragraph 1, framing the generation gap purely as a consequence of technological acceleration will _____.",
+     "o": [
+      "prevent any genuine exploration of the deeper value and priority differences separating both sides",
+      "prove financially costly for families attempting to close the technological divide at home",
+      "widen the existing digital competence gap between older and younger generations significantly",
+      "inspire both older and younger generations to invest greater effort in mastering unfamiliar tools"
+     ],
+     "a": "A",
+     "g": [
+      "K: technological acceleration (đoạn 1).",
+      "S: đoạn 1: “leaving their misalignment of values, priorities, and lived experiences entirely unexamined… Commentators habitually frame this estrangement as a consequence of technological acceleration”.",
+      "M: chỉ đổ lỗi cho công nghệ → sự khác biệt về giá trị, ưu tiên bị bỏ ngỏ, không ai xem xét (unexamined) → A (prevent any genuine exploration of the deeper value and priority differences). B (tốn tiền), C (nới rộng khoảng cách kỹ năng số), D (khích lệ học công nghệ) không có trong bài.",
+      "VN: Coi khoảng cách thế hệ chỉ là chuyện công nghệ khiến người ta không thật sự tìm hiểu những khác biệt sâu hơn về giá trị và ưu tiên."
+     ]
+    },
+    {
+     "q": "What does the passage suggest about employers who dismiss younger workers as entitled?",
+     "o": [
+      "They are equally susceptible to generational bias, failing to recognise their own resistance to change.",
+      "They are products of a formal education system that never adequately prepared them for managing a multi-generational workforce.",
+      "They are largely correct in their assessments, as younger workers consistently fail to demonstrate adequate commitment to organisational goals.",
+      "They are typically overruled by HR departments that enforce strict equity policies across all generational cohorts."
+     ],
+     "a": "A",
+     "g": [
+      "K: employers, dismiss younger workers as entitled.",
+      "S: đoạn 3: “Employers who dismiss younger workers as entitled simultaneously overlook their own rigidity in the face of change.”",
+      "M: overlook their own rigidity in the face of change = failing to recognise their own resistance to change → A. B (giáo dục), D (bị HR bác bỏ) không có; C ngược ý tác giả.",
+      "VN: Những nhà tuyển dụng chê người trẻ “ảo tưởng” lại không nhận ra chính mình cũng cứng nhắc trước thay đổi."
+     ]
+    },
+    {
+     "q": "According to the passage, bridging the generation gap authentically requires all of the following EXCEPT ________.",
+     "o": [
+      "establishing enforceable equity",
+      "adopting reverse-mentoring programmes",
+      "fostering transparent dialogue",
+      "having a genuine willingness to revise inherited assumptions"
+     ],
+     "a": "B",
+     "g": [
+      "K: bridging… authentically, EXCEPT.",
+      "S: câu cuối đoạn 4: “Bridging the generation gap authentically — through enforceable equity, transparent dialogue, and a genuine willingness to revise inherited assumptions…”.",
+      "M: A, C, D đều có trong danh sách. Reverse-mentoring programmes được tác giả gọi là surface-level interventions (giải pháp bề mặt) → không phải điều kiện cần → chọn B.",
+      "VN: Chương trình “cố vấn ngược” chỉ là giải pháp hời hợt, không phải cách thu hẹp khoảng cách thế hệ thật sự."
+     ]
+    }
+   ]
+  }
+ ]
+}
 ];

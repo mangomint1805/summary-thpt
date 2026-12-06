@@ -1,6 +1,6 @@
 # Lớp MIX THPT · Tóm tắt, chữa bài & bài tập về nhà
 
-Web ôn bài cho lớp **MIX THPT offline** (High School Fighter, 66B Hoàng Diệu, T7–CN 14h30–16h) của thầy Minto.
+Web ôn bài cho lớp **MIX THPT offline** (High School Fighter, Phan Văn Trị, Gò Vấp, T7–CN 14h30–16h) của thầy Minto.
 
 🏠 Trang chủ: https://mangomint1805.github.io/summary-thpt/
 👩‍🏫 Xem mọi bài (kể cả bài chưa tới ngày): https://mangomint1805.github.io/summary-thpt/?gv (mở 1 lần trên máy thầy; sau đó góc dưới trái có nút “Xem như học sinh” để thấy đúng như học viên, bấm lại để về chế độ thầy)
@@ -13,10 +13,18 @@ Web ôn bài cho lớp **MIX THPT offline** (High School Fighter, 66B Hoàng Di�
 | 📝 Chữa bài trong sách | Đáp án + lời giải: Lesson preparation, Check up, Practice (lấy từ file Key của trung tâm; phần Homework để làm online, không đưa lời giải ra đây) |
 | ✍️ Bài tập về nhà | `bai-tap.html`: phần "Let's do homework" trong sách làm online, nộp xong chấm điểm và hiện lời giải từng câu (dữ liệu trong `docs/bai-tap-data.js`) |
 
-| Buổi | Ngày | Bài |
-|---|---|---|
-| 1 | T7 05/12/2026 | Cloze Test · kỹ thuật C – E – P |
-| 2 | CN 06/12/2026 | Text Completion · 3-Layer Elimination |
+| Buổi | Ngày | Bài | Trên web |
+|---|---|---|---|
+| 1 | T7 05/12/2026 | Cloze Test · C – E – P | ✅ đủ |
+| 2 | CN 06/12/2026 | Text Completion · 3-Layer Elimination | ✅ đủ · Diagnostic Test |
+| 3 | T7 12/12/2026 | Reading for Specific Details · S&M | ✅ đủ |
+| 4 | CN 13/12/2026 | Reading for Main Ideas · The “TOO” rule | ⏳ chỉ có lịch + form |
+| 5 | T7 19/12/2026 | Vocabulary in Context · The Puzzle | ⏳ |
+| 6 | CN 20/12/2026 | Reference Questions · Back-trace | ⏳ · Exam Practice Test 1 |
+| 7 | T7 26/12/2026 | Paraphrase · Breakdown – Match | ⏳ |
+| 8 | CN 27/12/2026 | Sentence Insertion · Cohesion Link | ⏳ · Exam Practice Test 2 |
+| 9 | T7 02/01/2027 | Inference · Logic Deduction | ⏳ |
+| 10 | CN 03/01/2027 | Kiểm tra cuối khóa | — |
 
 ## Thêm buổi mới
 

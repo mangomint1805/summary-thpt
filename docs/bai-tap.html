@@ -4,8 +4,8 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="color-scheme" content="light only">
 <meta name="robots" content="noindex,nofollow">
 <title>Bài tập về nhà · Lớp MIX THPT</title>
-<link rel="stylesheet" href="style.css?v=4"><link rel="icon" type="image/png" href="icons/fav-64.png">
-<script src="lich.js?v=3"></script><script src="gate.js?v=2"></script><script src="bai-tap-data.js?v=1"></script>
+<link rel="stylesheet" href="style.css?v=5"><link rel="icon" type="image/png" href="icons/fav-64.png">
+<script src="lich.js?v=4"></script><script src="gate.js?v=2"></script><script src="bai-tap-data.js?v=2"></script>
 </head><body data-nav="bt">
 <header class="top"><a href="./">Lớp MIX THPT · Bài tập về nhà</a></header>
 <main id="app"><p class="sub">Đang tải…</p></main>
@@ -32,7 +32,7 @@
 
   function why(g) {
     return '<ul>' + g.map(function (x) {
-      var m = x.match(/^(C|P|VN|L1|L2|L3):\s*(.*)$/), lab = { C: 'Phân loại', P: 'Chốt', VN: 'Dịch', L1: 'Lớp 1 – Cấu trúc', L2: 'Lớp 2 – Tham chiếu', L3: 'Lớp 3 – Logic' };
+      var m = x.match(/^(C|P|VN|L1|L2|L3|K|S|M):\s*(.*)$/), lab = { C: 'Phân loại', P: 'Chốt', VN: 'Dịch', L1: 'Lớp 1 – Cấu trúc', L2: 'Lớp 2 – Tham chiếu', L3: 'Lớp 3 – Logic', K: 'Keyword', S: 'Scan', M: 'Match' };
       if (m) return '<li><b>' + lab[m[1]] + ':</b> ' + esc(m[2]) + '</li>';
       var k = x.match(/^(Loại [^:]+):\s*(.*)$/);
       return k ? '<li><b>' + esc(k[1]) + ':</b> ' + esc(k[2]) + '</li>' : '<li>' + esc(x) + '</li>';
@@ -63,7 +63,7 @@
         var id = pi + '-' + ci, n = (doan.match(new RegExp('data-g="' + id + '"[^>]*><b>(\\d+)')) || [])[1] || (ci + 1);
         var short = c.o.every(function (x) { return x.length <= 20; });
         items.push({ id: id, a: c.a, c: c, lab: 'E' + (pi + 1) + '.' + (ci + 1), o: c.o });
-        h += '<div class="q" data-id="' + id + '"><div class="qh"><span class="qn">' + n + '</span><span class="qt">Chỗ trống (' + n + ')</span></div><div class="opts' + (short ? ' short' : '') + '">';
+        h += '<div class="q" data-id="' + id + '"><div class="qh"><span class="qn">' + n + '</span>' + (c.q ? '<span class="qt qs">' + esc(c.q) + '</span>' : '<span class="qt">Chỗ trống (' + n + ')</span>') + '</div><div class="opts' + (short ? ' short' : '') + '">';
         c.o.forEach(function (o, i) { h += '<button type="button" class="opt" data-q="' + id + '" data-v="' + L[i] + '"><span class="l">' + L[i] + '</span><span class="tx">' + esc(o) + '</span></button>'; });
         h += '</div></div>';
       });
