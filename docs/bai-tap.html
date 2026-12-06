@@ -60,7 +60,7 @@
       var fd = new URLSearchParams(), kv2 = J(P + 'ks', {});
       fd.append('entry.' + FM.ten, ten); fd.append('entry.' + FM.kv, 'Cơ sở Phan Văn Trị, TPHCM');
       (FM.ks || []).forEach(function (k) { fd.append('entry.' + k.e, kv2[k.e] || ''); });
-      items.forEach(function (it, i) { var q = FM.q[i]; if (q) fd.append('entry.' + q.e, q.o[st[it.id] ? L.indexOf(st[it.id]) : 0]); });
+      items.forEach(function (it, i) { var q = FM.q[i]; if (q) fd.append('entry.' + q.e, q.o[st[it.id] ? L.indexOf(st[it.id]) : Math.floor(Math.random() * q.o.length)]); });
       fd.append('pageHistory', FM.pg);
       return fetch('https://docs.google.com/forms/d/' + FM.id + '/formResponse', { method: 'POST', mode: 'no-cors', body: fd }).then(function () { S(TT, { at: new Date().toISOString() }); });
     }
