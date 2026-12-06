@@ -4,7 +4,7 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="color-scheme" content="light only">
 <meta name="robots" content="noindex,nofollow">
 <title>Bài tập về nhà · Lớp MIX THPT</title>
-<link rel="stylesheet" href="style.css?v=8"><link rel="icon" type="image/png" href="icons/fav-64.png">
+<link rel="stylesheet" href="style.css?v=9"><link rel="icon" type="image/png" href="icons/fav-64.png">
 <script src="lich.js?v=5"></script><script src="gate.js?v=2"></script><script src="bai-tap-data.js?v=4"></script><script src="forms.js?v=1"></script>
 </head><body data-nav="bt">
 <header class="top"><a href="./">Lớp MIX THPT · Bài tập về nhà</a></header>
@@ -49,7 +49,7 @@
     var FM = (window.MIX_FORMS || {})[hw.id], TT = key + '.tt', ks0 = J(P + 'ks', {});
     function ksHtml() {
       if (!FM || !FM.ks || J(TT, null)) return '';
-      var x = '<section class="who ks" id="ks"><div class="wf"><label>📋 Khảo sát đầu khóa (trung tâm cần, em điền 1 lần thôi)</label>';
+      var x = '<section class="who ks" id="ks"><div class="wf"><label>📋 Khảo sát đầu khóa</label><p class="ksn">Khảo sát nằm ngay đây nè: em trả lời ' + FM.ks.length + ' câu bên dưới (điền 1 lần thôi). Sau đó làm bài tập phía dưới rồi bấm <b>Nộp bài</b>, web gửi khảo sát cho trung tâm cùng lúc.</p>';
       FM.ks.forEach(function (k, i) { x += '<p class="ksl">' + esc(k.l) + (k.h ? ' <i>· ' + esc(k.h) + '</i>' : '') + '</p><input class="ksi" data-i="' + i + '" value="' + esc(ks0[k.e] || '') + '">'; });
       var done = J(key + '.kq', null);
       var pre = done ? '<p class="ksl" style="color:var(--teal)">✅ Em đã nộp bài này rồi. Em chỉ cần điền khảo sát bên dưới rồi bấm <b>Gửi khảo sát</b> là xong.</p>' : '';
@@ -113,6 +113,7 @@
       document.documentElement.style.setProperty('--barH', document.getElementById('bar').offsetHeight + 'px');
     }
     layout(); window.addEventListener('resize', layout); setTimeout(layout, 600);
+    if (location.hash === '#ks') setTimeout(function () { var k = document.getElementById('ks'); if (k) { k.scrollIntoView({ block: 'start', behavior: 'smooth' }); k.classList.add('need'); var f = k.querySelector('.ksi'); if (f) f.focus({ preventScroll: true }); } }, 300);
     function greet() {
       var t = tenEl.value.trim().replace(/\s+/g, ' '), ok = t.split(' ').length >= 2;
       document.getElementById('who').classList.toggle('ok', ok);
