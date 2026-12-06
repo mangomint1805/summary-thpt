@@ -51,7 +51,8 @@
       if (!FM || !FM.ks || J(TT, null)) return '';
       var x = '<section class="who ks" id="ks"><div class="wf"><label>📋 Khảo sát đầu khóa (trung tâm cần, em điền 1 lần thôi)</label>';
       FM.ks.forEach(function (k, i) { x += '<p class="ksl">' + esc(k.l) + (k.h ? ' <i>· ' + esc(k.h) + '</i>' : '') + '</p><input class="ksi" data-i="' + i + '" value="' + esc(ks0[k.e] || '') + '">'; });
-      return x + '</div></section>';
+      var pre = J(key + '.kq', null) ? '<p class="ksl" style="color:var(--teal)">✅ Em đã nộp bài này rồi, các câu em chọn vẫn được giữ nguyên. Em chỉ cần điền khảo sát, làm nốt các câu còn trống (phần chuẩn bị bài) rồi bấm Nộp bài, web sẽ gửi bài cho trung tâm.</p>' : '';
+      return x.replace('</label>', '</label>' + pre) + '</div></section>';
     }
     var nq = 0; hw.phan.forEach(function (p) { nq += p.cau.length; });
     var h = '<p class="sub"><a href="./bai-tap.html">← Tất cả bài tập</a> · <a href="' + l.tom + '">📘 Xem lại tóm tắt</a></p>' +
