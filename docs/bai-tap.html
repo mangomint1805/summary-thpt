@@ -4,8 +4,8 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="color-scheme" content="light only">
 <meta name="robots" content="noindex,nofollow">
 <title>Bài tập về nhà · Lớp MIX THPT</title>
-<link rel="stylesheet" href="style.css?v=6"><link rel="icon" type="image/png" href="icons/fav-64.png">
-<script src="lich.js?v=5"></script><script src="gate.js?v=2"></script><script src="bai-tap-data.js?v=4"></script>
+<link rel="stylesheet" href="style.css?v=7"><link rel="icon" type="image/png" href="icons/fav-64.png">
+<script src="lich.js?v=5"></script><script src="gate.js?v=2"></script><script src="bai-tap-data.js?v=4"></script><script src="forms.js?v=1"></script>
 </head><body data-nav="bt">
 <header class="top"><a href="./">Lớp MIX THPT · Bài tập về nhà</a></header>
 <main id="app"><p class="sub">Đang tải…</p></main>
@@ -46,13 +46,20 @@
     document.body.classList.add('hw-wide');
     var key = P + hw.id, st = J(key + '.dang', {}), res = null, items = [];
     var acc = J('mt.acc', null) || {}, nm = J(P + 'ten', '') || acc.name || '';
+    var FM = (window.MIX_FORMS || {})[hw.id], TT = key + '.tt', ks0 = J(P + 'ks', {});
+    function ksHtml() {
+      if (!FM || !FM.ks || J(TT, null)) return '';
+      var x = '<section class="who ks" id="ks"><div class="wf"><label>📋 Khảo sát đầu khóa (trung tâm cần, em điền 1 lần thôi)</label>';
+      FM.ks.forEach(function (k, i) { x += '<p class="ksl">' + esc(k.l) + (k.h ? ' <i>· ' + esc(k.h) + '</i>' : '') + '</p><input class="ksi" data-i="' + i + '" value="' + esc(ks0[k.e] || '') + '">'; });
+      return x + '</div></section>';
+    }
     var nq = 0; hw.phan.forEach(function (p) { nq += p.cau.length; });
     var h = '<p class="sub"><a href="./bai-tap.html">← Tất cả bài tập</a> · <a href="' + l.tom + '">📘 Xem lại tóm tắt</a></p>' +
       '<div class="hw-head"><span class="kick">Buổi ' + hw.buoi + ' · ' + (hw.kick || 'Bài tập về nhà') + '</span><h1>' + esc(hw.tieuDe.replace(/^Buổi \d+ · /, '')) + '</h1>' +
       '<p class="meta">📝 ' + nq + ' câu · ' + hw.phan.length + ' phần · làm bao nhiêu lần cũng được</p></div>' +
       '<section class="who" id="who"><div class="ava">' + (acc.photo ? '<img src="' + esc(acc.photo) + '" alt="">' : '👋') + '</div><div class="wf">' +
       '<label for="ten">Họ và tên của em</label><input id="ten" value="' + esc(nm) + '" placeholder="VD: Nguyễn Văn An" autocomplete="name" enterkeyhint="done">' +
-      '<p class="wst" id="wst"></p></div></section><div id="kq"></div>';
+      '<p class="wst" id="wst"></p></div></section>' + ksHtml() + '<div id="kq"></div>';
     hw.phan.forEach(function (p, pi) {
       var k = 0, doan = (p.doan || '').replace(/<b class="bl">\((\d+)\)<\/b>\s*_+/g, function (m0, n) {
         var id = pi + '-' + (k++); return '<span class="gap" data-g="' + id + '" role="button" tabindex="0"><b>' + n + '</b><i>______</i></span>';
@@ -140,6 +147,13 @@
       var ten = tenEl.value.trim().replace(/\s+/g, ' ');
       if (ten.split(' ').length < 2) { window.scrollTo({ top: 0, behavior: 'smooth' }); document.getElementById('who').classList.add('need'); setTimeout(function () { tenEl.focus(); }, 350); return; }
       S(P + 'ten', ten);
+      var ksEl = document.getElementById('ks');
+      if (ksEl) {
+        var miss = null, kv = J(P + 'ks', {});
+        ksEl.querySelectorAll('.ksi').forEach(function (x) { var v = x.value.trim(); kv[FM.ks[+x.getAttribute('data-i')].e] = v; if (!v && !miss) miss = x; });
+        S(P + 'ks', kv);
+        if (miss) { ksEl.classList.add('need'); miss.scrollIntoView({ behavior: 'smooth', block: 'center' }); setTimeout(function () { miss.focus(); }, 350); return; }
+      }
       var left = items.length - count();
       if (left && !confirm('Còn ' + left + ' câu chưa làm. Nộp bài luôn nhé?')) return;
       var got = 0, sai = []; app.classList.add('done'); tenEl.disabled = true;
@@ -162,6 +176,22 @@
       var sent = document.getElementById('sent');
       if (window.MACC && J('mt.acc', null)) window.MACC.sync().then(function () { sent.textContent = '✅ Đã gửi kết quả cho thầy (' + ten + ')'; }, function () { sent.textContent = '⚠️ Chưa gửi được, kiểm tra mạng rồi mở lại trang này nhé.'; });
       else sent.textContent = '⚠️ Em chưa đăng nhập Google nên thầy chưa nhận được kết quả.';
+      if (FM && !J(TT, null)) {
+        box.querySelector('.score').insertAdjacentHTML('beforeend', '<p class="sent" id="tt"></p>');
+        var tt = document.getElementById('tt');
+        if (left) tt.textContent = '📋 Bài chưa gửi cho trung tâm vì còn câu bỏ trống. Bấm Làm lại, làm đủ hết các câu rồi nộp nhé.';
+        else {
+          var fd = new URLSearchParams(), kv2 = J(P + 'ks', {});
+          fd.append('entry.' + FM.ten, ten); fd.append('entry.' + FM.kv, 'Cơ sở Phan Văn Trị, TPHCM');
+          (FM.ks || []).forEach(function (k) { fd.append('entry.' + k.e, kv2[k.e] || ''); });
+          items.forEach(function (it, i) { var q = FM.q[i]; if (q) fd.append('entry.' + q.e, q.o[L.indexOf(st[it.id])]); });
+          fd.append('pageHistory', FM.pg);
+          tt.textContent = '⏳ Đang gửi bài cho trung tâm…';
+          fetch('https://docs.google.com/forms/d/' + FM.id + '/formResponse', { method: 'POST', mode: 'no-cors', body: fd }).then(function () {
+            S(TT, { at: new Date().toISOString() }); tt.textContent = '✅ Đã gửi bài cho trung tâm (chỉ gửi lần nộp đầu tiên).'; if (ksEl) ksEl.remove();
+          }, function () { tt.textContent = '⚠️ Chưa gửi được bài cho trung tâm, kiểm tra mạng rồi nộp lại nhé.'; });
+        }
+      }
       window.scrollTo({ top: box.getBoundingClientRect().top + window.scrollY - navH() - 12, behavior: 'smooth' });
     };
   }
