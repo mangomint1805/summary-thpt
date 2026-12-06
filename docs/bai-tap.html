@@ -51,8 +51,18 @@
       if (!FM || !FM.ks || J(TT, null)) return '';
       var x = '<section class="who ks" id="ks"><div class="wf"><label>📋 Khảo sát đầu khóa (trung tâm cần, em điền 1 lần thôi)</label>';
       FM.ks.forEach(function (k, i) { x += '<p class="ksl">' + esc(k.l) + (k.h ? ' <i>· ' + esc(k.h) + '</i>' : '') + '</p><input class="ksi" data-i="' + i + '" value="' + esc(ks0[k.e] || '') + '">'; });
-      var pre = J(key + '.kq', null) ? '<p class="ksl" style="color:var(--teal)">✅ Em đã nộp bài này rồi, các câu em chọn vẫn được giữ nguyên. Em chỉ cần điền khảo sát, làm nốt các câu còn trống (phần chuẩn bị bài) rồi bấm Nộp bài, web sẽ gửi bài cho trung tâm.</p>' : '';
-      return x.replace('</label>', '</label>' + pre) + '</div></section>';
+      var done = J(key + '.kq', null);
+      var pre = done ? '<p class="ksl" style="color:var(--teal)">✅ Em đã nộp bài này rồi. Em chỉ cần điền khảo sát bên dưới rồi bấm <b>Gửi khảo sát</b> là xong.</p>' : '';
+      return x.replace('</label>', '</label>' + pre) + (done ? '<p><button type="button" class="btn main" id="ksgo">📨 Gửi khảo sát</button> <span class="sent" id="ksst"></span></p>' : '') + '</div></section>';
+    }
+    function mainLeft() { return items.filter(function (it) { return !it.prep && !st[it.id]; }).length; }
+    function sendTT(ten) {
+      var fd = new URLSearchParams(), kv2 = J(P + 'ks', {});
+      fd.append('entry.' + FM.ten, ten); fd.append('entry.' + FM.kv, 'Cơ sở Phan Văn Trị, TPHCM');
+      (FM.ks || []).forEach(function (k) { fd.append('entry.' + k.e, kv2[k.e] || ''); });
+      items.forEach(function (it, i) { var q = FM.q[i]; if (q) fd.append('entry.' + q.e, q.o[st[it.id] ? L.indexOf(st[it.id]) : 0]); });
+      fd.append('pageHistory', FM.pg);
+      return fetch('https://docs.google.com/forms/d/' + FM.id + '/formResponse', { method: 'POST', mode: 'no-cors', body: fd }).then(function () { S(TT, { at: new Date().toISOString() }); });
     }
     var nq = 0; hw.phan.forEach(function (p) { nq += p.cau.length; });
     var h = '<p class="sub"><a href="./bai-tap.html">← Tất cả bài tập</a> · <a href="' + l.tom + '">📘 Xem lại tóm tắt</a></p>' +
@@ -70,7 +80,7 @@
       p.cau.forEach(function (c, ci) {
         var id = pi + '-' + ci, n = (doan.match(new RegExp('data-g="' + id + '"[^>]*><b>(\\d+)')) || [])[1] || (ci + 1);
         var short = c.o.every(function (x) { return x.length <= 20; });
-        items.push({ id: id, a: c.a, c: c, lab: 'E' + (pi + 1) + '.' + (ci + 1), o: c.o });
+        items.push({ id: id, a: c.a, c: c, lab: 'E' + (pi + 1) + '.' + (ci + 1), o: c.o, prep: /^Chuẩn bị/.test(p.ten) });
         h += '<div class="q" data-id="' + id + '"><div class="qh"><span class="qn">' + n + '</span>' + (c.q ? '<span class="qt qs">' + esc(c.q).replace(/\n/g, '<br>') + '</span>' : '<span class="qt">Chỗ trống (' + n + ')</span>') + '</div><div class="opts' + (short ? ' short' : '') + '">';
         c.o.forEach(function (o, i) { h += '<button type="button" class="opt" data-q="' + id + '" data-v="' + L[i] + '"><span class="l">' + L[i] + '</span><span class="tx">' + esc(o) + '</span></button>'; });
         h += '</div></div>';
@@ -81,6 +91,17 @@
       '</div><span class="cnt" id="cnt"></span><button type="button" class="btn main" id="nop">Nộp bài</button></div>';
     app.innerHTML = h;
     var tenEl = document.getElementById('ten'), wst = document.getElementById('wst');
+    var ksgo = document.getElementById('ksgo');
+    if (ksgo) ksgo.onclick = function () {
+      var ksEl = document.getElementById('ks'), ksst = document.getElementById('ksst'), ten = tenEl.value.trim().replace(/\s+/g, ' '), miss = null, kv = J(P + 'ks', {});
+      if (!ten) { tenEl.focus(); ksst.textContent = 'Em điền họ tên ở ô phía trên nhé.'; return; }
+      ksEl.querySelectorAll('.ksi').forEach(function (x) { var v = x.value.trim(); kv[FM.ks[+x.getAttribute('data-i')].e] = v; if (!v && !miss) miss = x; });
+      S(P + 'ks', kv); S(P + 'ten', ten);
+      if (miss) { ksEl.classList.add('need'); miss.focus(); ksst.textContent = 'Em điền đủ các câu khảo sát nhé.'; return; }
+      if (mainLeft()) { ksst.textContent = 'Phần bài tập còn câu trống, em làm cho đủ rồi bấm Nộp bài nhé.'; return; }
+      ksgo.disabled = true; ksst.textContent = '⏳ Đang gửi…';
+      sendTT(ten).then(function () { ksEl.innerHTML = '<p class="ksl" style="color:var(--teal)">✅ Đã gửi khảo sát cho trung tâm. Cảm ơn em!</p>'; }, function () { ksgo.disabled = false; ksst.textContent = '⚠️ Chưa gửi được, kiểm tra mạng rồi bấm lại nhé.'; });
+    };
     function $q(id) { return app.querySelector('.q[data-id="' + id + '"]'); }
     function $g(id) { return app.querySelector('.gap[data-g="' + id + '"]'); }
     function phone() { return window.innerWidth <= 900; }
@@ -180,17 +201,10 @@
       if (FM && !J(TT, null)) {
         box.querySelector('.score').insertAdjacentHTML('beforeend', '<p class="sent" id="tt"></p>');
         var tt = document.getElementById('tt');
-        if (left) tt.textContent = '📋 Bài chưa gửi cho trung tâm vì còn câu bỏ trống. Bấm Làm lại, làm đủ hết các câu rồi nộp nhé.';
+        if (mainLeft()) tt.textContent = '📋 Bài chưa gửi cho trung tâm vì còn câu bỏ trống. Bấm Làm lại, làm đủ hết các câu rồi nộp nhé.';
         else {
-          var fd = new URLSearchParams(), kv2 = J(P + 'ks', {});
-          fd.append('entry.' + FM.ten, ten); fd.append('entry.' + FM.kv, 'Cơ sở Phan Văn Trị, TPHCM');
-          (FM.ks || []).forEach(function (k) { fd.append('entry.' + k.e, kv2[k.e] || ''); });
-          items.forEach(function (it, i) { var q = FM.q[i]; if (q) fd.append('entry.' + q.e, q.o[L.indexOf(st[it.id])]); });
-          fd.append('pageHistory', FM.pg);
           tt.textContent = '⏳ Đang gửi bài cho trung tâm…';
-          fetch('https://docs.google.com/forms/d/' + FM.id + '/formResponse', { method: 'POST', mode: 'no-cors', body: fd }).then(function () {
-            S(TT, { at: new Date().toISOString() }); tt.textContent = '✅ Đã gửi bài cho trung tâm (chỉ gửi lần nộp đầu tiên).'; if (ksEl) ksEl.remove();
-          }, function () { tt.textContent = '⚠️ Chưa gửi được bài cho trung tâm, kiểm tra mạng rồi nộp lại nhé.'; });
+          sendTT(ten).then(function () { tt.textContent = '✅ Đã gửi bài cho trung tâm (chỉ gửi lần nộp đầu tiên).'; if (ksEl) ksEl.remove(); }, function () { tt.textContent = '⚠️ Chưa gửi được bài cho trung tâm, kiểm tra mạng rồi nộp lại nhé.'; });
         }
       }
       window.scrollTo({ top: box.getBoundingClientRect().top + window.scrollY - navH() - 12, behavior: 'smooth' });
