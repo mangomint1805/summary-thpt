@@ -570,6 +570,45 @@ var HW_LIST = [
        "Nghỉ học vì bị sốt: because."
       ],
       "q": "He didn't go to school yesterday ________ he had a terrible fever."
+     },
+     {
+      "o": [
+       "Because of",
+       "Although",
+       "Because",
+       "Despite"
+      ],
+      "a": "D",
+      "g": [
+       "Kẹt xe ↔ vẫn đến đúng giờ, sau là cụm danh từ → Despite."
+      ],
+      "q": "________ the heavy traffic jam, I managed to arrive at the meeting on time."
+     },
+     {
+      "o": [
+       "but",
+       "so",
+       "or",
+       "because"
+      ],
+      "a": "C",
+      "g": [
+       "Hai lựa chọn (email hoặc nộp tay) → or."
+      ],
+      "q": "You can submit your assignment via email, ________ you can hand it directly to the teacher."
+     },
+     {
+      "o": [
+       "Nevertheless",
+       "Furthermore",
+       "Thus",
+       "Because"
+      ],
+      "a": "A",
+      "g": [
+       "Đề rất khó ↔ gần như cả lớp đậu → Nevertheless (tuy nhiên)."
+      ],
+      "q": "The test was incredibly difficult. ________, almost everyone in the class passed."
      }
     ]
    }
