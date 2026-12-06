@@ -26,6 +26,10 @@ Web ôn bài cho lớp **MIX THPT offline** (High School Fighter, Phan Văn Tr�
 | 9 | T7 02/01/2027 | Inference · Logic Deduction | ⏳ |
 | 10 | CN 03/01/2027 | Kiểm tra cuối khóa | — |
 
+## Chống mất gốc
+
+`docs/nen.html` + `docs/nen-data.js`: 14 bài ngữ pháp nền chép từ repo toeic (`data/nen.js`, nhóm Ngữ pháp), đã sửa phần "Vì sao cần học" cho đề THPT. Sửa nội dung bài ở toeic thì chép lại sang đây.
+
 ## Thêm buổi mới
 
 Sửa `docs/lich.js` (`MIX_LESSONS`) thêm một dòng cho buổi mới, rồi thêm bài tập vào `docs/bai-tap-data.js`. Bài mở từ 0h ngày học. Giao diện dùng chung `style.css` với summary-new.
