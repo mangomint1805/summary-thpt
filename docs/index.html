@@ -49,7 +49,7 @@
     h += '<li class="stop ' + (op ? 'open' : 'locked') + '"><div class="dot" role="img" aria-label="Buổi ' + l.buoi + '"><small>Buổi</small><b>' + l.buoi + '</b></div><div class="body">' +
       '<p class="name">' + l.ten + tag + (r ? '<span class="badge">BTVN ' + r.best + '/10</span>' : '') + '</p>' +
       '<p class="meta">' + MIX.fmt(l) + (l.gio ? ' · ' + l.gio : '') + ' · ' + l.mo_ta + '</p>' + x +
-      '<span class="soon">🔒 Mở vào ' + MIX.fmt(l) + '</span></div></li>';
+      '<span class="soon">🔒 Mở lúc 16h00, ' + MIX.fmt(l) + '</span></div></li>';
   });
   document.getElementById('path').innerHTML = h;
 })();
