@@ -5,7 +5,7 @@
 <meta name="robots" content="noindex,nofollow">
 <title>Bài tập về nhà · Lớp MIX THPT</title>
 <link rel="stylesheet" href="style.css?v=9"><link rel="icon" type="image/png" href="icons/fav-64.png">
-<script src="lich.js?v=5"></script><script src="gate.js?v=2"></script><script src="bai-tap-data.js?v=4"></script><script src="forms.js?v=1"></script>
+<script src="lich.js?v=6"></script><script src="gate.js?v=2"></script><script src="bai-tap-data.js?v=4"></script><script src="forms.js?v=1"></script>
 </head><body data-nav="bt">
 <header class="top"><a href="./">Lớp MIX THPT · Bài tập về nhà</a></header>
 <main id="app"><p class="sub">Đang tải…</p></main>
@@ -23,7 +23,7 @@
     var h = '<p class="sub"><a href="./">← Trang chủ</a></p><h1>Bài tập về nhà</h1><p class="sub">Phần <b>Let\'s do homework</b> trong sách. Chọn đáp án rồi bấm <b>Nộp bài</b> để xem điểm và lời giải từng câu.</p><div class="hw-list">';
     HW_LIST.forEach(function (hw) {
       var l = lesson(hw), op = MIX.isOpen(l), r = J(P + hw.id + '.kq', null);
-      var st = r ? 'Đã nộp ' + r.n + ' lần · lần gần nhất ' + r.got + '/' + r.total : (op ? 'Chưa làm' : '🔒 Mở vào ' + MIX.fmt(l));
+      var st = r ? 'Đã nộp ' + r.n + ' lần · lần gần nhất ' + r.got + '/' + r.total : (op ? 'Chưa làm' : '🔒 Mở lúc 16h00, ' + MIX.fmt(l));
       h += (op ? '<a class="hw-card" href="?b=' + hw.id + '">' : '<div class="hw-card lock">') + '<span class="no">' + hw.buoi + '</span><span><span class="tt">' + esc(hw.tieuDe) + '</span><div class="st">' + esc(st) + '</div></span>' +
         (r ? '<span class="badge">' + r.best + ' / 10</span>' : '') + (op ? '</a>' : '</div>');
     });

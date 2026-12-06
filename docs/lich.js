@@ -34,16 +34,17 @@ var MIX = (function () {
       document.body.appendChild(b);
     });
   } catch (e) {}
-  function openAt(l) { var p = l.ngay.split('-'); return new Date(+p[0], p[1] - 1, +p[2], 0, 0, 0); }
+  // bài mở lúc 16h (giờ Việt Nam) ngày học, sau khi tan lớp
+  function openAt(l) { var p = l.ngay.split('-'); return new Date(Date.UTC(+p[0], p[1] - 1, +p[2], 9, 0, 0)); }
   function isOpen(l) { return gv || new Date() >= openAt(l); }
-  function fmt(l) { var p = l.ngay.split('-'), d = openAt(l), t = ['Chủ nhật', 'Thứ 2', 'Thứ 3', 'Thứ 4', 'Thứ 5', 'Thứ 6', 'Thứ 7'][d.getDay()]; return t + ', ' + p[2] + '/' + p[1]; }
+  function fmt(l) { var p = l.ngay.split('-'), d = new Date(+p[0], p[1] - 1, +p[2]), t = ['Chủ nhật', 'Thứ 2', 'Thứ 3', 'Thứ 4', 'Thứ 5', 'Thứ 6', 'Thứ 7'][d.getDay()]; return t + ', ' + p[2] + '/' + p[1]; }
   function byBuoi(n) { for (var i = 0; i < MIX_LESSONS.length; i++) if (MIX_LESSONS[i].buoi === n) return MIX_LESSONS[i]; return null; }
   // chặn mở thẳng link bài chưa tới ngày
   function guard(n, home) {
     var l = byBuoi(n); if (!l || isOpen(l)) return;
     document.documentElement.style.visibility = 'hidden';
     document.addEventListener('DOMContentLoaded', function () {
-      document.querySelector('main').innerHTML = '<h1>🔒 Bài chưa mở</h1><p class="sub">Bài Buổi ' + l.buoi + ' sẽ mở vào ' + fmt(l) + '.</p><p><a class="btn" href="' + home + '">← Về trang chủ</a></p>';
+      document.querySelector('main').innerHTML = '<h1>🔒 Bài chưa mở</h1><p class="sub">Bài Buổi ' + l.buoi + ' sẽ mở lúc 16h00, ' + fmt(l) + ' (sau giờ học).</p><p><a class="btn" href="' + home + '">← Về trang chủ</a></p>';
       document.documentElement.style.visibility = '';
     });
   }
