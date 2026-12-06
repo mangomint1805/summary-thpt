@@ -1,23 +1,22 @@
 /* Lịch lớp MIX THPT – sửa ở đây khi có buổi mới.
    ngay: ngày học (YYYY-MM-DD). Bài tóm tắt và chữa bài mở từ 0h ngày học.
    hw: mã bài tập về nhà trong bai-tap-data.js (làm online, chấm điểm và xem lời giải liền).
-   tom / chua / hw bỏ trống = chưa soạn (trang chủ hiện "đang cập nhật"). form: Google Form của trung tâm. test: [tên, link] bài kiểm tra.
+   tom / chua / hw bỏ trống = chưa soạn (trang chủ hiện "đang cập nhật"). test: [tên, mã bài trong bai-tap-data.js] bài kiểm tra (chưa có mã = chỉ hiện nhãn).
    Mở link có ?gv một lần trên máy thầy để xem mọi bài (khóa đơn giản trên trình duyệt).
    Máy thầy có nút nổi góc dưới trái để chuyển sang "xem như học sinh" (thấy bài khóa đúng như học viên) và quay lại. */
 var MIX_LESSONS = [
   { buoi: 1, ngay: '2026-12-05', gio: '14h30', ten: 'Cloze Test', mo_ta: 'Đọc tờ rơi, quảng cáo, thông báo · điền 6 chỗ trống · kỹ thuật C – E – P',
-    tom: 'bai/buoi-1-cloze-test.html', chua: 'bai/buoi-1-chua-bai.html', hw: 'b1', form: 'https://forms.gle/8wSxbPSTWX1Qe1xC7' },
+    tom: 'bai/buoi-1-cloze-test.html', chua: 'bai/buoi-1-chua-bai.html', hw: 'b1' },
   { buoi: 2, ngay: '2026-12-06', gio: '14h30', ten: 'Text Completion', mo_ta: 'Điền cụm từ, mệnh đề, câu vào đoạn văn · kỹ thuật 3 lớp lọc',
-    tom: 'bai/buoi-2-text-completion.html', chua: 'bai/buoi-2-chua-bai.html', hw: 'b2', form: 'https://forms.gle/ZMj98MkKfDJFonPw5',
-    test: ['Diagnostic Test', 'https://forms.gle/8yGqc9XNFbgh7kiC7'] },
+    tom: 'bai/buoi-2-text-completion.html', chua: 'bai/buoi-2-chua-bai.html', hw: 'b2', test: ['Diagnostic Test', 'dg'] },
   { buoi: 3, ngay: '2026-12-12', gio: '14h30', ten: 'Reading for Specific Details', mo_ta: 'Đọc hiểu tìm chi tiết · kỹ thuật S&M (Scan & Match) · chủ đề Gia đình & Thế hệ',
-    tom: 'bai/buoi-3-scan-match.html', chua: 'bai/buoi-3-chua-bai.html', hw: 'b3', form: 'https://forms.gle/NyowCv6jnJaEg5HY8' },
-  { buoi: 4, ngay: '2026-12-13', gio: '14h30', ten: 'Reading for Main Ideas', mo_ta: 'Đọc hiểu tìm ý chính · kỹ thuật The “TOO” rule · chủ đề Sức khỏe', form: 'https://forms.gle/mfiRgWFVfCA3zRRd8' },
-  { buoi: 5, ngay: '2026-12-19', gio: '14h30', ten: 'Vocabulary in Context', mo_ta: 'Tìm nghĩa của từ trong ngữ cảnh · kỹ thuật The Puzzle · chủ đề Tự lập & Học tập chủ động', form: 'https://forms.gle/E6gPNcixXy7prf9h7' },
-  { buoi: 6, ngay: '2026-12-20', gio: '14h30', ten: 'Reference Questions', mo_ta: 'Đọc hiểu tìm tham chiếu · kỹ thuật Back-trace · chủ đề Bình đẳng giới', form: 'https://forms.gle/ap1NtyjMZ1KgdVii9', test: ['Exam Practice Test 1'] },
-  { buoi: 7, ngay: '2026-12-26', gio: '14h30', ten: 'Paraphrase Questions', mo_ta: 'Tìm câu diễn đạt lại đúng nhất · kỹ thuật Breakdown – Match · chủ đề Di sản & Văn hóa', form: 'https://forms.gle/Z1TYMhbHZDZCNHP4A' },
-  { buoi: 8, ngay: '2026-12-27', gio: '14h30', ten: 'Sentence Insertion', mo_ta: 'Chèn câu vào đoạn văn · kỹ thuật Cohesion Link · chủ đề Môi trường', form: 'https://forms.gle/78rUp5SmRhYCoioM6', test: ['Exam Practice Test 2'] },
-  { buoi: 9, ngay: '2027-01-02', gio: '14h30', ten: 'Inference Questions', mo_ta: 'Câu hỏi suy luận · kỹ thuật Logic Deduction · chủ đề Phát triển bền vững', form: 'https://forms.gle/QJcCPy5g2AMDZ3sb8' },
+    tom: 'bai/buoi-3-scan-match.html', chua: 'bai/buoi-3-chua-bai.html', hw: 'b3' },
+  { buoi: 4, ngay: '2026-12-13', gio: '14h30', ten: 'Reading for Main Ideas', mo_ta: 'Đọc hiểu tìm ý chính · kỹ thuật The “TOO” rule · chủ đề Sức khỏe' },
+  { buoi: 5, ngay: '2026-12-19', gio: '14h30', ten: 'Vocabulary in Context', mo_ta: 'Tìm nghĩa của từ trong ngữ cảnh · kỹ thuật The Puzzle · chủ đề Tự lập & Học tập chủ động' },
+  { buoi: 6, ngay: '2026-12-20', gio: '14h30', ten: 'Reference Questions', mo_ta: 'Đọc hiểu tìm tham chiếu · kỹ thuật Back-trace · chủ đề Bình đẳng giới', test: ['Exam Practice Test 1'] },
+  { buoi: 7, ngay: '2026-12-26', gio: '14h30', ten: 'Paraphrase Questions', mo_ta: 'Tìm câu diễn đạt lại đúng nhất · kỹ thuật Breakdown – Match · chủ đề Di sản & Văn hóa' },
+  { buoi: 8, ngay: '2026-12-27', gio: '14h30', ten: 'Sentence Insertion', mo_ta: 'Chèn câu vào đoạn văn · kỹ thuật Cohesion Link · chủ đề Môi trường', test: ['Exam Practice Test 2'] },
+  { buoi: 9, ngay: '2027-01-02', gio: '14h30', ten: 'Inference Questions', mo_ta: 'Câu hỏi suy luận · kỹ thuật Logic Deduction · chủ đề Phát triển bền vững' },
   { buoi: 10, ngay: '2027-01-03', gio: '14h30', ten: 'Kiểm tra cuối khóa', mo_ta: 'Bài thi đánh giá năng lực theo format đề thi tốt nghiệp THPT', thi: true }
 ];
 var MIX = (function () {

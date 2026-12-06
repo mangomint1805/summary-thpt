@@ -7,9 +7,9 @@
 <meta name="color-scheme" content="light only">
 <meta name="robots" content="noindex,nofollow">
 <title>Lớp MIX THPT · Tóm tắt, chữa bài & bài tập</title>
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 <link rel="icon" type="image/png" href="icons/fav-64.png">
-<script src="lich.js?v=4"></script><script src="gate.js?v=2"></script>
+<script src="lich.js?v=5"></script><script src="gate.js?v=2"></script>
 </head>
 <body data-nav="home">
 <div class="wrap">
@@ -39,9 +39,8 @@
     var op = MIX.isOpen(l), r = l.hw ? J('mt.mixhw.' + l.hw + '.kq') : null, x = '';
     if (l.tom) x += '<a class="go" href="' + l.tom + '"><span>📘 Tóm tắt bài học</span><i>Kỹ thuật & mẹo</i></a>';
     if (l.chua) x += '<a class="go" href="' + l.chua + '"><span>📝 Chữa bài trong sách</span><i>Đáp án + lời giải</i></a>';
-    if (l.hw) x += '<a class="go hw" href="bai-tap.html?b=' + l.hw + '"><span>✍️ Bài tập về nhà</span><i>Làm online, chấm liền</i></a>';
-    if (l.form) x += '<a class="go" href="' + l.form + '" target="_blank" rel="noopener"><span>📋 Form bài tập của trung tâm</span><i>Google Form</i></a>';
-    if (l.test && l.test[1]) x += '<a class="go" href="' + l.test[1] + '" target="_blank" rel="noopener"><span>🧪 ' + l.test[0] + '</span><i>Google Form</i></a>';
+    if (l.hw) x += '<a class="go hw" href="bai-tap.html?b=' + l.hw + '"><span>✍️ Bài tập về nhà</span><i>Bài về nhà + chuẩn bị bài sau</i></a>';
+    if (l.test && l.test[1]) x += '<a class="go hw" href="bai-tap.html?b=' + l.test[1] + '"><span>🧪 ' + l.test[0] + '</span><i>Làm online, chấm liền</i></a>';
     if (!l.tom && !l.thi) x += '<p class="meta">📌 Tóm tắt và lời giải buổi này thầy đang soạn, sẽ có sớm nha!</p>';
     var tag = l.thi ? '<span class="badge">Thi cuối khóa</span>' : (l.test ? '<span class="badge">' + l.test[0] + '</span>' : '');
     h += '<li class="stop ' + (op ? 'open' : 'locked') + '"><div class="dot" role="img" aria-label="Buổi ' + l.buoi + '"><small>Buổi</small><b>' + l.buoi + '</b></div><div class="body">' +

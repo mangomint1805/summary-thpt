@@ -4,15 +4,15 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="color-scheme" content="light only">
 <meta name="robots" content="noindex,nofollow">
 <title>Bài tập về nhà · Lớp MIX THPT</title>
-<link rel="stylesheet" href="style.css?v=5"><link rel="icon" type="image/png" href="icons/fav-64.png">
-<script src="lich.js?v=4"></script><script src="gate.js?v=2"></script><script src="bai-tap-data.js?v=2"></script>
+<link rel="stylesheet" href="style.css?v=6"><link rel="icon" type="image/png" href="icons/fav-64.png">
+<script src="lich.js?v=5"></script><script src="gate.js?v=2"></script><script src="bai-tap-data.js?v=3"></script>
 </head><body data-nav="bt">
 <header class="top"><a href="./">Lớp MIX THPT · Bài tập về nhà</a></header>
 <main id="app"><p class="sub">Đang tải…</p></main>
 <script>
 (function () {
   'use strict';
-  var app = document.getElementById('app'), P = 'mt.mixhw.', L = ['A', 'B', 'C', 'D'];
+  var app = document.getElementById('app'), P = 'mt.mixhw.', L = ['A', 'B', 'C', 'D', 'E'];
   function J(k, d) { try { var v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } }
   function S(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -48,22 +48,22 @@
     var acc = J('mt.acc', null) || {}, nm = J(P + 'ten', '') || acc.name || '';
     var nq = 0; hw.phan.forEach(function (p) { nq += p.cau.length; });
     var h = '<p class="sub"><a href="./bai-tap.html">← Tất cả bài tập</a> · <a href="' + l.tom + '">📘 Xem lại tóm tắt</a></p>' +
-      '<div class="hw-head"><span class="kick">Buổi ' + hw.buoi + ' · Bài tập về nhà</span><h1>' + esc(hw.tieuDe.replace(/^Buổi \d+ · /, '')) + '</h1>' +
-      '<p class="meta">📝 ' + nq + ' câu · ' + hw.phan.length + ' đoạn văn · làm bao nhiêu lần cũng được</p></div>' +
+      '<div class="hw-head"><span class="kick">Buổi ' + hw.buoi + ' · ' + (hw.kick || 'Bài tập về nhà') + '</span><h1>' + esc(hw.tieuDe.replace(/^Buổi \d+ · /, '')) + '</h1>' +
+      '<p class="meta">📝 ' + nq + ' câu · ' + hw.phan.length + ' phần · làm bao nhiêu lần cũng được</p></div>' +
       '<section class="who" id="who"><div class="ava">' + (acc.photo ? '<img src="' + esc(acc.photo) + '" alt="">' : '👋') + '</div><div class="wf">' +
       '<label for="ten">Họ và tên của em</label><input id="ten" value="' + esc(nm) + '" placeholder="VD: Nguyễn Văn An" autocomplete="name" enterkeyhint="done">' +
       '<p class="wst" id="wst"></p></div></section><div id="kq"></div>';
     hw.phan.forEach(function (p, pi) {
-      var k = 0, doan = p.doan.replace(/<b class="bl">\((\d+)\)<\/b>\s*_+/g, function (m0, n) {
+      var k = 0, doan = (p.doan || '').replace(/<b class="bl">\((\d+)\)<\/b>\s*_+/g, function (m0, n) {
         var id = pi + '-' + (k++); return '<span class="gap" data-g="' + id + '" role="button" tabindex="0"><b>' + n + '</b><i>______</i></span>';
       });
-      h += '<section class="part"><div class="ph"><h2>' + esc(p.ten) + '</h2><p class="hd">' + esc(p.hd) + '</p></div><div class="split">' +
-        '<div class="pane"><div class="pbar"><span>📖 Bài đọc</span><button type="button" class="pmin" aria-label="Thu nhỏ bài đọc">Thu nhỏ</button></div><div class="passage">' + doan + '</div></div><div class="qs">';
+      h += '<section class="part"><div class="ph"><h2>' + esc(p.ten) + '</h2><p class="hd">' + esc(p.hd) + '</p></div>' + (doan ? '<div class="split">' +
+        '<div class="pane"><div class="pbar"><span>📖 Bài đọc</span><button type="button" class="pmin" aria-label="Thu nhỏ bài đọc">Thu nhỏ</button></div><div class="passage">' + doan + '</div></div><div class="qs">' : '<div class="solo"><div class="qs">');
       p.cau.forEach(function (c, ci) {
         var id = pi + '-' + ci, n = (doan.match(new RegExp('data-g="' + id + '"[^>]*><b>(\\d+)')) || [])[1] || (ci + 1);
         var short = c.o.every(function (x) { return x.length <= 20; });
         items.push({ id: id, a: c.a, c: c, lab: 'E' + (pi + 1) + '.' + (ci + 1), o: c.o });
-        h += '<div class="q" data-id="' + id + '"><div class="qh"><span class="qn">' + n + '</span>' + (c.q ? '<span class="qt qs">' + esc(c.q) + '</span>' : '<span class="qt">Chỗ trống (' + n + ')</span>') + '</div><div class="opts' + (short ? ' short' : '') + '">';
+        h += '<div class="q" data-id="' + id + '"><div class="qh"><span class="qn">' + n + '</span>' + (c.q ? '<span class="qt qs">' + esc(c.q).replace(/\n/g, '<br>') + '</span>' : '<span class="qt">Chỗ trống (' + n + ')</span>') + '</div><div class="opts' + (short ? ' short' : '') + '">';
         c.o.forEach(function (o, i) { h += '<button type="button" class="opt" data-q="' + id + '" data-v="' + L[i] + '"><span class="l">' + L[i] + '</span><span class="tx">' + esc(o) + '</span></button>'; });
         h += '</div></div>';
       });
@@ -106,7 +106,7 @@
       if (r.top < pr.top + 8 || r.bottom > pr.bottom - 8) pa.scrollTo({ top: pa.scrollTop + (r.top - pr.top) - pa.clientHeight / 3, behavior: 'smooth' });
     }
     function showQ(q) {
-      var top = phone() ? (q.closest('.split').querySelector('.pane').getBoundingClientRect().bottom + 10) : navH() + 14;
+      var sp = q.closest('.split'), top = phone() && sp ? (sp.querySelector('.pane').getBoundingClientRect().bottom + 10) : navH() + 14;
       var bot = window.innerHeight - (document.getElementById('bar').offsetHeight + (parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--navB')) || 0)) - 10;
       var r = q.getBoundingClientRect();
       if (r.top < top || r.bottom > bot) window.scrollBy({ top: r.top - top, behavior: 'smooth' });

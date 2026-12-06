@@ -450,3 +450,4 @@ body.hw-wide main{max-width:1240px;}
 .gv-pill.hs{border-color:#c2410c;color:#c2410c;background:#fff7f2;}
 @media (max-width:760px){.gv-pill{bottom:calc(var(--navB,64px) + 76px);font-size:12.5px;}}
 .qh .qt{padding-top:4px;}
+.solo{max-width:860px;margin:0 auto;}.solo .qs{display:block;}
