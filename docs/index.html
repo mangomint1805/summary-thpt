@@ -9,7 +9,7 @@
 <title>Lớp MIX THPT · Tóm tắt, chữa bài & bài tập</title>
 <link rel="stylesheet" href="style.css?v=9">
 <link rel="icon" type="image/png" href="icons/fav-64.png">
-<script src="lich.js?v=6"></script><script src="forms.js?v=1"></script><script src="gate.js?v=2"></script>
+<script src="lich.js?v=7"></script><script src="forms.js?v=1"></script><script src="gate.js?v=2"></script>
 </head>
 <body data-nav="home">
 <div class="wrap">
@@ -48,7 +48,7 @@
     var tag = l.thi ? '<span class="badge">Thi cuối khóa</span>' : (l.test ? '<span class="badge">' + l.test[0] + '</span>' : '');
     h += '<li class="stop ' + (op ? 'open' : 'locked') + '"><div class="dot" role="img" aria-label="Buổi ' + l.buoi + '"><small>Buổi</small><b>' + l.buoi + '</b></div><div class="body">' +
       '<p class="name">' + l.ten + tag + (r ? '<span class="badge">BTVN ' + r.best + '/10</span>' : '') + '</p>' +
-      '<p class="meta">' + MIX.fmt(l) + (l.gio ? ' · ' + l.gio : '') + ' · ' + l.mo_ta + '</p>' + x +
+      '<p class="meta">' + MIX.fmt(l) + (l.gio ? ' · ' + l.gio : '') + ' · ' + l.mo_ta + '</p>' + (MIX.pages(l) ? '<p class="meta pg">' + MIX.pages(l) + '</p>' : '') + x +
       '<span class="soon">🔒 Mở lúc 16h00, ' + MIX.fmt(l) + '</span></div></li>';
   });
   document.getElementById('path').innerHTML = h;
