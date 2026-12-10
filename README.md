@@ -18,13 +18,19 @@ Web ôn bài cho lớp **MIX THPT offline** (High School Fighter, Phan Văn Tr�
 | 1 | T7 05/12/2026 | Cloze Test · C – E – P | ✅ đủ |
 | 2 | CN 06/12/2026 | Text Completion · 3-Layer Elimination | ✅ đủ · Diagnostic Test |
 | 3 | T7 12/12/2026 | Reading for Specific Details · S&M | ✅ đủ |
-| 4 | CN 13/12/2026 | Reading for Main Ideas · The “TOO” rule | ⏳ chỉ có lịch + form |
-| 5 | T7 19/12/2026 | Vocabulary in Context · The Puzzle | ⏳ |
-| 6 | CN 20/12/2026 | Reference Questions · Back-trace | ⏳ · Exam Practice Test 1 |
+| 4 | CN 13/12/2026 | Reading for Main Ideas · The “TOO” rule | ✅ đủ |
+| 5 | T7 19/12/2026 | Vocabulary in Context · The Puzzle | ✅ đủ |
+| 6 | CN 20/12/2026 | Reference Questions · Back-trace | ✅ đủ · Exam Practice Test 1 (chưa có đề) |
 | 7 | T7 26/12/2026 | Paraphrase · Breakdown – Match | ⏳ |
 | 8 | CN 27/12/2026 | Sentence Insertion · Cohesion Link | ⏳ · Exam Practice Test 2 |
 | 9 | T7 02/01/2027 | Inference · Logic Deduction | ⏳ |
 | 10 | CN 03/01/2027 | Kiểm tra cuối khóa | — |
+
+## Sổ tay kỹ thuật
+
+`docs/so-tay.html`: mỗi dạng bài một thẻ (tên kỹ thuật + 3 bước). Thẻ của buổi chưa học tự ẩn, tới ngày học mới hiện. Thêm buổi mới thì thêm một dòng vào mảng `cards` trong trang.
+
+> Đáp án bài tập về nhà Buổi 4–6 và phần chuẩn bị Buổi 5–7 do Claude tự giải (chưa có file Key của trung tâm). Có Key thì đối chiếu lại `bai-tap-data.js`.
 
 ## Chống mất gốc
 

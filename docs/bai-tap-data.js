@@ -1917,5 +1917,1724 @@ var HW_LIST = [
     ]
    }
   ]
+ },
+ {
+  "id": "b4",
+  "buoi": 4,
+  "tieuDe": "Buổi 4 · Reading for Main Ideas",
+  "phan": [
+   {
+    "ten": "Exercise 1 ⭐",
+    "hd": "Read the passage and circle the letter A, B, C or D to indicate the best answer to each of the following questions from 1 to 4.",
+    "doan": "<h4>Digital Detox</h4><p><b>[1]</b> In recent years, the concept of a 'digital detox' — a period during which an individual refrains from using electronic devices — has surged in popularity. From luxury retreats that confiscate guests' smartphones to mobile applications designed to limit screen time, the market for 'unplugging' is expanding. While the idea of resetting the brain by disconnecting from technology is appealing to many chronically connected users, researchers are now questioning whether this practice provides genuine psychological benefits or is merely a passing health trend.</p><p><b>[2]</b> To understand the phenomenon, one must first define its scope. For some, a digital detox involves complete abstention from all digital tools for a week. For others, it is more targeted, such as silencing notifications or deleting a specific social media app that consumes excessive time. The primary motivations behind these efforts are usually to break compulsive habits, reclaim focus, and redirect energy toward more productive, real-world activities. Proponents of the practice claim that it reduces stress and improves mental clarity.</p><p><b>[3]</b> To determine if digital detoxing truly works, scientific scrutiny is essential. Controlled experimental studies are needed to distinguish between the 'placebo effect' of taking a vacation and the actual benefits of removing technology. Early research suggests that while temporary disconnection can lower immediate anxiety, the effects often vanish once the individual returns to their normal routine.</p><p><b>[4]</b> Therefore, the long-term solution may not be a total detox, but rather the development of sustainable digital habits. As the debate continues, the focus is shifting from 'quitting' technology to finding a healthier balance in an increasingly digital world.</p>",
+    "cau": [
+     {
+      "q": "Which of the following is mentioned as one form of a digital detox?",
+      "o": [
+       "Attending a retreat where personal smartphones are temporarily taken away.",
+       "Participating in therapy sessions focused on reducing workplace pressure.",
+       "Replacing digital communication with handwritten letters and journals.",
+       "Avoiding all modern technology for professional and academic purposes."
+      ],
+      "a": "A",
+      "g": [
+       "K: one form, digital detox (dạng chi tiết → dùng S&M).",
+       "S: đoạn 1 “luxury retreats that confiscate guests' smartphones”.",
+       "M: confiscate = take away → A. B, C không có trong bài; D sai vì bài nói “all digital tools for a week”, không nói vì công việc/học tập.",
+       "VN: Một hình thức là đi nghỉ ở nơi thu điện thoại của khách."
+      ]
+     },
+     {
+      "q": "According to paragraph 2, which of the following is mentioned as a primary motivation for engaging in a digital detox?",
+      "o": [
+       "To regain concentration on meaningful activities",
+       "To strengthen one's online influence and visibility",
+       "To increase efficiency in professional communication",
+       "To expand participation in digital social networks"
+      ],
+      "a": "A",
+      "g": [
+       "K: primary motivation (đoạn 2).",
+       "S: “The primary motivations… break compulsive habits, reclaim focus, and redirect energy toward more productive, real-world activities.”",
+       "M: reclaim focus = regain concentration → A. B, C, D đều là dùng mạng nhiều hơn, ngược với ý “cai” công nghệ.",
+       "VN: Lấy lại sự tập trung cho những việc có ý nghĩa."
+      ]
+     },
+     {
+      "q": "Which of the following best summarizes the main idea of paragraph 3?",
+      "o": [
+       "Careful research is needed, as detox benefits may be only temporary.",
+       "Scientific studies have confirmed the long-term benefits of digital detox.",
+       "Taking a vacation reduces anxiety more effectively than avoiding technology.",
+       "The effectiveness of digital detox is proven by user testimonials."
+      ],
+      "a": "A",
+      "g": [
+       "GOLDEN SCAN: câu đầu đoạn 3 “scientific scrutiny is essential” + câu cuối “the effects often vanish”.",
+       "TOO: B Irrelevant (bài nói chưa chứng minh được lâu dài) · C Too Narrow/sai (chỉ nhắc placebo của kỳ nghỉ) · D Irrelevant (không nói lời kể người dùng).",
+       "Chốt A: cần nghiên cứu kỹ + lợi ích có thể chỉ tạm thời.",
+       "VN: Cần nghiên cứu cẩn thận vì lợi ích có thể chỉ là tạm thời."
+      ]
+     },
+     {
+      "q": "Which of the following best summarises the passage?",
+      "o": [
+       "Scientific discussions increasingly question whether digital detox practices can produce lasting psychological benefits beyond short-term relief.",
+       "Digital detox has gained widespread popularity due to strong evidence showing its effectiveness in reducing stress and improving mental well-being.",
+       "Although digital detox is widely promoted, its benefits remain uncertain, leading to a shift toward developing healthier long-term technology habits.",
+       "The rise of digital detox programs mainly reflects consumer willingness to invest in expensive retreats rather than genuine mental health concerns."
+      ],
+      "a": "C",
+      "g": [
+       "GOLDEN SCAN: Mở “surged in popularity… researchers are now questioning” · Kết “the focus is shifting… finding a healthier balance”.",
+       "TOO: A Too Narrow (chỉ có ý nghi ngờ, thiếu ý thói quen lâu dài ở đoạn 4) · B Irrelevant (bài nói chưa có bằng chứng mạnh) · D Irrelevant (không nói về tiền).",
+       "Chốt C: phổ biến + lợi ích chưa chắc + chuyển sang thói quen lâu dài = đủ cả mở, thân, kết.",
+       "VN: Detox được quảng bá rộng nhưng lợi ích chưa chắc chắn, nên người ta chuyển sang xây thói quen dùng công nghệ lành mạnh lâu dài."
+      ]
+     }
+    ]
+   },
+   {
+    "ten": "Exercise 2 ⭐⭐",
+    "hd": "Read the passage and circle the letter A, B, C or D to indicate the best answer to each of the following questions from 1 to 4.",
+    "doan": "<h4>Sucralose and Appetite</h4><p><b>[1]</b> A growing body of evidence has increasingly linked diet sodas and other no or low-calorie foods with weight gain, so much so that the World Health Organization issued an advisory in May 2023 saying not to use sugar substitutes for weight loss. 'Replacing free sugars with non-sugar sweeteners does not help people control their weight long-term,' Dr. Francesco Branca said.</p><p><b>[2]</b> Now, a new study may shed light on why consuming too much of the artificial sweetener sucralose could be counterproductive. Instead of the brain sending a signal to eat less, sucralose triggers an increase in appetite when consumed in a drink. 'Sucralose activates the area in the brain that regulates hunger, and that activation, in turn, is linked to greater ratings of hunger,' Dr. Katie Page said.</p><p><b>[3]</b> In fact, people who drank water with sucralose said their appetite increased by nearly 20% compared with drinking water with table sugar. The study only investigated the impact of sucralose and did not research other popular artificial sweeteners such as aspartame, acesulfame-K, and sodium saccharin. The authors interpreted their results carefully, yet made a strong case that 'non-caloric sweeteners, and sucralose specifically, interfere with normal appetite regulation in ways that could have adverse effects on weight control and health,' Katz said.</p><p><b>[4]</b> In addition to finding that drinks with sucralose increased the sensation of hunger by about 17%, Page and her team found increased connections to other parts of the brain responsible for controlling motivation. 'Sucralose appears to affect your decision-making skills,' Page said.</p>",
+    "cau": [
+     {
+      "q": "Which of the following is TRUE, according to the passage?",
+      "o": [
+       "Sucralose significantly reduces the sensation of hunger in individuals who consume it.",
+       "Replacing natural sugars with sucralose has been proven to promote lasting weight loss.",
+       "Natural sugars like glucose do not provide the brain with the energy it needs to function properly.",
+       "Research suggests that sucralose may stimulate brain activity linked to increased appetite."
+      ],
+      "a": "D",
+      "g": [
+       "K: TRUE → so từng đáp án: reduces hunger / lasting weight loss / glucose / brain activity.",
+       "S: đoạn 2 “Sucralose activates the area in the brain that regulates hunger… greater ratings of hunger”.",
+       "M: D khớp (activates = stimulate). A ngược (tăng cơn đói) · B ngược đoạn 1 (does not help… long-term) · C không có trong bài.",
+       "VN: Nghiên cứu cho thấy sucralose có thể kích thích vùng não gây thèm ăn."
+      ]
+     },
+     {
+      "q": "In which paragraph does the author explain how sucralose affects the brain region that regulates hunger?",
+      "o": [
+       "Paragraph 3",
+       "Paragraph 2",
+       "Paragraph 4",
+       "Paragraph 1"
+      ],
+      "a": "B",
+      "g": [
+       "K: brain region that regulates hunger.",
+       "S: “activates the area in the brain that regulates hunger” nằm ở đoạn 2.",
+       "M: Đoạn 2 → chọn B (đáp án B = Paragraph 2, cẩn thận thứ tự đáp án bị đảo).",
+       "VN: Đoạn 2 giải thích sucralose tác động lên vùng não điều khiển cơn đói."
+      ]
+     },
+     {
+      "q": "In which paragraph does the writer mention a limitation in the scope of the new research?",
+      "o": [
+       "Paragraph 1",
+       "Paragraph 2",
+       "Paragraph 3",
+       "Paragraph 4"
+      ],
+      "a": "C",
+      "g": [
+       "K: limitation, scope (giới hạn phạm vi nghiên cứu).",
+       "S: đoạn 3 “The study only investigated the impact of sucralose and did not research other… sweeteners”.",
+       "M: only… did not research = giới hạn phạm vi → đoạn 3 → C.",
+       "VN: Đoạn 3 nói nghiên cứu chỉ xét sucralose, chưa xét các chất ngọt khác."
+      ]
+     },
+     {
+      "q": "What does the passage mainly discuss?",
+      "o": [
+       "The global popularity of diet sodas and non-sugar sweeteners.",
+       "Recommendations from the World Health Organization on weight control.",
+       "The negative impact of sucralose on appetite regulation and weight loss.",
+       "Differences in brain activation between consuming real sugar and artificial sweeteners."
+      ],
+      "a": "C",
+      "g": [
+       "GOLDEN SCAN: đoạn 1 chất tạo ngọt không giúp giảm cân · đoạn 2–4 sucralose làm tăng cảm giác đói.",
+       "TOO: A Irrelevant (không bàn độ phổ biến) · B Too Narrow (chỉ đoạn 1) · D Too Narrow (một chi tiết so sánh ở đoạn 3).",
+       "Chốt C: bao trùm cả bài.",
+       "VN: Tác hại của sucralose đối với việc điều hòa cơn đói và giảm cân."
+      ]
+     }
+    ]
+   },
+   {
+    "ten": "Exercise 3 ⭐⭐⭐",
+    "hd": "Read the passage and circle the letter A, B, C or D to indicate the best answer to each of the following questions from 1 to 4.",
+    "doan": "<h4>Is the News Good for Us?</h4><p><b>[1]</b> Keeping up with what is happening in the world is generally seen as an essential part of being a well-informed and educated citizen. Watching, listening to or reading the news can satisfy our curiosity, make us think, help us make choices and even avoid danger. However, people are increasingly wondering if staying up to date with what is going on is good for us.</p><p><b>[2]</b> The frequency, speed and way we access news has completely changed over the past few decades. Whereas previously most newspapers were published daily and TV and radio news broadcasts were limited, now we are constantly bombarded with news from all sides, we have 24-hour news channels.</p><p><b>[3]</b> The content of news reports is almost always negative. Throughout history, our survival has depended on noticing threats and avoiding danger, so the human brain is hard-wired to seek out information that is frightening or alarming. It is about humans paying more attention to negative things because that kept us alive in the past and this is reflected in the news we consume. In addition, because people now use smartphones to record events live, the news we see has become far more graphic and shocking.</p><p><b>[4]</b> Recent studies have shown that our news habits have disadvantages for our physical and emotional health. In one survey, over 50 percent of Americans reported that the news caused them stress and anxiety, often causing tiredness or poor sleep. Research by psychology expert Graham Davey has also proved that watching terrible or sad news on TV can worsen people's moods and make them worry more about their own lives. Exposure to this ever-increasing bad news can take a toll on our positivity and affect our health.</p><p><b>[5]</b> While it is true that staying aware and informed is not a bad thing, we should not forget that we have a choice, not only about how much news we consume, but equally importantly about the kind of news we want to see.</p>",
+    "cau": [
+     {
+      "q": "Which of the following best summarizes paragraph 3?",
+      "o": [
+       "The news focuses mostly on positive events, which helps people feel better.",
+       "Humans tend to pay more attention to negative news because it has helped us survive in the past.",
+       "News reports today are less shocking and more focused on personal stories.",
+       "The news today is about entertaining content rather than alarming or frightening events."
+      ],
+      "a": "B",
+      "g": [
+       "GOLDEN SCAN: câu chủ đề đoạn 3 “almost always negative” + “paying more attention to negative things because that kept us alive in the past”.",
+       "TOO: A, D trái bài (bài nói tin tiêu cực) · C trái bài (far more graphic and shocking).",
+       "Chốt B.",
+       "VN: Con người chú ý tin xấu nhiều hơn vì điều đó từng giúp ta sống sót."
+      ]
+     },
+     {
+      "q": "Which of the following is NOT mentioned as one of the effects that news can have on humans according to recent studies?",
+      "o": [
+       "worry",
+       "tiredness",
+       "anger",
+       "poor sleep"
+      ],
+      "a": "C",
+      "g": [
+       "K: NOT mentioned, effects (đoạn 4).",
+       "S: “stress and anxiety, often causing tiredness or poor sleep… make them worry more”.",
+       "M: A, B, D đều có. Anger (tức giận) không có → C.",
+       "VN: Tức giận không được nhắc tới."
+      ]
+     },
+     {
+      "q": "Which of the following best summarizes the passage?",
+      "o": [
+       "People are generally unaffected by the news, and it has no significant impact on their emotional or physical well-being.",
+       "Watching the news can harm our well-being, and it's better to stop watching it altogether to protect our health.",
+       "Negative news contributes to stress and anxiety, but the problem lies in how it's presented, not the news itself.",
+       "Staying informed is important, but excessive negative news can harm our health, so we must choose carefully."
+      ],
+      "a": "D",
+      "g": [
+       "GOLDEN SCAN: Mở “essential part of being well-informed… However…” · Kết “we have a choice… how much… what kind”.",
+       "TOO: A trái bài · B Irrelevant (bài không bảo bỏ hẳn, từ cực đoan “altogether”) · C Too Narrow/sai ý (bài không nói lỗi nằm ở cách trình bày).",
+       "Chốt D: đủ cả 3 ý mở – thân – kết.",
+       "VN: Cập nhật tin tức là cần, nhưng quá nhiều tin xấu có hại nên phải biết chọn lọc."
+      ]
+     },
+     {
+      "q": "Which of the following is TRUE according to the passage?",
+      "o": [
+       "Watching negative news regularly has no real impact on people's mental or physical health.",
+       "We can control both the amount and type of news we consume, which helps reduce its harmful effects.",
+       "The news today focuses mainly on positive stories that make people feel less stressed and more relaxed.",
+       "News consumption has decreased because many people no longer find it relevant or interesting to keep up with."
+      ],
+      "a": "B",
+      "g": [
+       "K: TRUE.",
+       "S: đoạn 5 “we have a choice, not only about how much news we consume, but… about the kind of news”.",
+       "M: B khớp (how much = amount, kind = type). A, C trái bài · D không có (bài nói ta bị “bombarded” tin tức).",
+       "VN: Ta có thể chọn xem bao nhiêu tin và loại tin nào."
+      ]
+     }
+    ]
+   },
+   {
+    "ten": "Chuẩn bị Buổi 5 · Activity 1",
+    "hd": "Choose the word(s) OPPOSITE in meaning to the underlined word in each sentence (từ in nghiêng ghi trong ngoặc).",
+    "doan": "",
+    "cau": [
+     {
+      "q": "The new financial aid package is intended to alleviate (giảm bớt) the financial burden on low-income households.",
+      "o": [
+       "ease",
+       "intensify",
+       "postpone",
+       "lessen"
+      ],
+      "a": "B",
+      "g": [
+       "alleviate = làm nhẹ bớt ↔ intensify = làm tăng thêm. A, D là đồng nghĩa."
+      ]
+     },
+     {
+      "q": "Wearing a helmet is compulsory (bắt buộc) for all motorcyclists under the new traffic regulations.",
+      "o": [
+       "obligatory",
+       "temporary",
+       "mandatory",
+       "optional"
+      ],
+      "a": "D",
+      "g": [
+       "compulsory = bắt buộc ↔ optional = không bắt buộc. A, C đồng nghĩa."
+      ]
+     },
+     {
+      "q": "Fresh drinking water remains scarce (khan hiếm) in many remote areas, especially during the dry season.",
+      "o": [
+       "abundant",
+       "limited",
+       "expensive",
+       "insufficient"
+      ],
+      "a": "A",
+      "g": [
+       "scarce = khan hiếm ↔ abundant = dồi dào. B, D đồng nghĩa."
+      ]
+     },
+     {
+      "q": "The company has introduced several policies to retain (giữ chân) its most talented employees and reduce staff turnover.",
+      "o": [
+       "preserve",
+       "recruit",
+       "dismiss",
+       "keep"
+      ],
+      "a": "C",
+      "g": [
+       "retain = giữ lại ↔ dismiss = sa thải. A, D đồng nghĩa."
+      ]
+     },
+     {
+      "q": "The organization is committed to maintaining a transparent (minh bạch) recruitment process to ensure fairness for all applicants.",
+      "o": [
+       "clear",
+       "opaque",
+       "open",
+       "competitive"
+      ],
+      "a": "B",
+      "g": [
+       "transparent = minh bạch ↔ opaque = mập mờ, không rõ ràng."
+      ]
+     }
+    ]
+   },
+   {
+    "ten": "Chuẩn bị Buổi 5 · Activity 2",
+    "hd": "Mark the letter A, B, C, or D to indicate the part that needs correction in each sentence.",
+    "doan": "",
+    "cau": [
+     {
+      "q": "To succeed in this company, you need to make the initiative and propose new ideas to your mentor.",
+      "o": [
+       "succeed",
+       "make",
+       "new ideas",
+       "mentor"
+      ],
+      "a": "B",
+      "g": [
+       "Sửa: make → take (take the initiative: chủ động)."
+      ]
+     },
+     {
+      "q": "Good leaders always take accountability for their team's mistakes instead of blaming others for a temporary setbacks.",
+      "o": [
+       "take accountability for",
+       "mistakes",
+       "blaming",
+       "setbacks"
+      ],
+      "a": "D",
+      "g": [
+       "Sửa: setbacks → setback (sau “a” là danh từ số ít)."
+      ]
+     },
+     {
+      "q": "It is necessary to grant autonomous to employees so that they can work more productively and develop their competence.",
+      "o": [
+       "grant autonomous",
+       "can work",
+       "productively",
+       "competence"
+      ],
+      "a": "A",
+      "g": [
+       "Sửa: autonomous (tính từ) → autonomy (danh từ): grant autonomy to sb = trao quyền tự chủ."
+      ]
+     },
+     {
+      "q": "We have to meet a strict deadline, so please concentrate on your work and overcome your procrastinate.",
+      "o": [
+       "meet",
+       "concentrate",
+       "overcome",
+       "procrastinate"
+      ],
+      "a": "D",
+      "g": [
+       "Sửa: procrastinate (động từ) → procrastination (danh từ, sau tính từ sở hữu “your”)."
+      ]
+     },
+     {
+      "q": "His high level of adapt allows him to fit into any new working environment easily.",
+      "o": [
+       "adapt",
+       "fit into",
+       "working",
+       "easily"
+      ],
+      "a": "A",
+      "g": [
+       "Sửa: adapt → adaptability (level of + danh từ: mức độ thích nghi)."
+      ]
+     }
+    ]
+   },
+   {
+    "ten": "Chuẩn bị Buổi 5 · Activity 3",
+    "hd": "Choose the sentence that best expresses the meaning of the original sentence.",
+    "doan": "",
+    "cau": [
+     {
+      "q": "The problem we are facing will not last forever and will not stop our progress.",
+      "o": [
+       "We have to take accountability for our progress.",
+       "This is just a temporary setback.",
+       "We are meeting a strict deadline.",
+       "This problem will help us achieve mastery."
+      ],
+      "a": "B",
+      "g": [
+       "not last forever = temporary · problem = setback → B."
+      ]
+     },
+     {
+      "q": "The manager allowed the team members to make their own decisions.",
+      "o": [
+       "The manager took the initiative for the team members.",
+       "The manager granted autonomy to the team members.",
+       "The manager prioritized daily tasks for the team members.",
+       "The manager enforced strict discipline on the team members."
+      ],
+      "a": "B",
+      "g": [
+       "make their own decisions = autonomy (quyền tự quyết) → B."
+      ]
+     },
+     {
+      "q": "She always delays doing her tasks until the last minute, but she needs to stop this habit.",
+      "o": [
+       "She needs to overcome procrastination.",
+       "She needs to grant autonomy.",
+       "She needs to achieve mastery.",
+       "She needs to take the initiative."
+      ],
+      "a": "A",
+      "g": [
+       "delay until the last minute = procrastination; stop = overcome → A."
+      ]
+     },
+     {
+      "q": "It is essential for you to decide which of your daily tasks are the most important.",
+      "o": [
+       "You must overcome procrastination immediately.",
+       "You must develop your competence.",
+       "You must prioritize daily tasks.",
+       "You must meet a strict deadline."
+      ],
+      "a": "C",
+      "g": [
+       "decide which tasks are the most important = prioritize → C."
+      ]
+     },
+     {
+      "q": "He accepted full responsibility for the failure of the marketing campaign.",
+      "o": [
+       "He took accountability for the failure of the marketing campaign.",
+       "He achieved mastery in the marketing campaign.",
+       "He demonstrated adaptability in the marketing campaign.",
+       "He made a temporary setback in the marketing campaign."
+      ],
+      "a": "A",
+      "g": [
+       "accept responsibility = take accountability → A."
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b5",
+  "buoi": 5,
+  "tieuDe": "Buổi 5 · Vocabulary in Context",
+  "phan": [
+   {
+    "ten": "Exercise 1 ⭐",
+    "hd": "Read the passage and circle the letter A, B, C or D to indicate the best answer to each of the following questions from 1 to 6.",
+    "doan": "<h4>Freelancing</h4><p><b>[1]</b> Freelancing has emerged as a popular career choice, allowing individuals to take the reins of their professional journeys while balancing personal aspirations. For many, it serves as an escape from the rigidity of the conventional 9-to-5 routine, granting them the autonomy to define their work-life balance and explore their potential on their own terms. The flexibility associated with freelancing is perhaps its most attractive feature.</p><p><b>[2]</b> Freelancers must manage their own finances, negotiate contracts, and market their skills effectively to attract clients. They also have the liberty to select clients and projects that align with their interests and professional goals. However, handling all aspects of business on one's own can feel daunting.</p><p><b>[3]</b> Despite its advantages, freelancing can be unpredictable and challenging. Freelancers face challenges like irregular income, self-management, and lack of benefits, despite the career's flexibility. Freelancing demands careful financial planning and self-discipline due to irregular income and the absence of traditional benefits.</p><p><b>[4]</b> In recent years, freelancing has become more accessible thanks to the rise of remote work and online platforms. Websites like Upwork, Fiverr, and Toptal connect freelancers with clients worldwide, creating diverse opportunities in fields ranging from graphic design to software development. While freelancing requires resilience and adaptability, it offers unparalleled freedom to build a career tailored to individual strengths and passions. For many, the risks are outweighed by the rewards - a flexible, fulfilling, and self-directed professional life that empowers them to achieve their goals.</p>",
+    "cau": [
+     {
+      "q": "The phrase \"take the reins of\" in paragraph 1 could be best replaced by ________.",
+      "o": [
+       "accept the terms of",
+       "struggle with",
+       "lose control of",
+       "take control of"
+      ],
+      "a": "D",
+      "g": [
+       "POSITION: “take the reins of their professional journeys”.",
+       "CLUES: câu sau nói “autonomy to define… on their own terms” (tự quyết) → tích cực, nắm quyền.",
+       "FIT: take control of their professional journeys hợp lý nhất. C trái nghĩa; A, B không hợp.",
+       "VN: take the reins of = nắm quyền điều khiển, làm chủ."
+      ]
+     },
+     {
+      "q": "The word \"daunting\" in paragraph 2 is OPPOSITE in meaning to ________.",
+      "o": [
+       "overwhelming",
+       "thoughtful",
+       "encouraging",
+       "stressful"
+      ],
+      "a": "C",
+      "g": [
+       "POSITION: “However, handling all aspects of business on one's own can feel daunting.”",
+       "CLUES: “However” đối lập với tự do chọn khách ở câu trước + phải tự lo mọi việc → daunting mang nghĩa tiêu cực (làm nản lòng).",
+       "FIT (trái nghĩa): encouraging (khích lệ). A, D đồng nghĩa; B không liên quan.",
+       "VN: daunting = làm nản, đáng sợ ↔ encouraging."
+      ]
+     },
+     {
+      "q": "According to the passage, which of the following is NOT true about freelancing?",
+      "o": [
+       "Freelancers are guaranteed a steady income and secure job opportunities in their careers.",
+       "Freelancers have to manage both their professional and financial responsibilities on their own.",
+       "Online platforms have made it easier for freelancers to find clients around the world.",
+       "It allows many individuals to avoid the rigidity of the 9-to-5 work routine."
+      ],
+      "a": "A",
+      "g": [
+       "K: NOT true → tìm câu trái bài.",
+       "S: đoạn 3 “irregular income… lack of benefits”.",
+       "M: A ngược bài (guaranteed steady income ≠ irregular income) → chọn A. B (đoạn 2), C (đoạn 4), D (đoạn 1) đều đúng.",
+       "VN: Freelancer KHÔNG được đảm bảo thu nhập ổn định."
+      ]
+     },
+     {
+      "q": "Which of the following best summarises paragraph 3?",
+      "o": [
+       "Freelancers succeed mainly through their adaptability and resourcefulness, even without the benefits of traditional employment.",
+       "Despite its flexibility, freelancing brings unstable income and no benefits, so it requires careful planning and self-discipline.",
+       "Irregular income is the biggest problem freelancers face, as it prevents them from enjoying their flexible schedules.",
+       "Both the advantages and disadvantages of freelancing depend on the individual's ability to manage unpredictability."
+      ],
+      "a": "B",
+      "g": [
+       "GOLDEN SCAN: “Despite its advantages, freelancing can be unpredictable and challenging… demands careful financial planning and self-discipline”.",
+       "TOO: A Irrelevant (đoạn 3 nói khó khăn, không nói thành công) · C Too Narrow + “biggest” · D Irrelevant.",
+       "Chốt B.",
+       "VN: Dù linh hoạt, freelance có thu nhập bấp bênh, không phúc lợi nên cần kế hoạch và kỷ luật."
+      ]
+     },
+     {
+      "q": "Which of the following is TRUE according to the passage?",
+      "o": [
+       "Freelancers often struggle to find work and rely heavily on a single client for long-term job stability.",
+       "Because their earnings are unstable and they lack standard job benefits, freelancers need to plan their money carefully and stay disciplined.",
+       "Freelancing is an easy and low-risk career choice that offers immediate high income with minimal effort.",
+       "The most significant downside of freelancing is the inability to work on projects that match personal goals and interests."
+      ],
+      "a": "B",
+      "g": [
+       "K: TRUE.",
+       "S: đoạn 3 câu cuối “demands careful financial planning and self-discipline due to irregular income and the absence of traditional benefits”.",
+       "M: B paraphrase sát. A không có · C trái bài (unpredictable and challenging) · D trái đoạn 2 (liberty to select clients and projects).",
+       "VN: Thu nhập bấp bênh, thiếu phúc lợi nên phải quản lý tiền cẩn thận."
+      ]
+     },
+     {
+      "q": "Which of the following best summarises the passage?",
+      "o": [
+       "Freelancing provides opportunities for creativity and flexibility, but freelancers can overcome financial instability easily and take on multiple roles at the same time.",
+       "Freelancing combines the benefits of autonomy and self-direction with challenges like financial instability and lack of job security.",
+       "With available platforms, freelancing has become accessible, offering opportunities for personal and professional growth.",
+       "Freelancers are guaranteed full-time job benefits, including paid vacation and health insurance."
+      ],
+      "a": "B",
+      "g": [
+       "GOLDEN SCAN: đoạn 1–2 lợi ích (tự chủ, linh hoạt) · đoạn 3 khó khăn · đoạn 4 rủi ro < phần thưởng.",
+       "TOO: A sai (“easily”) · C Too Narrow (chỉ đoạn 4) · D trái bài.",
+       "Chốt B: gom cả lợi ích lẫn thách thức.",
+       "VN: Freelance vừa tự chủ, vừa có thách thức như thu nhập bấp bênh, không ổn định."
+      ]
+     }
+    ]
+   },
+   {
+    "ten": "Exercise 2 ⭐⭐",
+    "hd": "Read the passage and circle the letter A, B, C or D to indicate the best answer to each of the following questions from 1 to 6.",
+    "doan": "<h4>Unconventional Teachers</h4><p><b>[1]</b> Traditional education focuses on textbooks, but some teachers go beyond these limitations. Mrs. Rodriguez transformed her classroom into a living laboratory. Her students conducted experiments with plants and simple machines. She believed hands-on learning creates deeper understanding than reading alone. When asked why she taught differently, she replied, \"I want students to fall in love with discovery.\" Her methods helped struggling students improve and develop passion for science.</p><p><b>[2]</b> Mr. Jackson abandoned lectures for storytelling and role-playing. His students experienced history by acting out important moments. This approach made history come alive and helped them remember key information. One student said, \"Before Mr. Jackson's class, I thought history was boring, but he showed us it's fascinating.\" He took classes to historical sites and invited veterans to share experiences. These connections helped students understand how the past shapes our present.</p><p><b>[3]</b> In a remote village, Ms. Chen taught English without proper textbooks. She created materials using newspapers and song lyrics. Despite limited resources, her students achieved remarkable results through her dedication. \"Learning should be joyful, not painful,\" she told questioning parents. Ms. Chen organized conversation clubs and pen pal exchanges. These activities gave students practical language skills and confidence to use English in real situations.</p><p><b>[4]</b> Coach Williams was a life mentor who taught valuable lessons through sports. He focused on teamwork and fair play rather than winning. Students who struggled academically often excelled in his class. \"The playing field is where children learn who they truly are,\" he explained. He created inclusive activities for all students regardless of athletic ability. Many former students credit him with teaching life skills like resilience and cooperation that helped them succeed after graduation.</p>",
+    "cau": [
+     {
+      "q": "The word \"struggling\" in paragraph 1 is OPPOSITE in meaning to _________.",
+      "o": [
+       "failing",
+       "thriving",
+       "weak",
+       "troubled"
+      ],
+      "a": "B",
+      "g": [
+       "POSITION: “Her methods helped struggling students improve…”.",
+       "CLUES: “helped… improve” → trước đó các bạn này học kém, gặp khó khăn (tiêu cực).",
+       "FIT (trái nghĩa): thriving (phát triển tốt). A, C, D đều gần nghĩa với struggling.",
+       "VN: struggling = gặp khó khăn ↔ thriving = phát triển mạnh."
+      ]
+     },
+     {
+      "q": "The word \"remarkable\" in paragraph 3 could be best replaced by _________.",
+      "o": [
+       "impressive",
+       "average",
+       "minimal",
+       "expected"
+      ],
+      "a": "A",
+      "g": [
+       "POSITION: “Despite limited resources, her students achieved remarkable results”.",
+       "CLUES: “Despite limited resources” → kết quả vượt mong đợi (tích cực mạnh).",
+       "FIT: impressive. B, C tiêu cực/bình thường; D “expected” mâu thuẫn với “Despite”.",
+       "VN: remarkable = đáng chú ý, ấn tượng."
+      ]
+     },
+     {
+      "q": "Which of the following is NOT mentioned as a teaching method used by these unconventional teachers?",
+      "o": [
+       "Creating hands-on science experiments",
+       "Taking students to historical sites",
+       "Organizing conversation clubs",
+       "Using online educational platforms"
+      ],
+      "a": "D",
+      "g": [
+       "K: NOT mentioned, teaching method.",
+       "S: A đoạn 1 (experiments) · B đoạn 2 (historical sites) · C đoạn 3 (conversation clubs).",
+       "M: D không có trong bài (Ms. Chen dùng newspapers, song lyrics) → D.",
+       "VN: Không ai dùng nền tảng học trực tuyến."
+      ]
+     },
+     {
+      "q": "Which of the following is TRUE according to the passage?",
+      "o": [
+       "All four teachers worked in traditional educational environments with ample resources.",
+       "The unconventional teachers focused primarily on improving standardized test scores.",
+       "Students developed practical skills and deeper understanding through experience-based learning.",
+       "Parents and administrators immediately supported all the innovative teaching approaches."
+      ],
+      "a": "C",
+      "g": [
+       "K: TRUE.",
+       "S: đoạn 1 “hands-on learning creates deeper understanding” · đoạn 3 “practical language skills”.",
+       "M: C khớp. A sai (Ms. Chen thiếu sách, limited resources) · B không có · D sai (questioning parents = phụ huynh còn nghi ngờ).",
+       "VN: Học qua trải nghiệm giúp học sinh có kỹ năng thực tế và hiểu sâu hơn."
+      ]
+     },
+     {
+      "q": "In which paragraph does the writer mention Coach Williams taught valuable life lessons through physical education?",
+      "o": [
+       "Paragraph 2",
+       "Paragraph 4",
+       "Paragraph 1",
+       "Paragraph 3"
+      ],
+      "a": "B",
+      "g": [
+       "K: Coach Williams, life lessons, sports.",
+       "S: “Coach Williams was a life mentor who taught valuable lessons through sports” – câu đầu đoạn 4.",
+       "M: Đoạn 4 = đáp án B (thứ tự đáp án bị đảo).",
+       "VN: Đoạn 4."
+      ]
+     },
+     {
+      "q": "In which paragraph does the writer mention why Mrs. Rodriguez used hands-on experiments?",
+      "o": [
+       "Paragraph 3",
+       "Paragraph 1",
+       "Paragraph 2",
+       "Paragraph 4"
+      ],
+      "a": "B",
+      "g": [
+       "K: why, Mrs. Rodriguez, hands-on.",
+       "S: “She believed hands-on learning creates deeper understanding… I want students to fall in love with discovery” – đoạn 1.",
+       "M: Đoạn 1 = đáp án B.",
+       "VN: Đoạn 1."
+      ]
+     }
+    ]
+   },
+   {
+    "ten": "Exercise 3 ⭐⭐⭐",
+    "hd": "Read the passage and circle the letter A, B, C or D to indicate the best answer to each of the following questions from 1 to 6.",
+    "doan": "<h4>Technology in Education</h4><p><b>[1]</b> Education, as a cornerstone of societal progress, has undergone significant transformations with the advent of technology. While traditional teaching methods relied heavily on direct teacher-student interactions, modern classrooms are now enriched with digital tools and platforms that facilitate an immersive learning experience. However, the integration of technology into education brings both challenges and opportunities, necessitating a balanced approach to ensure equitable and effective learning outcomes for all students.</p><p><b>[2]</b> One of the most notable benefits of technology in education is the accessibility it offers. Online learning platforms, such as Khan Academy and Coursera, enable learners to access quality education regardless of their geographical location. Additionally, adaptive learning technologies tailor educational content to suit individual students' needs, fostering a more personalized learning experience. Despite these advantages, over-reliance on technology can exacerbate inequalities, as not all students have equal access to devices and high-speed internet. This digital divide remains a pressing issue, particularly in underprivileged communities.</p><p><b>[3]</b> Furthermore, the role of artificial intelligence (AI) in education has gained significant attention. AI-powered tools, such as virtual tutors and automated grading systems, have revolutionized the way students learn and teachers manage classrooms. For instance, chatbots can provide instant feedback to students, while data analytics help educators identify struggling learners and address their needs proactively. Nevertheless, critics argue that such innovations might reduce the importance of human interaction, which is crucial for developing critical thinking and emotional intelligence.</p><p><b>[4]</b> Finally, the effectiveness of technology in education hinges on proper implementation and training. Teachers must be adequately equipped to navigate digital tools and integrate them into their teaching practices. Moreover, fostering digital literacy among students is vital to ensure they can use these resources effectively and responsibly. As education systems worldwide embrace digital transformation, policymakers must prioritize inclusivity, ensuring that technological advancements benefit everyone.</p>",
+    "cau": [
+     {
+      "q": "Which of the following is NOT mentioned as an AI-powered tool in education?",
+      "o": [
+       "Virtual tutors",
+       "Automated grading systems",
+       "Chatbots",
+       "Online learning platforms"
+      ],
+      "a": "D",
+      "g": [
+       "K: NOT, AI-powered tool (đoạn 3).",
+       "S: “AI-powered tools, such as virtual tutors and automated grading systems… chatbots…”.",
+       "M: Online learning platforms nằm ở đoạn 2 (Khan Academy, Coursera), không phải công cụ AI → D.",
+       "VN: Nền tảng học trực tuyến không được nêu là công cụ AI."
+      ]
+     },
+     {
+      "q": "The word \"accessibility\" in paragraph 2 is OPPOSITE in meaning to ______.",
+      "o": [
+       "availability",
+       "simplicity",
+       "approximation",
+       "unavailability"
+      ],
+      "a": "D",
+      "g": [
+       "POSITION: “the accessibility it offers. Online learning platforms… enable learners to access quality education regardless of their geographical location”.",
+       "CLUES: câu sau giải thích = ai cũng tiếp cận được.",
+       "FIT (trái nghĩa): unavailability (không có sẵn, không tiếp cận được). A là đồng nghĩa.",
+       "VN: accessibility = khả năng tiếp cận ↔ unavailability."
+      ]
+     },
+     {
+      "q": "Which of the following is TRUE according to the passage?",
+      "o": [
+       "Online platforms make education accessible to everyone, regardless of location.",
+       "AI-powered tools have fully replaced teachers in modern classrooms.",
+       "The digital divide affects students equally across all communities.",
+       "Proper teacher training is critical for the successful use of educational technology."
+      ],
+      "a": "D",
+      "g": [
+       "K: TRUE.",
+       "S: đoạn 4 “the effectiveness of technology… hinges on proper implementation and training”.",
+       "M: D khớp. A sai “everyone” (đoạn 2: not all students have equal access) · B “fully replaced” không có · C trái (particularly in underprivileged communities).",
+       "VN: Đào tạo giáo viên đúng cách là then chốt."
+      ]
+     },
+     {
+      "q": "The word \"integrate\" in paragraph 4 could be best replaced by ______.",
+      "o": [
+       "merge",
+       "upgrade",
+       "replace",
+       "segregate"
+      ],
+      "a": "A",
+      "g": [
+       "POSITION: “navigate digital tools and integrate them into their teaching practices”.",
+       "CLUES: integrate… into = đưa vào, kết hợp vào.",
+       "FIT: merge them into their teaching practices. C, D sai nghĩa (segregate = tách ra, trái nghĩa).",
+       "VN: integrate = hòa nhập, kết hợp."
+      ]
+     },
+     {
+      "q": "In which paragraph does the writer discuss the potential of artificial intelligence in education?",
+      "o": [
+       "Paragraph 1",
+       "Paragraph 2",
+       "Paragraph 3",
+       "Paragraph 4"
+      ],
+      "a": "C",
+      "g": [
+       "K: artificial intelligence.",
+       "S: “the role of artificial intelligence (AI) in education has gained significant attention” – câu đầu đoạn 3.",
+       "M: C.",
+       "VN: Đoạn 3."
+      ]
+     },
+     {
+      "q": "In which paragraph does the writer explore the necessity of digital literacy for students?",
+      "o": [
+       "Paragraph 1",
+       "Paragraph 2",
+       "Paragraph 3",
+       "Paragraph 4"
+      ],
+      "a": "D",
+      "g": [
+       "K: digital literacy.",
+       "S: “fostering digital literacy among students is vital” – đoạn 4.",
+       "M: D.",
+       "VN: Đoạn 4."
+      ]
+     }
+    ]
+   },
+   {
+    "ten": "Chuẩn bị Buổi 6 · Activity 1",
+    "hd": "Choose the correct relative pronoun to complete each sentence.",
+    "doan": "",
+    "cau": [
+     {
+      "q": "The journalist ______ interviewed the minister yesterday published an interesting article about the new education policy.",
+      "o": [
+       "whom",
+       "which",
+       "who",
+       "whose"
+      ],
+      "a": "C",
+      "g": [
+       "Thay cho người (the journalist), làm chủ ngữ của “interviewed” → who."
+      ]
+     },
+     {
+      "q": "The professor to ______ the research grant was awarded has made significant contributions to environmental science.",
+      "o": [
+       "whose",
+       "which",
+       "who",
+       "whom"
+      ],
+      "a": "D",
+      "g": [
+       "Sau giới từ “to” + người → whom (không dùng who/that sau giới từ)."
+      ]
+     },
+     {
+      "q": "The old theatre, ______ was built in 1890, has recently reopened after extensive renovations.",
+      "o": [
+       "where",
+       "which",
+       "that",
+       "whose"
+      ],
+      "a": "B",
+      "g": [
+       "Thay cho vật, có dấu phẩy (mệnh đề không xác định) → which, không dùng that."
+      ]
+     },
+     {
+      "q": "The families ______ homes were damaged by the severe flooding have received financial assistance from the government.",
+      "o": [
+       "who",
+       "whom",
+       "which",
+       "whose"
+      ],
+      "a": "D",
+      "g": [
+       "families ___ homes: nhà CỦA các gia đình → whose + danh từ."
+      ]
+     },
+     {
+      "q": "The only thing ______ matters at this stage is finding an effective solution to the problem.",
+      "o": [
+       "that",
+       "what",
+       "who",
+       "whose"
+      ],
+      "a": "A",
+      "g": [
+       "Sau “the only” dùng that. what không đứng sau danh từ."
+      ]
+     }
+    ]
+   },
+   {
+    "ten": "Chuẩn bị Buổi 6 · Activity 2",
+    "hd": "Choose it, this, that, they, them, these or those to fill in each blank.",
+    "doan": "",
+    "cau": [
+     {
+      "q": "Lan's school has launched a free mental health app, and most students have already downloaded ______.",
+      "o": [
+       "it",
+       "them",
+       "those",
+       "they"
+      ],
+      "a": "A",
+      "g": [
+       "Thay cho “a free mental health app” (số ít, làm tân ngữ) → it."
+      ]
+     },
+     {
+      "q": "More and more young people choose to study abroad. ______ shows how important international experience has become.",
+      "o": [
+       "They",
+       "This",
+       "Those",
+       "Them"
+      ],
+      "a": "B",
+      "g": [
+       "Thay cho cả ý câu trước (việc nhiều bạn đi du học) → This (động từ shows chia số ít)."
+      ]
+     },
+     {
+      "q": "\"I think we should hand in our phones before the exam.\" – \"______'s a great idea!\"",
+      "o": [
+       "This",
+       "They",
+       "That",
+       "Those"
+      ],
+      "a": "C",
+      "g": [
+       "Đáp lại ý người khác vừa nói → That’s a great idea!"
+      ]
+     },
+     {
+      "q": "The volunteers worked in the flood-hit village for two weeks. Local people thanked ______ for their kindness.",
+      "o": [
+       "they",
+       "them",
+       "it",
+       "those"
+      ],
+      "a": "B",
+      "g": [
+       "Thay cho “the volunteers” (số nhiều, làm tân ngữ sau thanked) → them."
+      ]
+     },
+     {
+      "q": "Many students feel stressed before exams because ______ worry about disappointing their parents.",
+      "o": [
+       "them",
+       "those",
+       "they",
+       "it"
+      ],
+      "a": "C",
+      "g": [
+       "Thay cho “many students” (làm chủ ngữ của worry) → they."
+      ]
+     },
+     {
+      "q": "The prices of houses in big cities are much higher than ______ in the countryside.",
+      "o": [
+       "that",
+       "those",
+       "them",
+       "it"
+      ],
+      "a": "B",
+      "g": [
+       "Thay cho “the prices” (số nhiều) trong phép so sánh → those."
+      ]
+     },
+     {
+      "q": "Students who manage their time well usually perform better than ______ who leave everything until the last minute.",
+      "o": [
+       "them",
+       "they",
+       "those",
+       "these"
+      ],
+      "a": "C",
+      "g": [
+       "those who… = những người mà… (thay cho students)."
+      ]
+     },
+     {
+      "q": "The teacher wrote three words on the board: respect, empathy and patience. ______ values are essential for a happy family.",
+      "o": [
+       "These",
+       "This",
+       "It",
+       "Them"
+      ],
+      "a": "A",
+      "g": [
+       "Đứng trước danh từ số nhiều “values”, chỉ 3 từ vừa nêu → These."
+      ]
+     },
+     {
+      "q": "The population of Ha Noi is much larger than ______ of Da Nang.",
+      "o": [
+       "those",
+       "that",
+       "it",
+       "this"
+      ],
+      "a": "B",
+      "g": [
+       "Thay cho “the population” (số ít) trong phép so sánh → that of."
+      ]
+     },
+     {
+      "q": "My grandparents grew up without the internet. For ______, writing letters was the main way to keep in touch.",
+      "o": [
+       "they",
+       "those",
+       "them",
+       "it"
+      ],
+      "a": "C",
+      "g": [
+       "Sau giới từ “For”, thay cho “my grandparents” → them."
+      ]
+     }
+    ]
+   },
+   {
+    "ten": "Chuẩn bị Buổi 6 · Activity 3",
+    "hd": "Read the passage and choose the correct answer for each numbered blank.",
+    "doan": "<p>Many families today struggle to find time to eat together. <b>(1)</b> ______ is a worrying trend, because shared meals are often the only moments when family members truly talk to each other. Parents often work long hours, so <b>(2)</b> ______ rarely get home before dinner time. Teenagers, meanwhile, prefer to eat in their rooms with their phones. Experts warn that <b>(3)</b> ______ who regularly skip family meals are more likely to develop unhealthy eating habits. To solve the problem, some families have introduced simple rules: no phones at the table and at least one shared meal a day. <b>(4)</b> ______ rules may sound strict, but many teenagers say they actually help them feel closer to their parents. As one student put it, “Dinner used to be just about food. Now <b>(5)</b> ______ is the best part of my day.”</p>",
+    "cau": [
+     {
+      "q": "Blank (1)",
+      "o": [
+       "These",
+       "They",
+       "This",
+       "Those"
+      ],
+      "a": "C",
+      "g": [
+       "Thay cho cả ý câu trước (gia đình khó ăn chung) + “is a worrying trend” số ít → This."
+      ]
+     },
+     {
+      "q": "Blank (2)",
+      "o": [
+       "they",
+       "them",
+       "it",
+       "those"
+      ],
+      "a": "A",
+      "g": [
+       "Thay cho “Parents”, làm chủ ngữ của “get home” → they."
+      ]
+     },
+     {
+      "q": "Blank (3)",
+      "o": [
+       "these",
+       "they",
+       "them",
+       "those"
+      ],
+      "a": "D",
+      "g": [
+       "those who… = những người mà… → those."
+      ]
+     },
+     {
+      "q": "Blank (4)",
+      "o": [
+       "This",
+       "These",
+       "That",
+       "It"
+      ],
+      "a": "B",
+      "g": [
+       "Đứng trước danh từ số nhiều “rules”, chỉ các luật vừa nêu → These."
+      ]
+     },
+     {
+      "q": "Blank (5)",
+      "o": [
+       "they",
+       "those",
+       "it",
+       "them"
+      ],
+      "a": "C",
+      "g": [
+       "Thay cho “dinner” (số ít, chủ ngữ của is) → it."
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b6",
+  "buoi": 6,
+  "tieuDe": "Buổi 6 · Reference Questions",
+  "phan": [
+   {
+    "ten": "Exercise 1 ⭐",
+    "hd": "Read the passage and circle the letter A, B, C or D to indicate the best answer to each of the following questions from 1 to 6.",
+    "doan": "<h4>Milu's Journey to Literacy and Self-Worth</h4><p><b>[1]</b> Milu was born in a small village in the north of India, and never had the chance of going to school, because her family needed her to work. So she grew up never having learned to read or write. She was a little sad about it, but she didn't let it upset her too much, and tried to think about other things.</p><p><b>[2]</b> She went through life, never being able to do what she wanted, because she felt that if she couldn't read, then she was somehow less than everybody else. This meant that she didn't make many friends and didn't go out much. She thought people would think she was stupid, and she didn't want them to laugh at her.</p><p><b>[3]</b> When she was fifty-six, she got a job cleaning a school and when she had finished her work, she used to sit and watch the little kids do their lessons. She didn't realise that one of the teachers watched her while she watched the kids, and one day, as she was about to leave, the teacher asked her to sit in the class. The kids thought it was very funny, but the teacher patiently started Milu on her first lesson to learn to read.</p><p><b>[4]</b> That was a few years ago, and now Milu can read and write as well as any of the other kids. She still cleans the school because she likes her job, but she doesn't feel less than everybody else anymore. The teacher, who is now her friend, sometimes gives her a book to read and she learns about people living in other parts of the world.</p><p><b>[5]</b> She has a granddaughter who studies at the same school, and sometimes she helps her with her homework. Being able to do that makes her feel so happy that when she stays alone she has a little cry. When she was in her little village as a child, she would never have dreamt that one day she would be able to help her granddaughter with her homework. She owes gratitude to her teacher friend for the gift she was given.</p>",
+    "cau": [
+     {
+      "q": "Which of the following is NOT what Milu gains from learning?",
+      "o": [
+       "Feeling interested in her cleaning job",
+       "Becoming a friend of the teacher's",
+       "Knowing more about the world",
+       "Reading some books"
+      ],
+      "a": "A",
+      "g": [
+       "K: NOT, gains from learning.",
+       "S: đoạn 4 “The teacher, who is now her friend, sometimes gives her a book to read and she learns about people… other parts of the world”.",
+       "M: B, C, D đều có. A: bà vẫn lau dọn vì vốn thích công việc (“still cleans the school because she likes her job”) chứ không phải nhờ đi học mới thấy hứng thú → A.",
+       "VN: Việc thích công việc lau dọn không phải là điều bà có được nhờ học chữ."
+      ]
+     },
+     {
+      "q": "In which paragraph does the writer mention that Milu feels grateful to her teacher?",
+      "o": [
+       "Paragraph 2",
+       "Paragraph 3",
+       "Paragraph 4",
+       "Paragraph 5"
+      ],
+      "a": "D",
+      "g": [
+       "K: grateful.",
+       "S: “She owes gratitude to her teacher friend” – câu cuối đoạn 5.",
+       "M: D.",
+       "VN: Đoạn 5."
+      ]
+     },
+     {
+      "q": "The word \"patiently\" in paragraph 3 is OPPOSITE in meaning to ________.",
+      "o": [
+       "irritably",
+       "irrationally",
+       "irrelevantly",
+       "irregularly"
+      ],
+      "a": "A",
+      "g": [
+       "POSITION: “The kids thought it was very funny, but the teacher patiently started Milu on her first lesson”.",
+       "CLUES: “but” đối lập với bọn trẻ cười → cô giáo bình tĩnh, kiên nhẫn.",
+       "FIT (trái nghĩa): irritably (cáu kỉnh, mất kiên nhẫn). B, C, D không liên quan.",
+       "VN: patiently = kiên nhẫn ↔ irritably = cáu kỉnh."
+      ]
+     },
+     {
+      "q": "The words \"went through\" in paragraph 2 could be best replaced by ________.",
+      "o": [
+       "started",
+       "experienced",
+       "felt bored with",
+       "felt happy with"
+      ],
+      "a": "B",
+      "g": [
+       "POSITION: “She went through life, never being able to do what she wanted”.",
+       "CLUES: cả đoạn kể bà trải qua cuộc sống thiệt thòi.",
+       "FIT: experienced life. A sai nghĩa · C, D thêm cảm xúc không có trong bài.",
+       "VN: go through = trải qua."
+      ]
+     },
+     {
+      "q": "Which of the following is TRUE according to the passage?",
+      "o": [
+       "Milu, an Indian woman, has learnt a lot from the children in the school where she works as a cleaner.",
+       "Milu, an Indian woman, has become a teacher though she had no education in her childhood.",
+       "Milu, an Indian woman, has changed her life since she was taught how to read and write.",
+       "Milu, an Indian woman, has been socially inferior since she has no education in her life."
+      ],
+      "a": "C",
+      "g": [
+       "K: TRUE.",
+       "S: đoạn 4 “now Milu can read and write… she doesn't feel less than everybody else anymore”.",
+       "M: C khớp. A sai (cô giáo dạy, không phải bọn trẻ) · B sai (bà vẫn là lao công) · D sai (bà đã được học, không còn thấy thua kém).",
+       "VN: Cuộc sống của Milu thay đổi từ khi được dạy đọc và viết."
+      ]
+     },
+     {
+      "q": "What does the word \"that\" in paragraph 5 refer to?",
+      "o": [
+       "studying at the same school as her granddaughter",
+       "staying alone and having a little cry",
+       "helping her granddaughter with her homework",
+       "cleaning the school where her granddaughter studies"
+      ],
+      "a": "C",
+      "g": [
+       "BACK-TRACE: “Being able to do that…” → lùi về câu ngay trước.",
+       "Câu trước: “sometimes she helps her with her homework”.",
+       "THẾ VÀO: Being able to help her granddaughter with her homework makes her feel so happy… → hợp lý. Chốt C.",
+       "VN: “that” = việc giúp cháu gái làm bài tập."
+      ]
+     }
+    ]
+   },
+   {
+    "ten": "Exercise 2 ⭐⭐",
+    "hd": "Read the passage and circle the letter A, B, C or D to indicate the best answer to each of the following questions from 1 to 6.",
+    "doan": "<h4>Gender Equality Today</h4><p><b>[1]</b> Gender equality is a fundamental human right and a critical foundation for a peaceful, prosperous, and sustainable world. Despite significant progress in recent years, gender inequality remains a pressing issue across the globe. Women continue to be underrepresented in leadership positions and face numerous barriers in various sectors, including education, healthcare, and the workforce. According to the World Economic Forum's Global Gender Gap Report 2021, it will take an estimated 135.6 years to close the gender gap globally if current trends continue.</p><p><b>[2]</b> In many countries, women are still subjected to discrimination and violence. Gender-based violence, including domestic violence and sexual harassment, affects millions of women worldwide and hinders their ability to participate fully in society. Additionally, cultural and societal norms often perpetuate stereotypes that limit women's roles and opportunities.</p><p><b>[3]</b> However, there are positive signs of change. Movements advocating for gender equality have gained momentum, and more individuals are recognizing the importance of women's rights. Governments and organizations are implementing policies to promote equal opportunities and protect against discrimination. Education plays a vital role in this transformation, as empowering girls through education can lead to improved economic outcomes and healthier communities.</p><p><b>[4]</b> Achieving gender equality is not only a matter of fairness; it is essential for the advancement of society as a whole. By ensuring equal rights and opportunities for all genders, we can create a more just and equitable world.</p>",
+    "cau": [
+     {
+      "q": "Whom does the word \"their\" in paragraph 2 refer to?",
+      "o": [
+       "Men",
+       "Governments",
+       "Women",
+       "Norms"
+      ],
+      "a": "C",
+      "g": [
+       "BACK-TRACE: “…affects millions of women worldwide and hinders their ability…” → lùi về danh từ số nhiều chỉ người gần nhất: women.",
+       "THẾ VÀO: hinders women's ability to participate fully in society → hợp lý.",
+       "Chốt C. A, B, D không xuất hiện trong câu này.",
+       "VN: their = của phụ nữ."
+      ]
+     },
+     {
+      "q": "The word \"barriers\" in paragraph 1 could be best replaced by ________.",
+      "o": [
+       "laws",
+       "benefits",
+       "rights",
+       "challenges"
+      ],
+      "a": "D",
+      "g": [
+       "POSITION: “underrepresented in leadership positions and face numerous barriers in various sectors”.",
+       "CLUES: “underrepresented”, “face” → tiêu cực, trở ngại.",
+       "FIT: face numerous challenges. B, C tích cực; A không hợp.",
+       "VN: barriers = rào cản, trở ngại."
+      ]
+     },
+     {
+      "q": "According to paragraph 2, which of the following is NOT a reason preventing women from fully participating in society?",
+      "o": [
+       "Violence",
+       "Cultural norms",
+       "Equal opportunities",
+       "Stereotypes"
+      ],
+      "a": "C",
+      "g": [
+       "K: NOT, preventing (đoạn 2).",
+       "S: “Gender-based violence… hinders…”; “cultural and societal norms… stereotypes that limit…”.",
+       "M: A, B, D có trong đoạn 2. Equal opportunities là điều tích cực (đoạn 3) → C.",
+       "VN: Cơ hội bình đẳng không phải là rào cản."
+      ]
+     },
+     {
+      "q": "What is the best summary of paragraph 3?",
+      "o": [
+       "Women's rights are gaining more recognition.",
+       "Violence against women is decreasing rapidly.",
+       "Gender equality movements are ineffective.",
+       "Discrimination is no longer an issue for women"
+      ],
+      "a": "A",
+      "g": [
+       "GOLDEN SCAN: câu đầu đoạn 3 “there are positive signs of change… more individuals are recognizing the importance of women's rights”.",
+       "TOO: B Irrelevant (không nói bạo lực giảm nhanh) · C trái bài · D Irrelevant (“no longer”).",
+       "Chốt A.",
+       "VN: Quyền phụ nữ ngày càng được công nhận."
+      ]
+     },
+     {
+      "q": "The word \"momentum\" in paragraph 3 is opposite in meaning to which word?",
+      "o": [
+       "Increase",
+       "Decline",
+       "Growth",
+       "Movement"
+      ],
+      "a": "B",
+      "g": [
+       "POSITION: “Movements advocating for gender equality have gained momentum”.",
+       "CLUES: “positive signs of change”, “more individuals are recognizing” → momentum = đà phát triển (tích cực, tăng lên).",
+       "FIT (trái nghĩa): decline (sự suy giảm). A, C đồng nghĩa.",
+       "VN: momentum = đà tăng ↔ decline."
+      ]
+     },
+     {
+      "q": "Which statement is true according to the reading?",
+      "o": [
+       "Education plays a key role in promoting gender equality.",
+       "Gender inequality is no longer a major issue globally.",
+       "Women's leadership roles are now equal to men's.",
+       "Gender-based violence has decreased worldwide."
+      ],
+      "a": "A",
+      "g": [
+       "K: TRUE.",
+       "S: đoạn 3 “Education plays a vital role in this transformation”.",
+       "M: A khớp (vital = key). B trái (remains a pressing issue) · C trái (underrepresented) · D không có.",
+       "VN: Giáo dục đóng vai trò then chốt."
+      ]
+     }
+    ]
+   },
+   {
+    "ten": "Exercise 3 ⭐⭐⭐",
+    "hd": "Read the passage and circle the letter A, B, C or D to indicate the best answer to each of the following questions from 1 to 6.",
+    "doan": "<h4>Choosing a Career</h4><p><b>[1]</b> Choosing a career is a pivotal moment in life, a decision that can profoundly influence one's overall well-being and life satisfaction. It's a multifaceted undertaking that demands careful introspection and a comprehensive understanding of oneself. While passion and motivation are undoubtedly crucial driving forces, a discerning individual must also meticulously consider their unique set of skills, values, and aspirations.</p><p><b>[2]</b> Aptitude, often overlooked in the initial excitement of pursuing a passion, plays a pivotal role in determining long-term career success. It signifies an inherent inclination or talent for a particular domain – a natural knack for certain tasks or activities. This encompasses a broad spectrum of abilities, ranging from cognitive faculties such as critical thinking, problem-solving, and creativity, to psychomotor skills like manual dexterity, coordination, and spatial awareness. By accurately assessing their individual strengths and weaknesses, individuals can make informed decisions about career paths that are not only fulfilling but also sustainable in the long run.</p><p><b>[3]</b> Personality tests, such as the Myers-Briggs Type Indicator (MBTI), can shed light on individual preferences, work styles, and interpersonal interactions. Aptitude tests, on the other hand, evaluate specific skills and abilities relevant to various professions, such as numerical reasoning, verbal comprehension, and spatial visualization. Career counseling sessions with qualified professionals can provide valuable guidance, offering personalized insights and helping individuals navigate the complexities of career exploration.</p><p><b>[4]</b> It's crucial to remember that aptitude is not an immutable destiny. While it provides a valuable foundation, it does not dictate the limits of one's potential. With consistent effort, dedication, and a commitment to lifelong learning, individuals can cultivate new skills, acquire new knowledge, and successfully pursue careers that may not have initially seemed within their grasp. Moreover, the modern workplace increasingly values adaptability, creativity, and the ability to learn new things quickly. These skills are highly transferable across different career paths, allowing individuals to navigate career transitions with greater ease and confidence.</p><p><b>[5]</b> Overall, the most fulfilling career path is one that harmonizes with one's passions, values, and aptitudes. By conducting a thorough self-assessment, exploring various career options, and seeking guidance when necessary, individuals can make informed decisions that lead to rewarding and enriching professional journeys.</p>",
+    "cau": [
+     {
+      "q": "The word \"pivotal\" in paragraph 2 is OPPOSITE in meaning to________.",
+      "o": [
+       "insignificant",
+       "important",
+       "major",
+       "necessary"
+      ],
+      "a": "A",
+      "g": [
+       "POSITION: “Aptitude… plays a pivotal role in determining long-term career success”.",
+       "CLUES: play a ___ role in determining success → vai trò then chốt (tích cực, quan trọng).",
+       "FIT (trái nghĩa): insignificant (không quan trọng). B, C, D đều gần nghĩa.",
+       "VN: pivotal = then chốt ↔ insignificant."
+      ]
+     },
+     {
+      "q": "The word \"It\" in paragraph 2 refers to________.",
+      "o": [
+       "role",
+       "aptitude",
+       "passion",
+       "success"
+      ],
+      "a": "B",
+      "g": [
+       "BACK-TRACE: “It signifies an inherent inclination or talent…” → lùi về chủ ngữ câu trước: Aptitude.",
+       "THẾ VÀO: Aptitude signifies an inherent… talent (năng khiếu = tài năng bẩm sinh) → hợp lý. Passion (đam mê) không phải là “talent”.",
+       "Chốt B.",
+       "VN: It = năng khiếu (aptitude)."
+      ]
+     },
+     {
+      "q": "The word \"dictate\" in paragraph 4 could be best replaced by________.",
+      "o": [
+       "ignore",
+       "determine",
+       "include",
+       "assess"
+      ],
+      "a": "B",
+      "g": [
+       "POSITION: “it does not dictate the limits of one's potential”.",
+       "CLUES: “aptitude is not an immutable destiny” (không phải định mệnh) → không quyết định giới hạn.",
+       "FIT: does not determine the limits. A, C, D không hợp nghĩa.",
+       "VN: dictate = quyết định, chi phối."
+      ]
+     },
+     {
+      "q": "Which of the following is NOT a part of a spectrum of abilities according to the author?",
+      "o": [
+       "spatial awareness",
+       "critical thinking",
+       "creating relationships",
+       "problem-solving"
+      ],
+      "a": "C",
+      "g": [
+       "K: NOT, spectrum of abilities (đoạn 2).",
+       "S: “critical thinking, problem-solving, and creativity… manual dexterity, coordination, and spatial awareness”.",
+       "M: A, B, D có. Creating relationships không có (đừng nhầm creativity) → C.",
+       "VN: Xây dựng các mối quan hệ không có trong danh sách."
+      ]
+     },
+     {
+      "q": "Which of the following best summarises paragraph 4?",
+      "o": [
+       "Lifelong learning is crucial for success in today's job market, but initial aptitudes are still the most important factor",
+       "Despite initial aptitudes, individuals can achieve their full potential through consistent effort, continuous learning, and adaptability, which are highly valued in today's dynamic job market.",
+       "Individuals can overcome their limitations with hard work and dedication, regardless of their initial aptitudes.",
+       "The modern workplace values adaptability and creativity, making it easier for individuals to succeed regardless of their initial career choices."
+      ],
+      "a": "B",
+      "g": [
+       "GOLDEN SCAN: câu đầu “aptitude is not an immutable destiny” · giữa “consistent effort… lifelong learning” · cuối “modern workplace increasingly values adaptability”.",
+       "TOO: A trái ý (“most important”) · C Too Narrow (thiếu ý nơi làm việc coi trọng sự thích nghi) · D Too Narrow (chỉ câu cuối).",
+       "Chốt B: gom đủ 3 ý.",
+       "VN: Dù năng khiếu ban đầu thế nào, nỗ lực, học suốt đời và khả năng thích nghi giúp ta phát huy hết tiềm năng."
+      ]
+     },
+     {
+      "q": "Which of the following is TRUE according to the passage?",
+      "o": [
+       "Aptitude tests assess particular abilities needed for different jobs, such as working with numbers, understanding language and picturing objects in space.",
+       "The modern workplace increasingly values specialization, routine tasks, and resistance to change.",
+       "By quickly choosing a career path and sticking to it, individuals can achieve fulfilling and enriching professional journeys."
+      ],
+      "a": "A",
+      "g": [
+       "K: TRUE.",
+       "S: đoạn 3 “Aptitude tests… evaluate specific skills… numerical reasoning, verbal comprehension, and spatial visualization”.",
+       "M: A paraphrase sát (numerical = numbers, verbal = language, spatial = objects in space). B trái (values adaptability) · C trái (thorough self-assessment, exploring options). Sách chỉ in 3 phương án A–C.",
+       "VN: Bài kiểm tra năng khiếu đánh giá khả năng làm việc với con số, ngôn ngữ và hình dung không gian."
+      ]
+     }
+    ]
+   },
+   {
+    "ten": "Chuẩn bị Buổi 7 · Activity 1",
+    "hd": "Choose the best answer to complete the following sentences.",
+    "doan": "",
+    "cau": [
+     {
+      "q": "Many local organisations are working together to ______ traditional crafts and pass them down to younger generations.",
+      "o": [
+       "preserve",
+       "replace",
+       "remove",
+       "abandon"
+      ],
+      "a": "A",
+      "g": [
+       "preserve traditional crafts: bảo tồn nghề thủ công truyền thống."
+      ]
+     },
+     {
+      "q": "The ancient temple has recently undergone a major ______ to repair its damaged walls and restore its original appearance.",
+      "o": [
+       "destruction",
+       "restoration",
+       "migration",
+       "celebration"
+      ],
+      "a": "B",
+      "g": [
+       "undergo a restoration: được trùng tu (repair… restore)."
+      ]
+     },
+     {
+      "q": "People moving to a new country may experience ______ when they find it difficult to understand unfamiliar customs and social behaviours.",
+      "o": [
+       "cultural identity",
+       "cultural exchange",
+       "culture shock",
+       "cultural integration"
+      ],
+      "a": "C",
+      "g": [
+       "culture shock: sốc văn hóa (khó hiểu phong tục lạ)."
+      ]
+     },
+     {
+      "q": "Learning the local language is essential for immigrants to ______ their new environment and communicate effectively with local people.",
+      "o": [
+       "adapt to",
+       "look after",
+       "take over",
+       "give up"
+      ],
+      "a": "A",
+      "g": [
+       "adapt to: thích nghi với môi trường mới."
+      ]
+     },
+     {
+      "q": "Schools should encourage students to appreciate cultural differences while maintaining their own cultural ______.",
+      "o": [
+       "barriers",
+       "identity",
+       "pressure",
+       "conflict"
+      ],
+      "a": "B",
+      "g": [
+       "maintain cultural identity: giữ bản sắc văn hóa."
+      ]
+     },
+     {
+      "q": "Cultural integration allows immigrants to participate in their new society without necessarily giving up their original ______.",
+      "o": [
+       "heritage",
+       "occupation",
+       "destination",
+       "organisation"
+      ],
+      "a": "A",
+      "g": [
+       "original heritage: di sản, gốc gác văn hóa."
+      ]
+     },
+     {
+      "q": "Unlike cultural integration, cultural ______ may involve adopting the dominant culture at the expense of one's original cultural identity.",
+      "o": [
+       "preservation",
+       "diversity",
+       "assimilation",
+       "awareness"
+      ],
+      "a": "C",
+      "g": [
+       "cultural assimilation: đồng hóa văn hóa (đánh mất bản sắc gốc)."
+      ]
+     },
+     {
+      "q": "A multicultural workplace can benefit from employees with different backgrounds because they bring a wide range of perspectives and ______.",
+      "o": [
+       "experiences",
+       "limitations",
+       "prejudices",
+       "disadvantages"
+      ],
+      "a": "A",
+      "g": [
+       "Lợi ích (benefit) → perspectives and experiences. B, C, D tiêu cực."
+      ]
+     },
+     {
+      "q": "Employers should ensure that all workers have equal ______ to training, promotion and career development opportunities.",
+      "o": [
+       "admission",
+       "access",
+       "approach",
+       "entrance"
+      ],
+      "a": "B",
+      "g": [
+       "have equal access to: có quyền tiếp cận như nhau."
+      ]
+     },
+     {
+      "q": "To create an inclusive working environment, companies need to promote mutual respect and prevent racial or cultural ______.",
+      "o": [
+       "competition",
+       "interaction",
+       "discrimination",
+       "regulation"
+      ],
+      "a": "C",
+      "g": [
+       "prevent discrimination: ngăn chặn phân biệt đối xử."
+      ]
+     }
+    ]
+   },
+   {
+    "ten": "Chuẩn bị Buổi 7 · Activity 2",
+    "hd": "Choose the word/phrase CLOSEST (SYNONYM) or OPPOSITE (ANTONYM) in meaning to the word in brackets.",
+    "doan": "",
+    "cau": [
+     {
+      "q": "(ANTONYM) Governments should take effective measures to [preserve] historical buildings and traditional cultural practices.",
+      "o": [
+       "protect",
+       "damage",
+       "maintain",
+       "conserve"
+      ],
+      "a": "B",
+      "g": [
+       "preserve = bảo tồn ↔ damage = làm hư hại."
+      ]
+     },
+     {
+      "q": "(ANTONYM) The local community has made considerable efforts to [restore] the ancient temple after years of neglect.",
+      "o": [
+       "renovate",
+       "repair",
+       "destroy",
+       "rebuild"
+      ],
+      "a": "C",
+      "g": [
+       "restore = khôi phục ↔ destroy = phá hủy."
+      ]
+     },
+     {
+      "q": "(SYNONYM) International students often need time to [adjust to] unfamiliar social customs and educational systems.",
+      "o": [
+       "adapt to",
+       "object to",
+       "contribute to",
+       "refer to"
+      ],
+      "a": "A",
+      "g": [
+       "adjust to = adapt to: thích nghi với."
+      ]
+     },
+     {
+      "q": "(SYNONYM) People who move abroad may initially find it difficult to [cope with] cultural differences.",
+      "o": [
+       "deal with",
+       "give up",
+       "turn down",
+       "put off"
+      ],
+      "a": "A",
+      "g": [
+       "cope with = deal with: đối phó, xử lý."
+      ]
+     },
+     {
+      "q": "(SYNONYM) Cultural exchange programmes help students [broaden] their understanding of different traditions and lifestyles.",
+      "o": [
+       "limit",
+       "expand",
+       "reduce",
+       "narrow"
+      ],
+      "a": "B",
+      "g": [
+       "broaden = expand: mở rộng."
+      ]
+     },
+     {
+      "q": "(ANTONYM) Successful cultural integration enables newcomers to become active members of society while [retaining] their cultural identity.",
+      "o": [
+       "maintaining",
+       "preserving",
+       "abandoning",
+       "protecting"
+      ],
+      "a": "C",
+      "g": [
+       "retain = giữ lại ↔ abandon = từ bỏ."
+      ]
+     },
+     {
+      "q": "(ANTONYM) Some people believe that cultural assimilation may gradually [weaken] the traditions of minority communities.",
+      "o": [
+       "strengthen",
+       "damage",
+       "reduce",
+       "threaten"
+      ],
+      "a": "A",
+      "g": [
+       "weaken = làm suy yếu ↔ strengthen = củng cố."
+      ]
+     },
+     {
+      "q": "(ANTONYM) A truly [inclusive] workplace welcomes employees regardless of their cultural or ethnic backgrounds.",
+      "o": [
+       "welcoming",
+       "exclusive",
+       "diverse",
+       "open"
+      ],
+      "a": "B",
+      "g": [
+       "inclusive = hòa nhập, chào đón mọi người ↔ exclusive = loại trừ."
+      ]
+     },
+     {
+      "q": "(SYNONYM) Employers should [eliminate] discrimination and ensure equal opportunities for all employees.",
+      "o": [
+       "remove",
+       "create",
+       "increase",
+       "ignore"
+      ],
+      "a": "A",
+      "g": [
+       "eliminate = remove: loại bỏ."
+      ]
+     },
+     {
+      "q": "(ANTONYM) Working in a multicultural environment helps employees become more [open-minded] and respectful of different perspectives.",
+      "o": [
+       "tolerant",
+       "narrow-minded",
+       "understanding",
+       "accepting"
+      ],
+      "a": "B",
+      "g": [
+       "open-minded = cởi mở ↔ narrow-minded = hẹp hòi."
+      ]
+     }
+    ]
+   },
+   {
+    "ten": "Chuẩn bị Buổi 7 · Activity 3",
+    "hd": "Match the first half of the sentence with the most suitable ending (A–F).",
+    "doan": "",
+    "cau": [
+     {
+      "q": "Preserving intangible cultural heritage is important because...",
+      "o": [
+       "they can develop a better understanding of unfamiliar customs and social expectations.",
+       "it helps protect traditions, knowledge and skills passed down through generations.",
+       "they may gradually lose important aspects of their original cultural identity.",
+       "adapt to unfamiliar lifestyles and communicate effectively with local people.",
+       "maintaining their own cultural identities and traditions.",
+       "create a respectful environment where employees from different backgrounds can contribute equally."
+      ],
+      "a": "B",
+      "g": [
+       "because + mệnh đề: it helps protect traditions… (bảo tồn di sản phi vật thể giúp giữ truyền thống)."
+      ]
+     },
+     {
+      "q": "People experiencing culture shock may find it difficult to...",
+      "o": [
+       "they can develop a better understanding of unfamiliar customs and social expectations.",
+       "it helps protect traditions, knowledge and skills passed down through generations.",
+       "they may gradually lose important aspects of their original cultural identity.",
+       "adapt to unfamiliar lifestyles and communicate effectively with local people.",
+       "maintaining their own cultural identities and traditions.",
+       "create a respectful environment where employees from different backgrounds can contribute equally."
+      ],
+      "a": "D",
+      "g": [
+       "find it difficult to + V: adapt to unfamiliar lifestyles…"
+      ]
+     },
+     {
+      "q": "Learning about local customs and traditions enables newcomers to...",
+      "o": [
+       "they can develop a better understanding of unfamiliar customs and social expectations.",
+       "it helps protect traditions, knowledge and skills passed down through generations.",
+       "they may gradually lose important aspects of their original cultural identity.",
+       "adapt to unfamiliar lifestyles and communicate effectively with local people.",
+       "maintaining their own cultural identities and traditions.",
+       "create a respectful environment where employees from different backgrounds can contribute equally."
+      ],
+      "a": "A",
+      "g": [
+       "Hiểu phong tục địa phương → hiểu rõ hơn những phong tục và chuẩn mực lạ (ghép theo nghĩa; các vế còn lại đã dùng)."
+      ]
+     },
+     {
+      "q": "Cultural integration allows individuals to participate in a new society while...",
+      "o": [
+       "they can develop a better understanding of unfamiliar customs and social expectations.",
+       "it helps protect traditions, knowledge and skills passed down through generations.",
+       "they may gradually lose important aspects of their original cultural identity.",
+       "adapt to unfamiliar lifestyles and communicate effectively with local people.",
+       "maintaining their own cultural identities and traditions.",
+       "create a respectful environment where employees from different backgrounds can contribute equally."
+      ],
+      "a": "E",
+      "g": [
+       "while + V-ing: maintaining their own cultural identities (hòa nhập mà vẫn giữ bản sắc)."
+      ]
+     },
+     {
+      "q": "Cultural assimilation may become a concern when minority groups...",
+      "o": [
+       "they can develop a better understanding of unfamiliar customs and social expectations.",
+       "it helps protect traditions, knowledge and skills passed down through generations.",
+       "they may gradually lose important aspects of their original cultural identity.",
+       "adapt to unfamiliar lifestyles and communicate effectively with local people.",
+       "maintaining their own cultural identities and traditions.",
+       "create a respectful environment where employees from different backgrounds can contribute equally."
+      ],
+      "a": "C",
+      "g": [
+       "Đồng hóa đáng lo khi nhóm thiểu số dần mất bản sắc gốc."
+      ]
+     },
+     {
+      "q": "Promoting diversity and inclusion in the workplace can help...",
+      "o": [
+       "they can develop a better understanding of unfamiliar customs and social expectations.",
+       "it helps protect traditions, knowledge and skills passed down through generations.",
+       "they may gradually lose important aspects of their original cultural identity.",
+       "adapt to unfamiliar lifestyles and communicate effectively with local people.",
+       "maintaining their own cultural identities and traditions.",
+       "create a respectful environment where employees from different backgrounds can contribute equally."
+      ],
+      "a": "F",
+      "g": [
+       "can help + V: create a respectful environment…"
+      ]
+     }
+    ]
+   }
+  ]
  }
 ];
