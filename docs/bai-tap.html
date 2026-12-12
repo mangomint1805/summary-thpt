@@ -5,7 +5,7 @@
 <meta name="robots" content="noindex,nofollow">
 <title>Bài tập về nhà · Lớp MIX THPT</title>
 <link rel="stylesheet" href="style.css?v=9"><link rel="icon" type="image/png" href="icons/fav-64.png">
-<script src="lich.js?v=8"></script><script src="gate.js?v=2"></script><script src="bai-tap-data.js?v=5"></script><script src="forms.js?v=1"></script>
+<script src="lich.js?v=8"></script><script src="gate.js?v=2"></script><script src="bai-tap-data.js?v=5"></script><script src="forms.js?v=2"></script>
 </head><body data-nav="bt">
 <header class="top"><a href="./">Lớp MIX THPT · Bài tập về nhà</a></header>
 <main id="app"><p class="sub">Đang tải…</p></main>
@@ -60,7 +60,7 @@
       var fd = new URLSearchParams(), kv2 = J(P + 'ks', {});
       fd.append('entry.' + FM.ten, ten); fd.append('entry.' + FM.kv, 'Cơ sở Phan Văn Trị, TPHCM');
       (FM.ks || []).forEach(function (k) { fd.append('entry.' + k.e, kv2[k.e] || ''); });
-      items.forEach(function (it, i) { var q = FM.q[i]; if (q) fd.append('entry.' + q.e, q.o[st[it.id] ? L.indexOf(st[it.id]) : Math.floor(Math.random() * q.o.length)]); });
+      items.forEach(function (it, i) { var q = FM.q[i]; if (!q) return; var k = st[it.id] ? L.indexOf(st[it.id]) : Math.floor(Math.random() * it.o.length); fd.append('entry.' + q.e, q.o ? q.o[k] : q.t ? it.o[k] : L[k] + '. ' + it.o[k]); });
       fd.append('pageHistory', FM.pg);
       return fetch('https://docs.google.com/forms/d/' + FM.id + '/formResponse', { method: 'POST', mode: 'no-cors', body: fd }).then(function () { S(TT, { at: new Date().toISOString() }); });
     }
