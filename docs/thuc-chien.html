@@ -27,7 +27,7 @@
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   document.body.classList.add('hw-wide');
   var acc = J('mt.acc', null) || {}, ten = J(P + 'ten', '') || acc.name || '';
-  var cur = 0;
+  var cur = 0, KEY = { t1: 'CCDABADAABABABACA', t2: 'BAADCBDADDCB' };
 
   /* tách đề thành các phần: {ten, hd, doan(html), cau:[{n, q, o}]} */
   function parse(T) {
@@ -46,6 +46,7 @@
   }
   EXAM_PT.forEach(parse);
 
+  function gotN(T, st) { var k = KEY[T.key], g = 0, i = 0; T.parts.forEach(function (p) { p.cau.forEach(function (c) { if (st[c.n] === k[i]) g++; i++; }); }); return g; }
   function passageHtml(p) {
     var out = '', title = true;
     p.paras.forEach(function (x, i) {
@@ -56,13 +57,13 @@
   }
 
   function render() {
-    var T = EXAM_PT[cur], key = P + T.key, st = J(key + '.dang', {}), sent = J(key + '.sent', null);
+    var T = EXAM_PT[cur], key = P + T.key, st = J(key + '.dang', {}), sent = J(key + '.sent', null); if (sent && sent.a) st = sent.a;
     var h = '<p class="sub"><a href="./bai-tap.html">← Bài tập về nhà</a></p>' +
       '<div class="hw-head"><span class="kick">Thực chiến THPT</span><h1>Exam Practice Test</h1><p class="meta">📝 Làm đề, bấm <b>Nộp bài</b>: web gửi bài của em thẳng cho trung tâm.</p></div>' +
       '<div class="tabs">' + EXAM_PT.map(function (t, i) { var d = J(P + t.key + '.sent', null); return '<button type="button" data-t="' + i + '" class="' + (i === cur ? 'on' : '') + '">' + esc(t.ten) + '<span class="s">' + t.total + ' câu' + (d ? ' · ✅ đã nộp' : '') + '</span></button>'; }).join('') + '</div>' +
       '<section class="who" id="who"><div class="ava">' + (acc.photo ? '<img src="' + esc(acc.photo) + '" alt="">' : '👋') + '</div><div class="wf">' +
       '<label for="ten">Họ và tên của em</label><input id="ten" value="' + esc(ten) + '" placeholder="VD: Nguyễn Văn An" autocomplete="name" enterkeyhint="done"' + (sent ? ' disabled' : '') + '><p class="wst" id="wst"></p></div></section>' +
-      '<p class="note">Đề này chưa có đáp án chính thức nên web <b>không chấm điểm ngay</b>. Thầy sẽ chấm và chữa ở buổi sau. Mỗi đề chỉ nộp <b>một lần</b>, nên em làm kỹ rồi hãy nộp nhé.</p><div id="kq">' + (sent ? '<div class="score"><p class="sent">✅ Em đã nộp ' + esc(T.ten) + ' lúc ' + new Date(sent.at).toLocaleString('vi-VN') + '. Cảm ơn em!</p></div>' : '') + '</div>';
+      '<p class="note">Bấm <b>Nộp bài</b> là web chấm điểm ngay, câu sai có viền đỏ và hiện đáp án đúng. Mỗi đề chỉ nộp <b>một lần</b> (gửi cho trung tâm lần đầu), nên em làm kỹ rồi hãy nộp nhé.</p><div id="kq">' + (sent ? '<div class="score"><div class="big">' + gotN(T, st) + '<small> / ' + T.total + '</small></div><p class="d">Điểm <b>' + Math.round(gotN(T, st) / T.total * 100) / 10 + ' / 10</b></p><p class="sent">✅ Đã nộp ' + esc(T.ten) + ' lúc ' + new Date(sent.at).toLocaleString('vi-VN') + '. Câu sai có viền đỏ bên dưới.</p></div>' : '') + '</div>';
     var ids = [];
     T.parts.forEach(function (p, pi) {
       var hasGap = /data-g=/.test(passageHtml(p));
@@ -100,6 +101,14 @@
     function count() { var d = ids.filter(function (n) { return st[n]; }).length; document.getElementById('cnt').textContent = d + '/' + ids.length + ' câu'; return d; }
     ids.forEach(function (n) { if (st[n]) app.querySelectorAll('.opt[data-q="' + n + '"][data-v="' + st[n] + '"]').forEach(function (x) { x.classList.add('on'); }); fill(n); });
     count();
+    if (sent) { var kk = KEY[T.key], ii = 0; T.parts.forEach(function (p) { p.cau.forEach(function (c) {
+      var ok = st[c.n] === kk[ii], q = $q(c.n); ii++;
+      app.querySelectorAll('.opt[data-q="' + c.n + '"]').forEach(function (x) { var v = x.getAttribute('data-v'); if (v === kk[ii - 1]) x.classList.add('ok'); else if (v === st[c.n]) x.classList.add('bad'); });
+      q.classList.add(ok ? 'right' : 'wrong');
+      if (!ok) q.insertAdjacentHTML('beforeend', '<p class="sent" style="margin:8px 0 0">❌ Đáp án đúng: <b>' + kk[ii - 1] + '. ' + esc(c.o[L.indexOf(kk[ii - 1])]) + '</b></p>');
+      var g = $g(c.n); if (g) { g.classList.add(ok ? 'ok' : 'bad'); if (!ok) g.querySelector('i').textContent = c.o[L.indexOf(kk[ii - 1])]; }
+      var d = app.querySelector('.pdot[data-j="' + c.n + '"]'); if (d) d.classList.add(ok ? 'ok' : 'bad');
+    }); }); }
     var act = null;
     function activate(n, scroll) {
       if (act) { var a = $q(act), b = $g(act); if (a) a.classList.remove('act'); if (b) b.classList.remove('act'); }
@@ -137,7 +146,7 @@
       T.parts.forEach(function (p) { p.cau.forEach(function (c) { fd.append('entry.' + c.e, c.full[L.indexOf(st[c.n])]); }); });
       fd.append('pageHistory', pgs.join(','));
       fetch('https://docs.google.com/forms/d/' + T.id + '/formResponse', { method: 'POST', mode: 'no-cors', body: fd }).then(function () {
-        sent = { at: new Date().toISOString() }; S(key + '.sent', sent);
+        sent = { at: new Date().toISOString(), a: st }; S(key + '.sent', sent);
         render(); window.scrollTo({ top: 0, behavior: 'smooth' });
       }, function () { btn.disabled = false; box.innerHTML = '<div class="score"><p class="sent">⚠️ Chưa gửi được, kiểm tra mạng rồi bấm Nộp bài lại nhé.</p></div>'; });
     };
