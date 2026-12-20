@@ -3636,5 +3636,2002 @@ var HW_LIST = [
     ]
    }
   ]
+ },
+ {
+  "id": "b7",
+  "buoi": 7,
+  "tieuDe": "Buổi 7 · Paraphrase Questions",
+  "phan": [
+   {
+    "ten": "Exercise 1 ⭐",
+    "hd": "Read the following passage about ethnic identity and mark the letter A, B, C, or D to indicate the correct answer to each of the questions from 1 to 8.",
+    "doan": "<h4>VIETNAMESE CULTURAL IDENTITY</h4><p><b>[1]</b> Vietnamese cultural identity is a rich and intricate tapestry that reflects the nation's long and storied history. Rooted in over a thousand years of civilization, Vietnam's cultural identity is a fusion of indigenous traditions and external influences, shaped by its geographical location and historical interactions.</p><p><b>[2]</b> First and foremost, at the heart of Vietnamese culture is a deep reverence for family and community. Confucian values emphasizing respect for elders, filial piety, and social harmony have played a pivotal role in shaping Vietnamese society. These values are reflected in the close-knit family structures, hierarchical relationships, and communal rituals that are integral to daily life.</p><p><b>[3]</b> Secondly, Vietnamese cuisine is celebrated worldwide for its exquisite flavors and diversity. With its emphasis on fresh ingredients, fragrant herbs, and balanced flavors, Vietnamese food tells a story of the country's agricultural heritage and regional variations. Iconic dishes like pho, banh mi, and spring rolls have become global favorites, representing the culinary artistry deeply ingrained in Vietnamese culture. Also, Vietnam's artistic expressions are equally captivating. Traditional art forms like water puppetry, silk painting, and folk music continue to thrive alongside contemporary artistic movements. <u>Ao dài, a graceful traditional dress, exemplifies the fusion of elegance and modesty in Vietnamese fashion, symbolizing cultural pride and identity.</u></p><p><b>[4]</b> Today, in the face of modernization and globalization, Vietnamese cultural identity remains resilient. While adapting to the challenges of the 21st century, the Vietnamese people continue to honor their traditions, celebrate their unique cultural expressions, and pass on their heritage to future generations, ensuring that their cultural identity remains vibrant and enduring.</p><p><i>(Adapted from Saigoneer)</i></p>",
+    "cau": [
+     {
+      "q": "The word \"indigenous\" in paragraph 1 is OPPOSITE in meaning to",
+      "o": [
+       "local",
+       "foreign",
+       "traditional",
+       "native"
+      ],
+      "a": "B",
+      "g": [
+       "K: indigenous = bản địa (thuộc về nơi đó từ xưa).",
+       "M: Trái nghĩa là foreign (nước ngoài). Câu gốc đặt \"indigenous traditions\" đối lập với \"external influences\" → gợi ý chính là \"bên ngoài\".",
+       "Loại A, D: local, native đồng nghĩa với indigenous. Loại C: traditional là truyền thống, không trái nghĩa.",
+       "VN: sự hòa trộn giữa truyền thống bản địa và ảnh hưởng từ bên ngoài."
+      ]
+     },
+     {
+      "q": "Which of the following is NOT mentioned as Confucian values emphasizing respect for?",
+      "o": [
+       "social harmony",
+       "individualism",
+       "elders",
+       "filial piety"
+      ],
+      "a": "B",
+      "g": [
+       "K: Confucian values, NOT mentioned.",
+       "S: đoạn 2 \"respect for elders, filial piety, and social harmony\".",
+       "M: A, C, D đều có trong câu. Individualism (chủ nghĩa cá nhân) không có, còn ngược với tinh thần đề cao gia đình, cộng đồng → B.",
+       "VN: Các giá trị Nho giáo đề cao kính trọng người lớn tuổi, lòng hiếu thảo và sự hòa thuận xã hội."
+      ]
+     },
+     {
+      "q": "The word \"reverence\" in paragraph 2 could be best replaced by",
+      "o": [
+       "criticism",
+       "admiration",
+       "disrespect",
+       "indifference"
+      ],
+      "a": "B",
+      "g": [
+       "K: reverence = sự tôn kính.",
+       "M: gần nghĩa nhất là admiration (sự ngưỡng mộ, kính trọng) → B.",
+       "Loại A criticism (chỉ trích), C disrespect (bất kính), D indifference (thờ ơ) đều mang nghĩa ngược.",
+       "VN: cốt lõi của văn hóa Việt là lòng tôn kính sâu sắc với gia đình và cộng đồng."
+      ]
+     },
+     {
+      "q": "Which of the following best paraphrases the underlined sentence in paragraph 3?",
+      "o": [
+       "As a traditional dress, the ao dai reflects the combination of sophistication and simplicity in Vietnamese fashion, representing the nation's cultural values.",
+       "The graceful ao dai, a traditional Vietnamese attire, signifies the blend of elegance and restraint, illustrating the pride and identity of Vietnamese culture.",
+       "The ao dai, a modern outfit inspired by Western fashion, represents the growing influence of foreign cultures on Vietnamese clothing.",
+       "The ao dai, known for its elegance and modesty, represents a blend of Vietnamese fashion that embodies cultural identity and pride."
+      ],
+      "a": "B",
+      "g": [
+       "BREAKDOWN: ao dài + graceful traditional dress · fusion of elegance and modesty · symbolizing cultural pride and identity.",
+       "MATCH: B đủ 3 ý: graceful/traditional attire · blend of elegance and restraint (modesty ≈ restraint) · pride and identity.",
+       "Loại A: \"sophistication and simplicity\" lệch nghĩa, \"cultural values\" chung chung. Loại C: sai hoàn toàn (modern, Western). Loại D: \"a blend of Vietnamese fashion\" sai, gốc là hòa quyện giữa thanh lịch và kín đáo.",
+       "VN: Áo dài, trang phục truyền thống duyên dáng, thể hiện sự hòa quyện giữa thanh lịch và kín đáo, tượng trưng cho niềm tự hào và bản sắc văn hóa."
+      ]
+     },
+     {
+      "q": "The word \"their\" in paragraph 4 refers to",
+      "o": [
+       "Agricultural heritage",
+       "Vietnamese cuisine",
+       "Vietnamese people",
+       "Traditional art forms"
+      ],
+      "a": "C",
+      "g": [
+       "K: \"their traditions\" (đoạn 4).",
+       "S (back-trace): chủ ngữ của câu là \"the Vietnamese people continue to honor their traditions\".",
+       "M: their = Vietnamese people → C.",
+       "VN: người Việt vẫn tôn vinh truyền thống của họ."
+      ]
+     },
+     {
+      "q": "Which of the following is TRUE according to the passage?",
+      "o": [
+       "Water puppetry is no longer practiced in Vietnam.",
+       "Vietnamese cultural identity is static and unchanging.",
+       "Vietnamese cuisine has gained international recognition.",
+       "Modernization has completely erased Vietnamese traditions."
+      ],
+      "a": "C",
+      "g": [
+       "K: TRUE → so từng đáp án với bài.",
+       "S: đoạn 3 \"Vietnamese cuisine is celebrated worldwide… have become global favorites\".",
+       "M: C đúng (celebrated worldwide = international recognition). A sai: múa rối nước \"continue to thrive\". B sai: bản sắc biết thích nghi (adapting). D sai: bản sắc \"remains resilient\".",
+       "VN: Ẩm thực Việt Nam đã được thế giới công nhận."
+      ]
+     },
+     {
+      "q": "In which paragraph does the writer mention a present concession relationship?",
+      "o": [
+       "Paragraph 2",
+       "Paragraph 1",
+       "Paragraph 4",
+       "Paragraph 3"
+      ],
+      "a": "C",
+      "g": [
+       "K: present concession = quan hệ nhượng bộ ở hiện tại (While…, …).",
+       "S: đoạn 4 \"While adapting to the challenges of the 21st century, the Vietnamese people continue to honor their traditions\".",
+       "M: While + nhượng bộ ở thì hiện tại → đoạn 4 → C (Paragraph 4).",
+       "VN: Dù thích nghi với thách thức của thế kỷ 21, người Việt vẫn giữ gìn truyền thống."
+      ]
+     },
+     {
+      "q": "In which paragraph does the writer state that Vietnamese cultural identity is influenced by both internal and external factors?",
+      "o": [
+       "Paragraph 1",
+       "Paragraph 3",
+       "Paragraph 4",
+       "Paragraph 2"
+      ],
+      "a": "A",
+      "g": [
+       "K: internal and external factors.",
+       "S: đoạn 1 \"a fusion of indigenous traditions and external influences\".",
+       "M: indigenous = internal, external influences = external → Paragraph 1 → A.",
+       "VN: Bản sắc văn hóa Việt là sự kết hợp giữa truyền thống bản địa và ảnh hưởng bên ngoài."
+      ]
+     }
+    ]
+   },
+   {
+    "ten": "Exercise 2 ⭐⭐",
+    "hd": "Read the following passage about ethnic identity and mark the letter A, B, C, or D to indicate the correct answer to each of the questions from 1 to 8.",
+    "doan": "<p><b>[1]</b> In today’s interconnected world, multiculturalism has become increasingly prevalent as people from diverse cultural backgrounds live and work together in the same communities. Multiculturalism fosters cultural diversity, promoting understanding and tolerance among individuals with different perspectives and traditions. However, while multiculturalism brings many benefits, it also poses certain challenges that need to be addressed to achieve a harmonious society.</p><p><b>[2]</b> One of the key benefits of multiculturalism is the enrichment of society through diverse perspectives. Different cultural backgrounds contribute unique ideas, art forms, and traditions, which can lead to a more vibrant and innovative community. For instance, diverse viewpoints in the workplace often drive creativity and lead to better problem-solving solutions. Additionally, exposure to various cultures can increase people's awareness and acceptance of others, thus reducing discrimination and promoting social cohesion.</p><p><b>[3]</b> However, a multicultural society is not without its challenges. Language barriers, for example, can hinder communication and understanding among individuals. Miscommunication due to language differences can lead to misunderstandings or even conflicts. Furthermore, people may feel divided by their cultural identities, which can create a sense of “us versus them”. Some argue that without efforts to bridge cultural differences, multiculturalism might unintentionally lead to social fragmentation.</p><p><b>[4]</b> To foster a successful multicultural society, it is essential to promote inclusive policies and encourage intercultural dialogue. Schools and workplaces can play a significant role by celebrating diversity and teaching cultural understanding. <u>When people actively engage with different cultures, they are more likely to find common ground and develop mutual respect, which helps create a stronger, more unified community.</u></p>",
+    "cau": [
+     {
+      "q": "The phrase \"social cohesion\" in paragraph 2 could be best replaced by ____.",
+      "o": [
+       "social conflict",
+       "cultural diversity",
+       "cultural competition",
+       "social unity"
+      ],
+      "a": "D",
+      "g": [
+       "K: social cohesion = sự gắn kết xã hội.",
+       "M: social unity (sự đoàn kết xã hội) → D.",
+       "Loại A social conflict (xung đột, trái nghĩa). B, C không cùng nghĩa.",
+       "VN: giảm phân biệt đối xử và thúc đẩy sự gắn kết xã hội."
+      ]
+     },
+     {
+      "q": "According to paragraph 2, which of the following is NOT an advantage of multiculturalism?",
+      "o": [
+       "Better problem-solving skills",
+       "Enhanced creativity",
+       "Encouragement of discrimination",
+       "Increased awareness of other cultures"
+      ],
+      "a": "C",
+      "g": [
+       "K: NOT an advantage (đoạn 2).",
+       "S: đoạn 2 nhắc creativity, better problem-solving, awareness and acceptance… \"reducing discrimination\".",
+       "M: Bài nói giảm phân biệt đối xử, không phải khuyến khích → C là ý không có (còn ngược).",
+       "VN: Đa văn hóa giúp giảm phân biệt đối xử, chứ không khuyến khích nó."
+      ]
+     },
+     {
+      "q": "Which of the following best summarizes paragraph 3?",
+      "o": [
+       "Multiculturalism creates a divide in society, making communication difficult.",
+       "Multiculturalism allows seamless interaction across cultural and language differences.",
+       "Multiculturalism faces language and identity barriers that may lead to social fragmentation.",
+       "Multiculturalism strengthens communication and understanding without any challenges."
+      ],
+      "a": "C",
+      "g": [
+       "K: summarize paragraph 3.",
+       "S: câu chủ đề \"a multicultural society is not without its challenges\" + language barriers + divided identities + \"social fragmentation\".",
+       "M: C gom đủ: rào cản ngôn ngữ và bản sắc, có thể dẫn đến chia rẽ xã hội.",
+       "Loại A: quá khẳng định (creates a divide). B, D: ngược ý đoạn (không có thách thức).",
+       "VN: Đa văn hóa gặp rào cản ngôn ngữ và bản sắc, có thể dẫn đến chia rẽ xã hội."
+      ]
+     },
+     {
+      "q": "The word \"fragmentation\" in paragraph 3 is CLOSEST in meaning to ____.",
+      "o": [
+       "similarity",
+       "division",
+       "cooperation",
+       "unity"
+      ],
+      "a": "B",
+      "g": [
+       "K: fragmentation = sự phân mảnh, chia rẽ.",
+       "M: division (sự chia rẽ) → B.",
+       "Loại D unity (đoàn kết, trái nghĩa), C cooperation (hợp tác), A similarity (giống nhau).",
+       "VN: đa văn hóa có thể vô tình dẫn đến chia rẽ xã hội."
+      ]
+     },
+     {
+      "q": "The word \"they\" in paragraph 4 refers to ____.",
+      "o": [
+       "people",
+       "workplaces",
+       "policies",
+       "schools"
+      ],
+      "a": "A",
+      "g": [
+       "K: \"they are more likely…\" (đoạn 4).",
+       "S: \"When people actively engage with different cultures, they are more likely to find common ground\".",
+       "M: they = people → A.",
+       "VN: Khi con người chủ động tiếp xúc với các nền văn hóa khác, họ dễ tìm được điểm chung hơn."
+      ]
+     },
+     {
+      "q": "Which of the following is TRUE according to the passage?",
+      "o": [
+       "Schools should avoid addressing cultural differences to maintain harmony.",
+       "Multiculturalism leads to isolation rather than promoting social connections.",
+       "A multicultural society guarantees equal understanding among all cultural groups.",
+       "Language differences in multicultural societies can sometimes cause misunderstandings."
+      ],
+      "a": "D",
+      "g": [
+       "K: TRUE.",
+       "S: đoạn 3 \"Miscommunication due to language differences can lead to misunderstandings\".",
+       "M: D đúng. A ngược (trường học nên dạy hiểu biết văn hóa). B ngược (đa văn hóa thúc đẩy gắn kết). C sai vì \"guarantees\" quá tuyệt đối.",
+       "VN: Khác biệt ngôn ngữ đôi khi gây hiểu lầm."
+      ]
+     },
+     {
+      "q": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+      "o": [
+       "People engaging with different cultures can lessen cultural respect.",
+       "Schools and workplaces should limit exposure to diverse cultures.",
+       "Experiencing various cultures increases understanding and strengthens communities.",
+       "Multicultural societies struggle with finding mutual understanding among people."
+      ],
+      "a": "C",
+      "g": [
+       "BREAKDOWN: When people engage with different cultures · find common ground and develop mutual respect · create a stronger, more unified community.",
+       "MATCH: C \"Experiencing various cultures (engage) increases understanding (common ground, respect) and strengthens communities (stronger, unified)\".",
+       "Loại A (lessen respect), B (limit exposure), D (struggle) đều ngược nghĩa.",
+       "VN: Trải nghiệm nhiều nền văn hóa giúp tăng hiểu biết và gắn kết cộng đồng."
+      ]
+     },
+     {
+      "q": "Which of the following best summarizes the passage?",
+      "o": [
+       "Multiculturalism complicates communication and brings little benefit to modern society.",
+       "Multiculturalism limits individuals' understanding of other cultures and increases social tension.",
+       "A multicultural society promotes complete unity and eliminates social barriers.",
+       "Multiculturalism enhances society by bringing diversity and creativity, though it requires proactive measures to address language and identity challenges"
+      ],
+      "a": "D",
+      "g": [
+       "K: summarize the passage → mở bài + thân bài + kết bài.",
+       "S: Đ1 lợi ích và thách thức · Đ2 lợi ích · Đ3 thách thức · Đ4 giải pháp chủ động.",
+       "M: D có đủ: enhances society (diversity, creativity) + requires proactive measures (language, identity).",
+       "Loại A, B: ngược (ít lợi ích, tăng căng thẳng). Loại C: quá tuyệt đối (complete unity, eliminates).",
+       "VN: Đa văn hóa làm xã hội phong phú, nhưng cần biện pháp chủ động để giải quyết thách thức ngôn ngữ và bản sắc."
+      ]
+     }
+    ]
+   },
+   {
+    "ten": "Exercise 3 ⭐⭐⭐",
+    "hd": "Read the following passage about the urban shift and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following Questions.",
+    "doan": "<h4>LIVING IN A MULTICULTURAL WORLD</h4><p><b>[1]</b> In today's interconnected society, multiculturalism has become a defining feature of many countries. It refers to the coexistence of diverse cultural, ethnic, and religious groups within a community. This diversity enriches societies, fostering creativity, innovation, and global understanding. However, living in a multicultural world also presents challenges, such as the need to balance cultural preservation with social integration.</p><p><b>[2]</b> One significant advantage of multiculturalism is the opportunity for cultural exchange. People from different backgrounds can share traditions, cuisine, art, and perspectives, broadening their understanding of the world. For example, international festivals and food markets often showcase the vibrant diversity of a community, promoting appreciation and respect for different cultures. Such exchanges contribute to a richer, more inclusive society.</p><p><b>[3]</b> However, multiculturalism also requires individuals and societies to navigate potential challenges. Misunderstandings, cultural clashes, and prejudice can arise in multicultural settings. For instance, differing values or customs might lead to tensions or conflicts. To address these issues, <u>education and dialogue are essential to resolving cultural misunderstandings.</u> Schools and workplaces can play a critical role by fostering inclusivity and teaching cultural awareness.</p><p><b>[4]</b> Multiculturalism also brings economic benefits. Diverse teams in workplaces often bring unique skills and perspectives, leading to increased creativity and problem-solving abilities. Moreover, tourism thrives in multicultural areas, as visitors are drawn to the rich tapestry of cultures and traditions.</p><p><b>[5]</b> Living in a multicultural world teaches us that diversity is not something to fear but to celebrate. By embracing and learning from our differences, we can build stronger, more harmonious communities. While challenges exist, the benefits of multiculturalism far outweigh the difficulties, making it a vital component of a thriving modern society.</p>",
+    "cau": [
+     {
+      "q": "Which of the following is TRUE according to the passage?",
+      "o": [
+       "Cultural differences always lead to conflict.",
+       "Schools rarely promote inclusivity.",
+       "Diversity can enhance creativity in workplaces.",
+       "Multiculturalism has no economic benefits."
+      ],
+      "a": "C",
+      "g": [
+       "K: TRUE.",
+       "S: đoạn 4 \"Diverse teams in workplaces often bring… increased creativity\".",
+       "M: C đúng. A sai \"always\". B ngược (trường học đóng vai trò quan trọng). D ngược (có lợi ích kinh tế).",
+       "VN: Sự đa dạng có thể thúc đẩy sáng tạo ở nơi làm việc."
+      ]
+     },
+     {
+      "q": "According to paragraph 2, which of the following is NOT an example of cultural exchange?",
+      "o": [
+       "sharing cuisine",
+       "hosting international festivals",
+       "teaching cultural awareness",
+       "exploring different traditions"
+      ],
+      "a": "C",
+      "g": [
+       "K: NOT an example of cultural exchange (đoạn 2).",
+       "S: đoạn 2 \"share traditions, cuisine, art… international festivals and food markets\".",
+       "M: \"teaching cultural awareness\" nằm ở đoạn 3 (giải pháp của trường học), không phải ví dụ giao lưu ở đoạn 2 → C.",
+       "VN: Dạy nhận thức văn hóa không phải ví dụ về giao lưu văn hóa trong đoạn 2."
+      ]
+     },
+     {
+      "q": "The word \"prejudice\" in paragraph 3 is OPPOSITE in meaning to",
+      "o": [
+       "bias",
+       "fairness",
+       "ignorance",
+       "intolerance"
+      ],
+      "a": "B",
+      "g": [
+       "K: prejudice = định kiến.",
+       "M: trái nghĩa là fairness (sự công bằng) → B.",
+       "Loại A bias (thiên vị, đồng nghĩa), D intolerance (không khoan dung, cùng nhóm nghĩa xấu), C ignorance (thiếu hiểu biết).",
+       "VN: hiểu lầm, xung đột văn hóa và định kiến có thể xuất hiện."
+      ]
+     },
+     {
+      "q": "Which of the following best summarises paragraph 2?",
+      "o": [
+       "The benefits of cultural exchange in diverse societies",
+       "The role of schools in promoting cultural understanding",
+       "The challenges posed by cultural differences",
+       "The importance of preserving traditional cultures"
+      ],
+      "a": "A",
+      "g": [
+       "K: summarize paragraph 2.",
+       "S: câu chủ đề \"One significant advantage of multiculturalism is the opportunity for cultural exchange\".",
+       "M: A \"lợi ích của giao lưu văn hóa\" → khớp.",
+       "Loại B (trường học → đoạn 3), C (thách thức → đoạn 3), D (bảo tồn truyền thống, không phải ý chính).",
+       "VN: Lợi ích của giao lưu văn hóa trong xã hội đa dạng."
+      ]
+     },
+     {
+      "q": "The word \"it\" in paragraph 5 refers to",
+      "o": [
+       "learning from differences",
+       "a thriving society",
+       "building stronger communities",
+       "multiculturalism"
+      ],
+      "a": "D",
+      "g": [
+       "K: \"making it a vital component\" (đoạn cuối).",
+       "S (back-trace): \"the benefits of multiculturalism far outweigh the difficulties, making it a vital component of a thriving modern society\".",
+       "M: it = multiculturalism → D.",
+       "VN: lợi ích của đa văn hóa lớn hơn nhiều so với khó khăn, khiến nó trở thành thành phần thiết yếu."
+      ]
+     },
+     {
+      "q": "Which of the following best paraphrases the sentence in bold in paragraph 3? \"Education and dialogue are essential to resolving cultural misunderstandings.\"",
+      "o": [
+       "Education alone can eliminate cultural misunderstandings.",
+       "Schools should focus on promoting one culture over others.",
+       "Cultural misunderstandings cannot be resolved through dialogue.",
+       "Open communication and learning are key to overcoming cultural differences."
+      ],
+      "a": "D",
+      "g": [
+       "BREAKDOWN: education and dialogue · essential · resolving cultural misunderstandings.",
+       "MATCH: D \"Open communication (dialogue) and learning (education) are key (essential) to overcoming (resolving) cultural differences\".",
+       "Loại A: \"alone\" sai (gốc có cả dialogue). B, C: ngược nghĩa.",
+       "VN: Giáo dục và đối thoại là chìa khóa để vượt qua hiểu lầm văn hóa."
+      ]
+     },
+     {
+      "q": "Which of the following best summarises the passage?",
+      "o": [
+       "Multiculturalism fosters global understanding and economic development, but the inability to fully address cultural clashes and misunderstandings can hinder social cohesion.",
+       "Despite the challenges it presents, multiculturalism ultimately enhances society by fostering cultural exchange, economic growth, and a more harmonious community when managed effectively.",
+       "The coexistence of diverse cultural groups strengthens communities by enhancing creativity and inclusivity, though prejudice and conflict remain persistent obstacles.",
+       "While multiculturalism enriches societies by promoting cultural exchange and economic growth, it also presents challenges that require education and dialogue to ensure social harmony."
+      ],
+      "a": "D",
+      "g": [
+       "K: summarise the passage.",
+       "S: lợi ích (giao lưu, kinh tế) + thách thức + giải pháp (education, dialogue) + kết: lợi ích lớn hơn khó khăn.",
+       "M: D có đủ cả lợi ích, thách thức và giải pháp giáo dục, đối thoại.",
+       "Loại A: nhấn vào \"inability to fully address\", ngược ý kết. C: thiếu giải pháp, \"remain persistent obstacles\" quá bi quan. B: gần đúng nhưng thiếu vai trò giáo dục và đối thoại mà bài nhấn mạnh.",
+       "VN: Đa văn hóa làm giàu xã hội nhưng cũng có thách thức, cần giáo dục và đối thoại để giữ hòa hợp."
+      ]
+     },
+     {
+      "q": "The phrase \"coexistence of diverse cultural groups\" in paragraph 1 could be best replaced by",
+      "o": [
+       "cultural isolation",
+       "conflict between communities",
+       "separation of ethnic groups",
+       "living together peacefully"
+      ],
+      "a": "D",
+      "g": [
+       "K: coexistence = cùng tồn tại.",
+       "M: living together peacefully (chung sống hòa bình) → D.",
+       "Loại A isolation, B conflict, C separation đều ngược nghĩa.",
+       "VN: sự cùng chung sống của nhiều nhóm văn hóa khác nhau."
+      ]
+     }
+    ]
+   },
+   {
+    "ten": "Chuẩn bị · Activity 1",
+    "hd": "Choose the correct word in brackets to complete each sentence.",
+    "cau": [
+     {
+      "q": "Plastic pollution has a serious ________ on marine life.",
+      "o": [
+       "affect",
+       "effect"
+      ],
+      "a": "B",
+      "g": [
+       "C: Sau \"a serious\" cần danh từ.",
+       "P: effect (n) = tác động; affect là động từ. Cụm: have an effect on. Chốt B."
+      ]
+     },
+     {
+      "q": "Factories should reduce the amount of carbon dioxide they ________ into the air.",
+      "o": [
+       "emit",
+       "admit"
+      ],
+      "a": "A",
+      "g": [
+       "C: Động từ đi với khí thải CO2.",
+       "P: emit = thải ra; admit = thừa nhận. Chốt A."
+      ]
+     },
+     {
+      "q": "Cutting down forests on a large scale, known as ________, destroys the habitats of many species.",
+      "o": [
+       "deforestation",
+       "reforestation"
+      ],
+      "a": "A",
+      "g": [
+       "C: Chặt phá rừng quy mô lớn.",
+       "P: deforestation = phá rừng; reforestation = trồng lại rừng. Chốt A."
+      ]
+     },
+     {
+      "q": "Solar and wind power are ________ sources of energy because they never run out.",
+      "o": [
+       "renewable",
+       "disposable"
+      ],
+      "a": "A",
+      "g": [
+       "C: \"never run out\" = không bao giờ cạn.",
+       "P: renewable = tái tạo được; disposable = dùng một lần. Chốt A."
+      ]
+     },
+     {
+      "q": "Governments need to ________ natural resources so that future generations can use them.",
+      "o": [
+       "conserve",
+       "consume"
+      ],
+      "a": "A",
+      "g": [
+       "C: Để thế hệ sau còn dùng được.",
+       "P: conserve = bảo tồn, tiết kiệm; consume = tiêu thụ. Chốt A."
+      ]
+     },
+     {
+      "q": "Many rivers have been ________ with chemicals from nearby factories.",
+      "o": [
+       "contaminated",
+       "decorated"
+      ],
+      "a": "A",
+      "g": [
+       "C: Sông bị … hóa chất.",
+       "P: contaminated = bị ô nhiễm; decorated = được trang trí. Chốt A."
+      ]
+     },
+     {
+      "q": "A long period of ________ leaves farmland dry and causes crops to fail.",
+      "o": [
+       "drought",
+       "flood"
+      ],
+      "a": "A",
+      "g": [
+       "C: \"leaves farmland dry\" = làm đất khô.",
+       "P: drought = hạn hán; flood = lũ lụt (ngược). Chốt A."
+      ]
+     },
+     {
+      "q": "We need to find ways to use energy more ________.",
+      "o": [
+       "efficient",
+       "efficiently"
+      ],
+      "a": "B",
+      "g": [
+       "C: Bổ nghĩa cho động từ \"use\" → cần trạng từ.",
+       "P: efficiently (adv). Chốt B."
+      ]
+     }
+    ]
+   },
+   {
+    "ten": "Chuẩn bị · Activity 2",
+    "hd": "Choose the correct logical connector to complete each sentence.",
+    "cau": [
+     {
+      "q": "Many families recycle household waste. ________, most ocean pollution comes from industry.",
+      "o": [
+       "However",
+       "Therefore"
+      ],
+      "a": "A",
+      "g": [
+       "C: Hai vế đối lập: gia đình tái chế ↔ ô nhiễm chủ yếu từ công nghiệp.",
+       "P: However = tuy nhiên. Chốt A."
+      ]
+     },
+     {
+      "q": "Global temperatures are rising. ________, sea levels are going up.",
+      "o": [
+       "As a result",
+       "In contrast"
+      ],
+      "a": "A",
+      "g": [
+       "C: Nhiệt độ tăng → nước biển dâng: nguyên nhân → kết quả.",
+       "P: As a result = kết quả là. Chốt A."
+      ]
+     },
+     {
+      "q": "Wealthy countries can afford green technology. ________, poorer nations often lack the funds.",
+      "o": [
+       "In contrast",
+       "For example"
+      ],
+      "a": "A",
+      "g": [
+       "C: Nước giàu ↔ nước nghèo: so sánh đối lập.",
+       "P: In contrast = ngược lại. Chốt A."
+      ]
+     },
+     {
+      "q": "Governments can encourage recycling in several ways. ________, they can offer tax benefits to companies that use recycled materials.",
+      "o": [
+       "For example",
+       "However"
+      ],
+      "a": "A",
+      "g": [
+       "C: Câu sau là một cách cụ thể của câu trước.",
+       "P: For example = ví dụ. Chốt A."
+      ]
+     },
+     {
+      "q": "Cars release harmful gases into the air. ________, factories produce huge amounts of smoke.",
+      "o": [
+       "In addition",
+       "Otherwise"
+      ],
+      "a": "A",
+      "g": [
+       "C: Thêm một nguồn ô nhiễm nữa.",
+       "P: In addition = thêm vào đó. Chốt A."
+      ]
+     },
+     {
+      "q": "We must act now; ________, the damage to the environment may become irreversible.",
+      "o": [
+       "otherwise",
+       "moreover"
+      ],
+      "a": "A",
+      "g": [
+       "C: Phải hành động ngay; nếu không thì…",
+       "P: otherwise = nếu không thì. Chốt A."
+      ]
+     },
+     {
+      "q": "________ electric cars are expensive, more and more people are buying them.",
+      "o": [
+       "Although",
+       "Despite"
+      ],
+      "a": "A",
+      "g": [
+       "C: Chỗ trống đứng trước một mệnh đề (S + V).",
+       "P: Although + mệnh đề; Despite + danh từ/V-ing. Chốt A."
+      ]
+     },
+     {
+      "q": "Plastic bags take hundreds of years to break down. ________, many cities have banned them.",
+      "o": [
+       "Therefore",
+       "Besides"
+      ],
+      "a": "A",
+      "g": [
+       "C: Phân hủy lâu → nhiều thành phố cấm: nguyên nhân → kết quả.",
+       "P: Therefore = vì vậy. Chốt A."
+      ]
+     }
+    ]
+   },
+   {
+    "ten": "Chuẩn bị · Activity 3",
+    "hd": "Read the sentences and choose what the bolded pronoun refers to.",
+    "cau": [
+     {
+      "q": "Scientists have studied coral reefs for decades. They have found that rising sea temperatures cause coral bleaching.",
+      "o": [
+       "scientists",
+       "coral reefs",
+       "decades"
+      ],
+      "a": "A",
+      "g": [
+       "S (back-trace): ai \"have found\"? → người nghiên cứu.",
+       "P: They = scientists. Chốt A."
+      ]
+     },
+     {
+      "q": "Plastic waste is a growing problem. It harms wildlife and pollutes beaches.",
+      "o": [
+       "plastic waste",
+       "wildlife",
+       "beaches"
+      ],
+      "a": "A",
+      "g": [
+       "S: cái gì \"harms wildlife\"? → rác nhựa.",
+       "P: It = plastic waste. Chốt A."
+      ]
+     },
+     {
+      "q": "More than 190 countries have signed the Paris Agreement. This shows a global commitment to fighting climate change.",
+      "o": [
+       "the Paris Agreement",
+       "the fact that many countries have signed the agreement",
+       "climate change"
+      ],
+      "a": "B",
+      "g": [
+       "S: This thay cho cả ý câu trước (việc hơn 190 nước đã ký).",
+       "P: Chốt B, không chỉ là tên hiệp định."
+      ]
+     },
+     {
+      "q": "Farmers use pesticides to protect their crops, but these can pollute nearby rivers.",
+      "o": [
+       "farmers",
+       "crops",
+       "pesticides"
+      ],
+      "a": "C",
+      "g": [
+       "S: thứ gì \"can pollute nearby rivers\"? → thuốc trừ sâu.",
+       "P: these = pesticides. Chốt C."
+      ]
+     },
+     {
+      "q": "Wind turbines produce electricity without burning fuel. Their main disadvantage is the noise they make.",
+      "o": [
+       "wind turbines",
+       "electricity",
+       "fuel"
+      ],
+      "a": "A",
+      "g": [
+       "S: \"Their main disadvantage is the noise they make\" → thứ phát ra tiếng ồn.",
+       "P: Their = wind turbines. Chốt A."
+      ]
+     },
+     {
+      "q": "Some factories dump waste into rivers, which kills fish and damages ecosystems.",
+      "o": [
+       "some factories",
+       "dumping waste into rivers",
+       "Some factories dump waste into rivers"
+      ],
+      "a": "C",
+      "g": [
+       "S: \", which\" sau dấu phẩy thay cho cả mệnh đề phía trước.",
+       "P: Cả hành động \"Some factories dump waste into rivers\" gây chết cá. Chốt C."
+      ]
+     },
+     {
+      "q": "The air in big cities is often more polluted than that in rural areas.",
+      "o": [
+       "big cities",
+       "the air",
+       "pollution"
+      ],
+      "a": "B",
+      "g": [
+       "S: \"that\" dùng thay danh từ đã nhắc để so sánh: the air in cities vs that (the air) in rural areas.",
+       "P: Chốt B."
+      ]
+     },
+     {
+      "q": "Recycling and composting reduce landfill waste. Both are easy to do at home.",
+      "o": [
+       "recycling and composting",
+       "landfill waste",
+       "home"
+      ],
+      "a": "A",
+      "g": [
+       "S: Both = cả hai thứ vừa nhắc.",
+       "P: recycling and composting. Chốt A."
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b8",
+  "buoi": 8,
+  "tieuDe": "Buổi 8 · Sentence Insertion",
+  "phan": [
+   {
+    "ten": "Exercise 1 ⭐",
+    "hd": "Read the following passage and mark the letter A, B, C, or D to indicate the correct answer to each of the questions from 1 to 8.",
+    "doan": "<p><b>[1]</b> <b>(I)</b> Climate change is one of the most pressing challenges of our time, affecting ecosystems, biodiversity, and human communities across the globe. <b>(II)</b> Scientists warn that unless greenhouse gas emissions are significantly reduced, the Earth's climate may experience irreversible damage. <b>(III)</b> The consequences of climate change are widespread, impacting weather patterns, agricultural productivity, and health conditions worldwide. <b>(IV)</b></p><p><b>[2]</b> One of the primary causes of climate change is the burning of fossil fuels, such as coal, oil, and gas, which releases large amounts of carbon dioxide (CO2) into the atmosphere. This gas traps heat, leading to a rise in global temperatures, a phenomenon known as global warming. Another major contributor is deforestation as trees play a critical role in absorbing CO2. When forests are destroyed, that CO2 is released, adding to the atmosphere's greenhouse effect.</p><p><b>[3]</b> The impacts of climate change are already evident in various forms. Rising sea levels are causing coastal erosion and increasing the frequency of flooding, which endangers millions living in low-lying areas. Additionally, extreme weather events like hurricanes, droughts, and heatwaves are becoming more common and severe. These events not only damage infrastructure but also pose serious risks to human health and food security.</p><p><b>[4]</b> <u>Addressing climate change requires a collaborative global response.</u> Many governments have joined international agreements, like the Paris Agreement, aiming to limit global temperature rise and reduce emissions. However, it is crucial for individuals and businesses to also play a part by reducing their carbon footprint through actions such as conserving energy, reducing waste, and supporting renewable energy sources.</p><p><i>(Adapted from Climate and Human Impact)</i></p>",
+    "cau": [
+     {
+      "q": "Where in paragraph 1 does the following sentence best fit? Rapid industrial-development and population growth have accelerated the accumulation of greenhouse gases.",
+      "o": [
+       "(I)",
+       "(II)",
+       "(III)",
+       "(IV)"
+      ],
+      "a": "B",
+      "g": [
+       "K: câu cần chèn nói về nguyên nhân: công nghiệp, dân số → khí nhà kính tích tụ.",
+       "COHESION LINK: câu (II) sau đó \"Scientists warn that unless greenhouse gas emissions are significantly reduced…\" nối tiếp ý khí nhà kính tăng.",
+       "M: đặt ở (II): câu 1 nêu vấn đề → câu chèn nêu nguyên nhân → câu cảnh báo. Chốt B.",
+       "VN: Công nghiệp hóa nhanh và gia tăng dân số đã đẩy nhanh sự tích tụ khí nhà kính."
+      ]
+     },
+     {
+      "q": "The phrase \"traps heat\" in paragraph 2 could be best replaced by",
+      "o": [
+       "absorbs energy",
+       "lets out warmth",
+       "reduces temperature",
+       "blocks sunlight"
+      ],
+      "a": "A",
+      "g": [
+       "K: traps heat = giữ nhiệt lại.",
+       "M: absorbs energy (hấp thụ năng lượng) gần nhất → A.",
+       "Loại B lets out warmth (thải nhiệt ra, ngược), C, D sai nghĩa.",
+       "VN: Khí này giữ nhiệt, làm nhiệt độ toàn cầu tăng."
+      ]
+     },
+     {
+      "q": "The word \"their\" in paragraph 4 refers to",
+      "o": [
+       "deforestation's",
+       "individuals and businesses'",
+       "fossil fuel combustion's",
+       "greenhouse gases'"
+      ],
+      "a": "B",
+      "g": [
+       "K: \"reducing their carbon footprint\".",
+       "S (back-trace): \"it is crucial for individuals and businesses to also play a part by reducing their carbon footprint\".",
+       "M: their = individuals and businesses → B.",
+       "VN: cá nhân và doanh nghiệp cũng cần góp phần giảm lượng khí thải carbon của mình."
+      ]
+     },
+     {
+      "q": "According to paragraph 2, which of the following is NOT a cause of climate change?",
+      "o": [
+       "burning fossil fuels",
+       "rising sea levels",
+       "deforestation",
+       "increased CO2 levels"
+      ],
+      "a": "B",
+      "g": [
+       "K: NOT a cause (đoạn 2).",
+       "S: đoạn 2 nêu nguyên nhân: burning fossil fuels, CO2, deforestation.",
+       "M: rising sea levels là HẬU QUẢ (đoạn 3), không phải nguyên nhân → B.",
+       "VN: Nước biển dâng là hậu quả chứ không phải nguyên nhân."
+      ]
+     },
+     {
+      "q": "Which of the following best summarizes paragraph 3?",
+      "o": [
+       "The rising sea levels threaten coastlines and biodiversity.",
+       "Climate change is creating both environmental and human health challenges.",
+       "Increased CO2 levels lead to more frequent weather disasters.",
+       "Global warming affects agriculture, health, and living conditions."
+      ],
+      "a": "B",
+      "g": [
+       "K: summarize paragraph 3.",
+       "S: câu chủ đề \"impacts are already evident\" + nước biển dâng, thời tiết cực đoan + \"risks to human health and food security\".",
+       "M: B gom cả tác động môi trường và sức khỏe con người.",
+       "Loại A, C: chỉ 1 chi tiết (Too Narrow). D: \"agriculture\" không phải ý chính của đoạn.",
+       "VN: Biến đổi khí hậu gây ra thách thức cả về môi trường lẫn sức khỏe con người."
+      ]
+     },
+     {
+      "q": "The word \"evident\" in paragraph 3 is OPPOSITE in meaning to",
+      "o": [
+       "obscure",
+       "obvious",
+       "noticeable",
+       "clear"
+      ],
+      "a": "A",
+      "g": [
+       "K: evident = rõ ràng.",
+       "M: trái nghĩa là obscure (mơ hồ, khó thấy) → A.",
+       "Loại B obvious, C noticeable, D clear đều đồng nghĩa.",
+       "VN: Tác động của biến đổi khí hậu đã thấy rõ."
+      ]
+     },
+     {
+      "q": "Which of the following is TRUE according to the passage?",
+      "o": [
+       "Industrialization has decreased the rate of greenhouse gas emissions.",
+       "Only governments can effectively reduce climate change effects.",
+       "Extreme weather events are becoming more frequent due to climate change.",
+       "Climate change impacts are limited to environmental issues."
+      ],
+      "a": "C",
+      "g": [
+       "K: TRUE.",
+       "S: đoạn 3 \"extreme weather events… are becoming more common and severe\".",
+       "M: C đúng. A ngược. B sai \"only governments\" (bài nói cá nhân, doanh nghiệp cũng cần). D sai vì còn ảnh hưởng sức khỏe, an ninh lương thực.",
+       "VN: Thời tiết cực đoan ngày càng thường xuyên do biến đổi khí hậu."
+      ]
+     },
+     {
+      "q": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+      "o": [
+       "An effective solution to climate change must involve collective efforts.",
+       "Limiting global warming will require individuals to take immediate action.",
+       "All people should participate in international climate agreements.",
+       "Each country must independently work on climate change solutions."
+      ],
+      "a": "A",
+      "g": [
+       "BREAKDOWN: addressing climate change · requires · a collaborative global response.",
+       "MATCH: A \"An effective solution (addressing) must involve (requires) collective efforts (collaborative response)\".",
+       "Loại B (chỉ cá nhân), C (tham gia hiệp định, lệch ý), D (independently, ngược collaborative).",
+       "VN: Giải quyết biến đổi khí hậu đòi hỏi nỗ lực chung toàn cầu."
+      ]
+     },
+     {
+      "q": "Which of the following best summarizes the passage?",
+      "o": [
+       "The increase in greenhouse gases, driven by industrial growth, is causing significant environmental challenges, calling for a cooperative global response.",
+       "Fossil fuels and deforestation are key causes of climate change, which governments can only address through international agreements.",
+       "The Paris Agreement aims to limit global warming by encouraging businesses to switch to renewable energy sources.",
+       "Climate change impacts are mostly related to the natural environment, with minimal effects on human communities and health."
+      ],
+      "a": "A",
+      "g": [
+       "K: summarize the passage.",
+       "S: Đ1 vấn đề · Đ2 nguyên nhân (khí nhà kính) · Đ3 hậu quả · Đ4 cần hợp tác toàn cầu.",
+       "M: A đủ nguyên nhân + hậu quả + giải pháp hợp tác.",
+       "Loại B \"only through international agreements\" (sai). C chỉ 1 chi tiết. D ngược (có ảnh hưởng con người).",
+       "VN: Khí nhà kính tăng do công nghiệp gây thách thức môi trường lớn, cần hành động chung."
+      ]
+     }
+    ]
+   },
+   {
+    "ten": "Exercise 2 ⭐⭐",
+    "hd": "Read the following passage and mark the letter A, B, C, or D to indicate the correct answer to each of the questions from 1 to 9.",
+    "doan": "<p><b>[1]</b> The rapid development of industry has been a driving force behind economic growth worldwide, providing employment and improving living standards. <b>[I]</b>. From manufacturing to energy production, industries contribute significantly to modern society's infrastructure. <b>[II]</b>. Industrial activities release large amounts of greenhouse gases and pollutants, contaminate water sources, and contribute to deforestation. <b>[III]</b>. The damage inflicted by industry is now a major concern for scientists and policymakers alike, as it endangers ecosystems and public health. <b>[IV]</b>.</p><p><b>[2]</b> One of the most pressing issues linked to industrial growth is air pollution. Factories and power plants release vast quantities of carbon dioxide, sulfur dioxide, and other harmful emissions into the atmosphere, fueling climate change and contributing to respiratory diseases in humans. Water pollution is equally severe, with toxic industrial waste often dumped into rivers and oceans, damaging marine life and contaminating water supplies. Furthermore, the heavy reliance on non-renewable resources, such as coal and oil, is taking a toll on natural resources, intensifying environmental degradation. Combined, these factors underscore the urgent need to address the environmental repercussions of industrial activities.</p><p><b>[3]</b> To mitigate these effects, industries must adopt sustainable practices that reduce their environmental impact. One effective approach is the transition to clean energy sources, such as solar and wind, which produce minimal emissions compared to fossil fuels. Another solution is the implementation of stricter waste management practices to prevent hazardous materials from contaminating water bodies. Additionally, investing in technology that improves energy efficiency in manufacturing processes can significantly reduce pollution. Governments can also enforce regulations that limit emissions and incentivize companies to adopt green practices, further promoting sustainable industrial development.</p><p><b>[4]</b> <u>While these changes require substantial investment and collective effort, they are essential for the long-term health of our planet.</u> By committing to sustainable practices, industries can balance growth with environmental responsibility, creating a future where both the economy and the natural world can thrive.</p>",
+    "cau": [
+     {
+      "q": "Where in paragraph 1 does the following sentence best fit? However, this progress has come at a high cost to the environment.",
+      "o": [
+       "[I]",
+       "[II]",
+       "[III]",
+       "[IV]"
+      ],
+      "a": "B",
+      "g": [
+       "K: \"However, this progress has come at a high cost to the environment.\"",
+       "COHESION LINK: However → đổi từ ý tích cực sang tiêu cực; \"this progress\" chỉ sự phát triển công nghiệp vừa nói.",
+       "M: [II] đứng giữa câu tích cực (industries contribute…) và câu tiêu cực (release greenhouse gases…). Chốt B.",
+       "VN: Tuy nhiên, sự tiến bộ này phải trả giá đắt về môi trường."
+      ]
+     },
+     {
+      "q": "The phrase “taking a toll on” in paragraph 2 could be best replaced by ____________.",
+      "o": [
+       "causing damage to",
+       "keeping track of",
+       "taking advantage of",
+       "making room for"
+      ],
+      "a": "A",
+      "g": [
+       "K: taking a toll on = gây tổn hại cho.",
+       "M: causing damage to → A.",
+       "Loại B keeping track of (theo dõi), C taking advantage of (lợi dụng), D making room for (nhường chỗ).",
+       "VN: việc lệ thuộc vào tài nguyên không tái tạo đang gây tổn hại cho tài nguyên thiên nhiên."
+      ]
+     },
+     {
+      "q": "According to paragraph 2, which of the following is NOT a consequence of industrial growth?",
+      "o": [
+       "an increase in respiratory health issues",
+       "depletion of natural resources",
+       "harm to marine ecosystems",
+       "decline in urban safety"
+      ],
+      "a": "D",
+      "g": [
+       "K: NOT a consequence.",
+       "S: bài nêu bệnh hô hấp, ô nhiễm nước hại sinh vật biển, cạn kiệt tài nguyên.",
+       "M: an toàn đô thị không được nhắc → D.",
+       "VN: Suy giảm an toàn đô thị không phải hậu quả được nêu."
+      ]
+     },
+     {
+      "q": "The word “minimal” in paragraph 3 is OPPOSITE in meaning to ____________.",
+      "o": [
+       "optional",
+       "uttermost",
+       "trivial",
+       "adequate"
+      ],
+      "a": "B",
+      "g": [
+       "K: minimal = rất ít, tối thiểu.",
+       "M: trái nghĩa là uttermost (tối đa, cao nhất) → B.",
+       "Loại C trivial (nhỏ nhặt, gần nghĩa), A optional, D adequate không trái nghĩa.",
+       "VN: năng lượng sạch thải ra rất ít khí so với nhiên liệu hóa thạch."
+      ]
+     },
+     {
+      "q": "The word “their” in paragraph 3 refers to ____________.",
+      "o": [
+       "effects",
+       "industries",
+       "practices",
+       "activities"
+      ],
+      "a": "B",
+      "g": [
+       "K: \"reduce their environmental impact\".",
+       "S: \"industries must adopt sustainable practices that reduce their environmental impact\".",
+       "M: their = industries → B.",
+       "VN: các ngành công nghiệp phải áp dụng phương pháp bền vững để giảm tác động môi trường của chúng."
+      ]
+     },
+     {
+      "q": "Which of the following best summarizes paragraph 3?",
+      "o": [
+       "Various industries produce more jobs, creating positive impacts on the economy, with minimal environmental effects if carefully managed.",
+       "Implementing sustainable practices in industries, including clean energy and efficient technology, helps reduce pollution and environmental harm.",
+       "Despite costly technology, industries' focus on environmental policies increases pollution, challenging governments to control emissions and hazardous waste.",
+       "Environmental benefits depend on switching to renewable energy sources and monitoring air pollution from industrial activities on a global scale."
+      ],
+      "a": "B",
+      "g": [
+       "K: summarize paragraph 3 (đoạn giải pháp).",
+       "S: năng lượng sạch, quản lý chất thải, công nghệ hiệu quả, quy định của chính phủ.",
+       "M: B: áp dụng thực hành bền vững (năng lượng sạch, công nghệ hiệu quả) giúp giảm ô nhiễm.",
+       "Loại A (nói về việc làm), C (ngược: tăng ô nhiễm), D (chỉ năng lượng tái tạo và không khí, thiếu ý).",
+       "VN: Áp dụng thực hành bền vững giúp giảm ô nhiễm và tác hại môi trường."
+      ]
+     },
+     {
+      "q": "Which of the following is TRUE according to the passage?",
+      "o": [
+       "Industrial development has led to an overall decrease in water pollution worldwide.",
+       "Scientists and policymakers see industrial emissions as an inevitable cost of economic growth.",
+       "Non-renewable resources like coal and oil have a minor impact on environmental degradation.",
+       "Governments are encouraged to implement policies that promote sustainable industrial practices."
+      ],
+      "a": "D",
+      "g": [
+       "K: TRUE.",
+       "S: \"Governments can also enforce regulations… and incentivize companies to adopt green practices\".",
+       "M: D đúng. A ngược (ô nhiễm nước nặng). B sai \"inevitable cost\". C ngược (tác động lớn).",
+       "VN: Chính phủ được khuyến khích ban hành chính sách thúc đẩy công nghiệp bền vững."
+      ]
+     },
+     {
+      "q": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+      "o": [
+       "Not until these changes are implemented will the long-term health of our planet be achieved in spite of the high cost and individual effort.",
+       "Were these changes to be implemented for the long-term health of our planet, they would demand much investment or combined effort.",
+       "These changes are important for the long-term health of our planet despite demanding significant investment and combined efforts.",
+       "Because these changes are costly and require combined efforts, they are not vital for the long- term health of our planet."
+      ],
+      "a": "C",
+      "g": [
+       "BREAKDOWN: While (nhượng bộ) changes require investment and effort · they are essential for the planet's long-term health.",
+       "MATCH: C \"important (essential)… despite (while) demanding significant investment and combined efforts\".",
+       "Loại A: đảo ngữ Not until sai nghĩa + \"individual effort\" sai. B: câu điều kiện, lệch nghĩa. D: \"not vital\" ngược.",
+       "VN: Dù đòi hỏi đầu tư lớn và nỗ lực chung, những thay đổi này rất cần cho sức khỏe lâu dài của hành tinh."
+      ]
+     },
+     {
+      "q": "Which of the following best summarizes the passage?",
+      "o": [
+       "Industrial growth enhances the economy, but government regulation alone can solve environmental issues caused by resource depletion.",
+       "Industrial activities have advanced the economy by creating jobs, yet these activities contribute heavily to pollution and resource depletion.",
+       "Industrial growth has driven economic development but has also caused significant environmental damage, leading to calls for more sustainable practices.",
+       "Industrial expansion has created opportunities for economic growth and better living standards, while environmentalists urge stricter pollution control."
+      ],
+      "a": "C",
+      "g": [
+       "K: summarize the passage.",
+       "S: phát triển kinh tế + hậu quả môi trường + cần thực hành bền vững.",
+       "M: C đủ 3 ý.",
+       "Loại A \"regulation alone\" (sai). B thiếu giải pháp (Too Narrow). D lệch ý (environmentalists urge).",
+       "VN: Tăng trưởng công nghiệp thúc đẩy kinh tế nhưng gây hại môi trường, dẫn đến lời kêu gọi phát triển bền vững."
+      ]
+     }
+    ]
+   },
+   {
+    "ten": "Exercise 3 ⭐⭐⭐",
+    "hd": "Read the following passage about ethnic identity and mark the letter A, B, C, or D to indicate the correct answer to each of the questions from 1 to 9.",
+    "doan": "<p><b>[1]</b> Experts in climatology and other scientists are becoming extremely concerned about the changes to our climate which are taking place.</p><p><b>[2]</b> Admittedly, climate changes have occurred on our planet before. For example, there have been several ice ages or glacial periods. These climatic changes, however, were a far cry from the modern ones in that they occurred gradually and, as far as we know, naturally. The changes currently being monitored are said to be the result not of natural causes, but of human activity. Furthermore, the rate of change is becoming alarmingly rapid.</p><p><b>[3]</b> <u>The major problem is that the planet appears to be warming up, which is causing widespread concern.</u> According to some experts, this warming process, known as global warming, is occurring at a rate unprecedented in the last 10,000 years. The implications for the planet are very serious. Rising global temperatures could give rise to such ecological disasters as extremely high increases in the incidence of floods, droughts and storms. These in turn could have a harmful effect on agriculture.</p><p><b>[4]</b> It is thought that this unusual warming of the Earth has been caused by so-called greenhouse gases, such as carbon dioxide, being emitted into the atmosphere by car engines and modern industrial processes, for example. Such gases not only add to the pollution of the atmosphere, but they also create a greenhouse effect, by which the heat of the sun is trapped. This leads to the warming up of the planet.</p><p><b>[5]</b> <b>(I)</b> Politicians are also concerned about climate change. <b>(II)</b> These summits are attended by representatives from around 180 of the world's industrialized countries. <b>(III)</b> Of these summits, the most important took place in Kyoto in Japan in 1997. <b>(IV)</b> There it was agreed that the most industrialized countries would try to reduce the volume of greenhouse gas emissions and were given targets for this reduction of emissions.</p><p><b>[6]</b> It was also suggested that more forests should be planted to create so-called sinks to absorb greenhouse gases. At least part of the problem of rapid climate change has been caused by too drastic deforestation. Sadly, the targets are not being met. Even more sadly, global warnings about climate changes are often still being regarded as scaremongering.</p><p><i>(Adapted from Read and Understand 2)</i></p>",
+    "cau": [
+     {
+      "q": "Where in paragraph 5 does the following sentence best fit? Hence, there are new regular summits on the subject, where environmental issues have been taken into consideration.",
+      "o": [
+       "(III)",
+       "(IV)",
+       "(II)",
+       "(I)"
+      ],
+      "a": "C",
+      "g": [
+       "K: \"Hence, there are new regular summits on the subject…\"",
+       "COHESION LINK: Hence = vì vậy → câu trước phải là lý do (Politicians are also concerned). Câu sau \"These summits are attended by…\" cần \"summits\" được nhắc trước đó.",
+       "M: chèn vào (II): giữa \"Politicians are also concerned\" và \"These summits are attended\". Đáp án (II) là C.",
+       "VN: Vì vậy có những hội nghị thượng đỉnh thường kỳ về vấn đề này."
+      ]
+     },
+     {
+      "q": "The phrase \"a far cry\" in paragraph 2 could be best replaced by",
+      "o": [
+       "different",
+       "positive",
+       "feasible",
+       "essential"
+      ],
+      "a": "A",
+      "g": [
+       "K: a far cry from = rất khác với.",
+       "M: different → A.",
+       "VN: Những thay đổi khí hậu trước đây rất khác với hiện nay vì chúng diễn ra từ từ và tự nhiên."
+      ]
+     },
+     {
+      "q": "The word \"they\" in paragraph 4 refers to",
+      "o": [
+       "engines",
+       "effects",
+       "gases",
+       "processes"
+      ],
+      "a": "C",
+      "g": [
+       "K: \"they also create a greenhouse effect\" (đoạn khí nhà kính).",
+       "S: \"Such gases not only add to the pollution… but they also create a greenhouse effect\".",
+       "M: they = gases → C.",
+       "VN: Các loại khí này không chỉ gây ô nhiễm mà còn tạo hiệu ứng nhà kính."
+      ]
+     },
+     {
+      "q": "According to paragraph 3, which of the following is NOT an effect of the rise in global temperature?",
+      "o": [
+       "storms",
+       "droughts",
+       "floods",
+       "glaciers"
+      ],
+      "a": "D",
+      "g": [
+       "K: NOT an effect of rising temperature.",
+       "S: \"floods, droughts and storms\".",
+       "M: glaciers (sông băng) không nằm trong danh sách hậu quả → D.",
+       "VN: Sông băng không được nêu là hậu quả của việc nhiệt độ tăng."
+      ]
+     },
+     {
+      "q": "Which of the following best summarises paragraph 6?",
+      "o": [
+       "Deforestation has been caused by the demand for agricultural land.",
+       "Greenhouse gases are supposed to cause the rapid change in climate and deforestation.",
+       "The problem of rapid climate change should be discussed at international conferences.",
+       "Planting more forests can contribute to fighting against climate change."
+      ],
+      "a": "D",
+      "g": [
+       "K: summarise paragraph 6 (đoạn cuối).",
+       "S: \"more forests should be planted to create sinks to absorb greenhouse gases… caused by too drastic deforestation\".",
+       "M: D: trồng thêm rừng giúp chống biến đổi khí hậu.",
+       "Loại A (không nói lý do phá rừng), B (khí nhà kính không gây phá rừng), C (hội nghị thuộc đoạn 5).",
+       "VN: Trồng thêm rừng có thể góp phần chống biến đổi khí hậu."
+      ]
+     },
+     {
+      "q": "The word \"drastic\" in paragraph 6 is OPPOSITE in meaning to",
+      "o": [
+       "obvious",
+       "ingenious",
+       "severe",
+       "modest"
+      ],
+      "a": "D",
+      "g": [
+       "K: drastic = quá mức, nghiêm trọng.",
+       "M: trái nghĩa là modest (vừa phải) → D.",
+       "Loại C severe (đồng nghĩa), A obvious, B ingenious không liên quan.",
+       "VN: việc phá rừng quá mức."
+      ]
+     },
+     {
+      "q": "Which of the following is TRUE according to the passage?",
+      "o": [
+       "Agriculture could be indirectly affected by the global temperature rises.",
+       "The most important summits on industrialization took place in Kyoto in 1997.",
+       "No scientists are concerned about the changes in our climate.",
+       "Ice ages or glacial periods are not related to climate change."
+      ],
+      "a": "A",
+      "g": [
+       "K: TRUE.",
+       "S: đoạn 3 \"floods, droughts and storms… could have a harmful effect on agriculture\".",
+       "M: A đúng: nông nghiệp bị ảnh hưởng gián tiếp (qua thiên tai). B sai: hội nghị về khí hậu, không phải công nghiệp hóa. C ngược. D sai: kỷ băng hà là một kiểu biến đổi khí hậu.",
+       "VN: Nông nghiệp có thể chịu ảnh hưởng gián tiếp khi nhiệt độ toàn cầu tăng."
+      ]
+     },
+     {
+      "q": "Which of the following best paraphrases the underlined sentence in paragraph 3?",
+      "o": [
+       "The main issue is that the planet seems to be getting warmer, leading to widespread concern.",
+       "The major problem is that the planet's temperature remains stable and unchanged.",
+       "The warming of the planet is seldom a significant concern for most people in the world.",
+       "The planet is cooling down, which is causing serious concern for all people in the world."
+      ],
+      "a": "A",
+      "g": [
+       "BREAKDOWN: major problem · planet appears to be warming up · causing widespread concern.",
+       "MATCH: A \"main issue · seems to be getting warmer · leading to widespread concern\".",
+       "Loại B (stable), C (seldom a concern), D (cooling down) đều ngược.",
+       "VN: Vấn đề chính là Trái Đất dường như đang nóng lên, gây lo ngại rộng khắp."
+      ]
+     },
+     {
+      "q": "Which of the following best summarises the passage?",
+      "o": [
+       "The rapid change in climate, which can result in many severe social impacts, is caused by human activities and in need of great concern from experts and scientists all over the world.",
+       "Global warming is occurring at an unprecedented rate, leading to serious ecological consequences like increased flooding, droughts, and storms, which could harm agriculture.",
+       "Despite global warnings, countries are failing to meet their climate change targets, and these warnings are often dismissed by most of the international organizations.",
+       "Experts are increasingly concerned about rapid climate change caused by human activities, which causes severe ecological consequences and requires global cooperation to address."
+      ],
+      "a": "D",
+      "g": [
+       "K: summarise the passage.",
+       "S: chuyên gia lo ngại · biến đổi do con người, rất nhanh · hậu quả sinh thái · hội nghị quốc tế, trồng rừng.",
+       "M: D đủ: lo ngại + nguyên nhân con người + hậu quả + hợp tác toàn cầu.",
+       "Loại A \"social impacts\" (bài nói sinh thái). B thiếu nguyên nhân và giải pháp. C chỉ 1 chi tiết cuối.",
+       "VN: Các chuyên gia ngày càng lo ngại về biến đổi khí hậu nhanh do con người, cần hợp tác toàn cầu."
+      ]
+     }
+    ]
+   },
+   {
+    "ten": "Chuẩn bị · Activity 1",
+    "hd": "Choose the word/phrase OPPOSITE in meaning to the underlined word.",
+    "cau": [
+     {
+      "q": "In many dry regions, water SCARCITY represents a major threat to agricultural development.",
+      "o": [
+       "shortage",
+       "depletion",
+       "abundance",
+       "restriction"
+      ],
+      "a": "C",
+      "g": [
+       "C: scarcity = sự khan hiếm.",
+       "P: trái nghĩa abundance (sự dồi dào). A, B, D cùng nghĩa thiếu hụt. Chốt C."
+      ]
+     },
+     {
+      "q": "Over-logging is leading to the rapid DEPLETION of our natural forests.",
+      "o": [
+       "consumption",
+       "accumulation",
+       "decrease",
+       "exhaust"
+      ],
+      "a": "B",
+      "g": [
+       "C: depletion = sự cạn kiệt.",
+       "P: trái nghĩa accumulation (sự tích lũy). Chốt B."
+      ]
+     },
+     {
+      "q": "We should encourage companies to develop SUSTAINABLE products that do not harm the planet.",
+      "o": [
+       "temporary",
+       "long-term",
+       "eco-friendly",
+       "renewable"
+      ],
+      "a": "A",
+      "g": [
+       "C: sustainable = bền vững, lâu dài.",
+       "P: trái nghĩa temporary (tạm thời). Chốt A."
+      ]
+     },
+     {
+      "q": "Adopting ETHICAL consumption habits is vital to support sustainable development.",
+      "o": [
+       "moral",
+       "responsible",
+       "unethical",
+       "supportive"
+      ],
+      "a": "C",
+      "g": [
+       "C: ethical = có đạo đức.",
+       "P: trái nghĩa unethical (phi đạo đức). Chốt C."
+      ]
+     },
+     {
+      "q": "Instead of REPURPOSING old plastic bottles, many people simply throw them away.",
+      "o": [
+       "discarding",
+       "reusing",
+       "recycling",
+       "fixing"
+      ],
+      "a": "A",
+      "g": [
+       "C: repurposing = tái sử dụng cho mục đích mới.",
+       "P: trái nghĩa discarding (vứt bỏ); câu có \"throw them away\" gợi ý. Chốt A."
+      ]
+     },
+     {
+      "q": "Using BIODEGRADABLE materials is an effective way to reduce landfill waste.",
+      "o": [
+       "organic",
+       "persistent/non-biodegradable",
+       "natural",
+       "decomposable"
+      ],
+      "a": "B",
+      "g": [
+       "C: biodegradable = phân hủy sinh học được.",
+       "P: trái nghĩa persistent/non-biodegradable (khó phân hủy). Chốt B."
+      ]
+     }
+    ]
+   },
+   {
+    "ten": "Chuẩn bị · Activity 2",
+    "hd": "Read the short paragraphs and circle the letter A, B, C or D to indicate the correct answer to each question.",
+    "cau": [
+     {
+      "q": "Eco-tourism generates funds that can be directly used for park maintenance and wildlife monitoring. Furthermore, when local communities benefit financially from tourists, they are much more likely to protect the surrounding ecosystems rather than support illegal logging. According to the passage, how does eco-tourism help protect ecosystems?",
+      "o": [
+       "By encouraging locals to move to urban areas.",
+       "By providing financial benefits that motivate locals to protect wildlife.",
+       "By banning all tourists from entering national parks.",
+       "By increasing timber exports to foreign countries."
+      ],
+      "a": "B",
+      "g": [
+       "S: \"when local communities benefit financially… they are much more likely to protect the surrounding ecosystems\".",
+       "P: lợi ích tài chính → người dân bảo vệ thiên nhiên. Chốt B."
+      ]
+     },
+     {
+      "q": "Green washing occurs when a company spends more time and money marketing itself as environmentally friendly than on actually minimizing its environmental impact. This misleading practice makes it difficult for consumers to identify truly sustainable brands. What does the writer imply about green washing?",
+      "o": [
+       "It is an effective way to protect the environment.",
+       "It helps consumers easily find sustainable brands.",
+       "It is a misleading practice used by some companies.",
+       "It reduces marketing costs for eco-friendly products."
+      ],
+      "a": "C",
+      "g": [
+       "S: \"This misleading practice…\"",
+       "P: tác giả gọi green washing là chiêu trò gây hiểu lầm. Chốt C."
+      ]
+     },
+     {
+      "q": "A circular economy aims to eliminate waste by keeping products in use. Unlike the traditional \"take- make-waste\" model, this system focuses on repairing, reusing, and recycling materials to minimize resource depletion. According to the passage, what is the main focus of a circular economy?",
+      "o": [
+       "Repairing, reusing, and recycling materials.",
+       "Expanding landfills to store more waste.",
+       "Producing single-use goods for fast consumption.",
+       "Banning all manufacturing activities globally."
+      ],
+      "a": "A",
+      "g": [
+       "S: \"this system focuses on repairing, reusing, and recycling materials\".",
+       "P: Chốt A."
+      ]
+     },
+     {
+      "q": "Climate change represents a major threat to global stability, driven by the burning of fossil fuels. As greenhouse gases accumulate in the atmosphere, they trap heat, leading to rising global temperatures and extreme weather. According to the passage, what is the primary driver of climate change?",
+      "o": [
+       "Expanding public transit.",
+       "Rising global temperatures.",
+       "Designing modular goods.",
+       "The burning of fossil fuels."
+      ],
+      "a": "D",
+      "g": [
+       "S: \"driven by the burning of fossil fuels\".",
+       "P: driven by = nguyên nhân chính. B là hậu quả. Chốt D."
+      ]
+     },
+     {
+      "q": "Wildlife corridors are strips of natural habitat that connect isolated protected areas. By linking these habitats, corridors allow species to migrate safely in response to climate change and prevent the genetic isolation of animal populations. According to the passage, what is a benefit of wildlife corridors?",
+      "o": [
+       "They help farmers build larger fields.",
+       "They prevent the genetic isolation of animal populations.",
+       "They decrease the speed of climate change.",
+       "They encourage invasive species to multiply."
+      ],
+      "a": "B",
+      "g": [
+       "S: \"prevent the genetic isolation of animal populations\".",
+       "P: Chốt B."
+      ]
+     },
+     {
+      "q": "The livestock industry is a major source of greenhouse gases, requiring vast amounts of land and water. Shifting toward plant-based diets can significantly lower this agricultural impact and protect terrestrial ecosystems. According to the passage, how can we lower the agricultural impact of the livestock industry?",
+      "o": [
+       "By shifting toward plant-based diets.",
+       "By increasing meat consumption.",
+       "By clearing more forests for pastures.",
+       "By importing more chemical fertilizers."
+      ],
+      "a": "A",
+      "g": [
+       "S: \"Shifting toward plant-based diets can significantly lower this agricultural impact\".",
+       "P: Chốt A."
+      ]
+     }
+    ]
+   },
+   {
+    "ten": "Chuẩn bị · Activity 3",
+    "hd": "Choose the option that best completes each sentence.",
+    "cau": [
+     {
+      "q": "Using cornstarch to make packaging is a circular _________ that reduces waste.",
+      "o": [
+       "alternative",
+       "scarcity",
+       "innovation",
+       "footprint"
+      ],
+      "a": "C",
+      "g": [
+       "C: \"a circular ___ that reduces waste\" → một sáng kiến.",
+       "P: innovation = sự đổi mới. Chốt C."
+      ]
+     },
+     {
+      "q": "We must raise public _________ about the dangers of single-use plastics to protect marine life.",
+      "o": [
+       "alternative",
+       "awareness",
+       "conservation",
+       "development"
+      ],
+      "a": "B",
+      "g": [
+       "C: raise public awareness = nâng cao nhận thức cộng đồng.",
+       "P: Chốt B."
+      ]
+     },
+     {
+      "q": "Compared to the massive global problem of pollution, my individual recycling efforts feel like a drop in the _________.",
+      "o": [
+       "pool",
+       "lake",
+       "ocean",
+       "river"
+      ],
+      "a": "C",
+      "g": [
+       "C: thành ngữ \"a drop in the ocean\" = muối bỏ bể.",
+       "P: Chốt C."
+      ]
+     },
+     {
+      "q": "Packaging made from plant fibers is a green _________ to traditional plastic wrapping.",
+      "o": [
+       "alternative",
+       "footprint",
+       "scarcity",
+       "conservation"
+      ],
+      "a": "A",
+      "g": [
+       "C: \"a green alternative to…\" = giải pháp thay thế xanh cho…",
+       "P: Chốt A."
+      ]
+     },
+     {
+      "q": "The government must invest more in natural resource _________ to protect local forests.",
+      "o": [
+       "depletion",
+       "conservation",
+       "footprint",
+       "alternative"
+      ],
+      "a": "B",
+      "g": [
+       "C: \"natural resource conservation\" = bảo tồn tài nguyên thiên nhiên.",
+       "P: Chốt B."
+      ]
+     },
+     {
+      "q": "Don't beat around the _________; we must take immediate action to reduce our carbon emissions.",
+      "o": [
+       "tree",
+       "forest",
+       "bush",
+       "plant"
+      ],
+      "a": "C",
+      "g": [
+       "C: thành ngữ \"beat around the bush\" = vòng vo.",
+       "P: Chốt C."
+      ]
+     },
+     {
+      "q": "Changing temperature patterns represent a major _________ to global agricultural stability.",
+      "o": [
+       "benefit",
+       "threat",
+       "alternative",
+       "conservation"
+      ],
+      "a": "B",
+      "g": [
+       "C: \"represent a major threat to…\" = là mối đe dọa lớn đối với…",
+       "P: Chốt B."
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b9",
+  "buoi": 9,
+  "tieuDe": "Buổi 9 · Inference Questions",
+  "phan": [
+   {
+    "ten": "Exercise 1 ⭐",
+    "hd": "Read the following passage and mark the letter A, B, C, or D to indicate the correct answer to each of the questions from 1 to 10.",
+    "doan": "<p><b>[1]</b> <b>(I)</b> Green living, often referred to as sustainable living, encourages individuals to adopt environmentally friendly practices in their daily lives. <b>(II)</b> This lifestyle includes reducing waste, conserving natural resources, and promoting eco-friendly habits, which collectively help to minimize the negative impact on the environment (Davies &amp; Mulligan, 2017). <b>(III)</b> Although green living requires effort and adjustment, its benefits for the planet and future generations are substantial. <b>(IV)</b></p><p><b>[2]</b> One of the fundamental aspects of green living is waste reduction. This can be achieved through practices like recycling, composting, and reducing single-use plastics. According to a report by the Environmental Protection Agency (EPA), recycling and composting can significantly decrease the amount of waste sent to landfills, which helps reduce greenhouse gas emissions and pollution (EPA, 2021). Additionally, adopting reusable items such as water bottles and shopping bags minimizes reliance on plastic, which is crucial for protecting ecosystems and wildlife.</p><p><b>[3]</b> Another key component of green living is energy conservation. Simple changes, like switching to LED light bulbs and using public transportation, can reduce an individual's carbon footprint. A study by the International Energy Agency (IEA) shows that energy efficiency improvements, if widely implemented, could decrease global energy demand by up to 40% by 2050 (IEA, 2019). By conserving energy, individuals not only lower their utility bills but also contribute to the reduction of carbon emissions, which is essential for mitigating climate change.</p><p><b>[4]</b> Green living also involves making conscious choices about the products we consume. This includes opting for sustainably sourced goods, supporting local businesses, and choosing organic produce. <u>Sustainable agriculture practices reduce the need for chemical pesticides and fertilizers, which can harm both the soil and water sources.</u> (Smith &amp; Taylor, 2020). By making informed purchases, consumers can support eco-friendly industries and help create a demand for greener alternatives.</p><p><i>(Adapted from The Impact of Green Living by Davies, Mulligan, and others)</i></p>",
+    "cau": [
+     {
+      "q": "Where in paragraph 1 does the following sentence best fit? Green living practices are gaining popularity as people become more aware of environmental issues.",
+      "o": [
+       "(I)",
+       "(II)",
+       "(III)",
+       "(IV)"
+      ],
+      "a": "C",
+      "g": [
+       "K: \"Green living practices are gaining popularity as people become more aware…\"",
+       "COHESION LINK: câu (II) đã định nghĩa lối sống xanh → câu chèn nói về sự phổ biến → câu tiếp \"Although green living requires effort…\" đối lập với sự phổ biến đó.",
+       "M: chèn ở (III). Chốt C.",
+       "VN: Lối sống xanh ngày càng phổ biến khi con người nhận thức rõ hơn các vấn đề môi trường."
+      ]
+     },
+     {
+      "q": "The phrase minimizes reliance on in paragraph 2 could be best replaced by",
+      "o": [
+       "reduces dependence on",
+       "completely eliminates",
+       "increases awareness of",
+       "advocates for"
+      ],
+      "a": "A",
+      "g": [
+       "K: minimizes reliance on = giảm sự phụ thuộc vào.",
+       "M: reduces dependence on → A.",
+       "Loại B \"completely eliminates\" quá tuyệt đối. C, D sai nghĩa.",
+       "VN: dùng đồ tái sử dụng giúp giảm phụ thuộc vào nhựa."
+      ]
+     },
+     {
+      "q": "The word \"This\" in paragraph 2 refers to",
+      "o": [
+       "Waste reduction",
+       "Recycling",
+       "Green living",
+       "Reducing single-use plastics"
+      ],
+      "a": "A",
+      "g": [
+       "K: \"This can be achieved through…\"",
+       "S (back-trace): câu trước \"One of the fundamental aspects of green living is waste reduction\".",
+       "M: This = waste reduction → A.",
+       "VN: Việc giảm rác thải có thể thực hiện qua tái chế, ủ phân…"
+      ]
+     },
+     {
+      "q": "According to paragraph 2, which of the following is NOT a method for reducing waste?",
+      "o": [
+       "Recycling plastic bottles",
+       "Composting food scraps",
+       "Using disposable products",
+       "Switching to reusable shopping bags"
+      ],
+      "a": "C",
+      "g": [
+       "K: NOT a method (đoạn 2).",
+       "S: recycling, composting, reducing single-use plastics, reusable items.",
+       "M: \"Using disposable products\" (đồ dùng một lần) ngược với giảm rác → C.",
+       "VN: Dùng sản phẩm dùng một lần không phải cách giảm rác."
+      ]
+     },
+     {
+      "q": "Which of the following best summarises paragraph 4?",
+      "o": [
+       "Green living involves small steps, such as using public transportation and switching to reusable items, to help conserve resources.",
+       "The main focus of green living is to increase individual energy consumption by switching to energy- efficient products.",
+       "Green living requires individuals to only use eco-friendly items, such as reusable shopping bags.",
+       "The main goal of green living is to decrease pollution and the use of natural resources by making environmentally conscious choices."
+      ],
+      "a": "D",
+      "g": [
+       "K: summarise paragraph 4.",
+       "S: \"making conscious choices about the products we consume\" + hàng bền vững, doanh nghiệp địa phương, hữu cơ, ít hóa chất.",
+       "M: D: mục tiêu giảm ô nhiễm và giảm dùng tài nguyên bằng lựa chọn tiêu dùng có ý thức.",
+       "Loại A (giao thông công cộng → đoạn 3), B (tăng tiêu thụ năng lượng, sai), C (\"only\" quá hẹp).",
+       "VN: Lối sống xanh là lựa chọn tiêu dùng có ý thức để giảm ô nhiễm và tiết kiệm tài nguyên."
+      ]
+     },
+     {
+      "q": "The word substantial in paragraph 1 is OPPOSITE in meaning to",
+      "o": [
+       "insignificant",
+       "essential",
+       "considerable",
+       "abundant"
+      ],
+      "a": "A",
+      "g": [
+       "K: substantial = đáng kể.",
+       "M: trái nghĩa insignificant (không đáng kể) → A.",
+       "Loại C considerable (đồng nghĩa), B essential, D abundant.",
+       "VN: lợi ích của lối sống xanh cho hành tinh là rất lớn."
+      ]
+     },
+     {
+      "q": "Which of the following is TRUE according to the passage?",
+      "o": [
+       "All individuals are required to adopt energy-efficient products.",
+       "Recycling has no significant impact on reducing waste.",
+       "Supporting local businesses can help promote sustainable living practices.",
+       "Energy conservation is irrelevant to addressing climate change."
+      ],
+      "a": "C",
+      "g": [
+       "K: TRUE.",
+       "S: đoạn 4 \"opting for sustainably sourced goods, supporting local businesses…\".",
+       "M: C đúng. A sai \"required\". B ngược (tái chế giảm rác đáng kể). D ngược (giảm carbon cần cho chống biến đổi khí hậu).",
+       "VN: Ủng hộ doanh nghiệp địa phương góp phần thúc đẩy lối sống bền vững."
+      ]
+     },
+     {
+      "q": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+      "o": [
+       "Sustainable farming practices increase the use of harmful chemicals.",
+       "Sustainable farming practices avoid harmful chemicals that can pollute the environment.",
+       "The use of chemical fertilizers is encouraged in sustainable agriculture.",
+       "Chemical pesticides help improve the soil and water sources."
+      ],
+      "a": "B",
+      "g": [
+       "BREAKDOWN: sustainable agriculture · reduce the need for chemical pesticides and fertilizers · which harm soil and water.",
+       "MATCH: B \"avoid harmful chemicals that can pollute the environment\".",
+       "Loại A, C, D ngược nghĩa (tăng hóa chất, khuyến khích phân bón, hóa chất có lợi).",
+       "VN: Nông nghiệp bền vững tránh hóa chất độc hại gây ô nhiễm môi trường."
+      ]
+     },
+     {
+      "q": "Which of the following can be inferred from the passage?",
+      "o": [
+       "Green living only requires minimal effort and does not significantly affect daily routines.",
+       "Energy conservation is crucial in reducing global energy consumption and carbon emissions.",
+       "Single-use plastics are essential for sustainability.",
+       "Organic produce and sustainable products are irrelevant to green living."
+      ],
+      "a": "B",
+      "g": [
+       "K: inferred (suy luận) → phải có căn cứ trong bài, không bịa thêm.",
+       "S: đoạn 3 \"energy efficiency… could decrease global energy demand by up to 40%… essential for mitigating climate change\".",
+       "LOGIC: giảm nhu cầu năng lượng + giảm khí thải → tiết kiệm năng lượng là then chốt → B.",
+       "Loại A (bài nói \"requires effort\"), C, D ngược bài.",
+       "VN: Tiết kiệm năng lượng rất quan trọng để giảm tiêu thụ năng lượng và khí thải."
+      ]
+     },
+     {
+      "q": "Which of the following best summarises the passage?",
+      "o": [
+       "Green living only focuses on recycling and reducing waste, without considering other practices.",
+       "Sustainable living encourages practices such as waste reduction, energy conservation, and conscious consumption to protect the environment.",
+       "Green living mainly involves using eco-friendly products from large corporations.",
+       "Sustainable living requires no effort and provides minor benefits to the environment."
+      ],
+      "a": "B",
+      "g": [
+       "K: summarise the passage.",
+       "S: Đ1 định nghĩa · Đ2 giảm rác · Đ3 tiết kiệm năng lượng · Đ4 tiêu dùng có ý thức.",
+       "M: B gom đủ 3 trụ cột.",
+       "Loại A \"only\", C \"large corporations\", D \"requires no effort\" đều sai.",
+       "VN: Lối sống bền vững gồm giảm rác, tiết kiệm năng lượng và tiêu dùng có ý thức để bảo vệ môi trường."
+      ]
+     }
+    ]
+   },
+   {
+    "ten": "Exercise 2 ⭐⭐",
+    "hd": "Read the following passage and mark the letter A, B, C, or D to indicate the correct answer to each of the questions from 1 to 10.",
+    "doan": "<p><b>[1]</b> <b>(I)</b> Sustainable agriculture has emerged as a solution to the environmental and health issues caused by traditional farming methods. <b>(II)</b> This approach focuses on balancing food production with the preservation of natural resources and aims to provide a stable food supply for future generations. <b>(III)</b> By enhancing biodiversity and maintaining healthy soils, sustainable agriculture also reduces dependency on chemical fertilizers which have been shown to degrade soil quality over time. <b>(IV)</b></p><p><b>[2]</b> Moreover, sustainable agriculture addresses social concerns by promoting fair labor practices and supporting small-scale farmers. It not only benefits local communities but also creates a more resilient food system. However, while sustainable agriculture presents many advantages, transitioning from conventional methods requires time, investment, and education.</p><p><b>[3]</b> Despite the challenges, more farmers are adopting sustainable practices as demand for organically and sustainably sourced food grows. Consumers are increasingly aware of the environmental impact of their food choices, driving a shift toward greener agriculture worldwide.</p><p><b>[4]</b> Sustainable agriculture also aligns with global efforts to combat climate change. <u>As agricultural methods contribute to greenhouse gas emissions, practices like crop diversity, natural pest control and efficient water use are encouraged to minimize the carbon footprint.</u> By adopting sustainable methods, farmers can help reduce emissions, improve soil health, and protect ecosystems, contributing positively to the fight against climate change.</p>",
+    "cau": [
+     {
+      "q": "Where in paragraph 1 does the following sentence best fit? Basically, sustainable agriculture seeks to balance environmental and economic needs.",
+      "o": [
+       "(III)",
+       "(I)",
+       "(II)",
+       "(IV)"
+      ],
+      "a": "C",
+      "g": [
+       "K: \"Basically, sustainable agriculture seeks to balance environmental and economic needs.\"",
+       "COHESION LINK: câu (I) giới thiệu nông nghiệp bền vững → câu chèn giải thích bản chất (Basically) → câu tiếp \"This approach focuses on balancing…\" triển khai ý cân bằng.",
+       "M: chèn ở (II). Đáp án C là (II).",
+       "VN: Về cơ bản, nông nghiệp bền vững cân bằng giữa nhu cầu môi trường và kinh tế."
+      ]
+     },
+     {
+      "q": "The phrase dependency on in paragraph I could be best replaced by",
+      "o": [
+       "agreement on",
+       "disregard for",
+       "need for",
+       "reliance on"
+      ],
+      "a": "D",
+      "g": [
+       "K: dependency on = sự phụ thuộc vào.",
+       "M: reliance on → D.",
+       "Loại C \"need for\" gần nhưng không phải phụ thuộc; A, B sai nghĩa.",
+       "VN: giảm sự phụ thuộc vào phân bón hóa học."
+      ]
+     },
+     {
+      "q": "The word It in paragraph 2 refers to",
+      "o": [
+       "promoting fair labor practices",
+       "a solution to social concerns",
+       "resilient food systems",
+       "sustainable agriculture"
+      ],
+      "a": "D",
+      "g": [
+       "K: \"It not only benefits local communities…\"",
+       "S (back-trace): câu trước chủ ngữ là \"sustainable agriculture addresses social concerns\".",
+       "M: It = sustainable agriculture → D.",
+       "VN: Nó (nông nghiệp bền vững) không chỉ có lợi cho cộng đồng địa phương mà còn…"
+      ]
+     },
+     {
+      "q": "According to paragraph 2, which of the following is NOT a benefit of sustainable agriculture?",
+      "o": [
+       "Resilience in the food system",
+       "Fair labor practices",
+       "Greater support for small-scale farmers",
+       "Rapid transition with minimal costs"
+      ],
+      "a": "D",
+      "g": [
+       "K: NOT a benefit (đoạn 2).",
+       "S: lợi ích: fair labor, small-scale farmers, resilient food system. Nhưng \"transitioning… requires time, investment, and education\".",
+       "M: D \"chuyển đổi nhanh, ít tốn kém\" ngược với bài → D.",
+       "VN: Chuyển đổi nhanh và ít tốn kém không phải lợi ích; bài nói việc chuyển đổi cần thời gian và tiền."
+      ]
+     },
+     {
+      "q": "Which of the following best summarises paragraph 3?",
+      "o": [
+       "Sustainable agriculture involves complex changes that prevent many from adopting it.",
+       "Sustainable farming has grown in popularity due to increased consumer awareness.",
+       "The environmental effects of food choices are less significant than previously thought.",
+       "Organic farming techniques are difficult for farmers to adopt."
+      ],
+      "a": "B",
+      "g": [
+       "K: summarise paragraph 3.",
+       "S: \"more farmers are adopting sustainable practices as demand… grows. Consumers are increasingly aware…\".",
+       "M: B: phổ biến hơn nhờ người tiêu dùng nhận thức cao hơn.",
+       "Loại A (ngược: nhiều người áp dụng), C (ngược), D (không nói khó áp dụng).",
+       "VN: Nông nghiệp bền vững phổ biến hơn nhờ nhận thức của người tiêu dùng tăng."
+      ]
+     },
+     {
+      "q": "The word \"aligns\" in paragraph 4 is OPPOSITE in meaning to",
+      "o": [
+       "suits",
+       "conflicts",
+       "matches",
+       "supports"
+      ],
+      "a": "B",
+      "g": [
+       "K: align with = phù hợp với.",
+       "M: trái nghĩa conflicts (mâu thuẫn) → B.",
+       "Loại A suits, C matches, D supports (đồng nghĩa).",
+       "VN: Nông nghiệp bền vững phù hợp với nỗ lực toàn cầu chống biến đổi khí hậu."
+      ]
+     },
+     {
+      "q": "Which of the following is TRUE according to the passage?",
+      "o": [
+       "Demand for sustainably sourced food has minimal impact on farming methods.",
+       "Soil degradation increases as a result of sustainable practices.",
+       "Conventional agriculture offers better methods for combating climate change.",
+       "Sustainable farming is a contributory factor in mitigating climate change."
+      ],
+      "a": "D",
+      "g": [
+       "K: TRUE.",
+       "S: đoạn 4 \"contributing positively to the fight against climate change\".",
+       "M: D đúng (contributory factor in mitigating). A ngược (nhu cầu thúc đẩy chuyển đổi). B ngược (cải thiện đất). C ngược.",
+       "VN: Nông nghiệp bền vững góp phần giảm nhẹ biến đổi khí hậu."
+      ]
+     },
+     {
+      "q": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+      "o": [
+       "Global sustainability efforts encourage farming practices with low environmental impact.",
+       "By focusing on crop diversity, sustainable practices can limit future farming options.",
+       "Sustainable agriculture methods improve soil health while maximizing output.",
+       "Farming methods that produce greenhouse gases are harmful to the environment."
+      ],
+      "a": "A",
+      "g": [
+       "BREAKDOWN: agriculture contributes to emissions · practices (crop diversity, natural pest control, water use) encouraged · minimize carbon footprint.",
+       "MATCH: A \"efforts encourage farming practices with low environmental impact\" = khuyến khích phương pháp ít gây hại.",
+       "Loại B (limit future options), C (maximizing output, không có), D (chỉ nêu tác hại, thiếu ý khuyến khích).",
+       "VN: Nỗ lực bền vững khuyến khích phương pháp canh tác ít tác động môi trường."
+      ]
+     },
+     {
+      "q": "Which of the following can be inferred from the passage?",
+      "o": [
+       "Sustainable agriculture is more costly but offers minimal environmental benefits.",
+       "Natural pest control methods are insufficient to reduce farming's carbon footprint.",
+       "Sustainable agriculture alone cannot fully address climate change.",
+       "Greenhouse gas emissions are mostly produced through agricultural practices."
+      ],
+      "a": "C",
+      "g": [
+       "K: inferred.",
+       "S: đoạn 4 \"contributing positively to the fight against climate change\" (góp phần, không phải giải quyết hết).",
+       "LOGIC: contributing = một phần → không thể một mình giải quyết hoàn toàn → C.",
+       "Loại A (ngược: nhiều lợi ích), B (bài khuyến khích natural pest control), D (\"mostly\" không có căn cứ).",
+       "VN: Riêng nông nghiệp bền vững không thể giải quyết hoàn toàn biến đổi khí hậu."
+      ]
+     },
+     {
+      "q": "Which of the following best summarises the passage?",
+      "o": [
+       "Conventional agriculture remains efficient, but sustainable methods reduce dependency on natural resources and assist in solving environmental problems.",
+       "Sustainable farming practices are effective primarily due to technological advancements in agriculture and the increasing demand for organic food.",
+       "Sustainable agriculture aims to balance resource preservation with farming needs while supporting local communities and combating climate change.",
+       "Sustainable farming should be implemented worldwide as it is the preferred method for addressing climate change and improving soil quality."
+      ],
+      "a": "C",
+      "g": [
+       "K: summarise the passage.",
+       "S: cân bằng sản xuất và tài nguyên (Đ1) · hỗ trợ cộng đồng (Đ2) · phổ biến (Đ3) · chống biến đổi khí hậu (Đ4).",
+       "M: C đủ ý.",
+       "Loại A (khen nông nghiệp truyền thống), B (nhờ công nghệ, không có), D (\"preferred method\" quá mức).",
+       "VN: Nông nghiệp bền vững cân bằng bảo tồn tài nguyên với nhu cầu sản xuất, hỗ trợ cộng đồng và chống biến đổi khí hậu."
+      ]
+     }
+    ]
+   },
+   {
+    "ten": "Exercise 3 ⭐⭐⭐",
+    "hd": "Read the following passage and mark the letter A, B, C, or D to indicate the correct answer to each of the questions from 1 to 10.",
+    "doan": "<p><b>[1]</b> The United Kingdom is currently dealing with a serious green skills gap, a structural bottleneck that threatens the transition toward a circular economy and the attainment of net-zero targets. Despite the existence of a substantial pool of hundreds of thousands of unemployed graduates, a stark misalignment persists between academic output and industry requirements. This discrepancy is exacerbated by an ageing workforce and an increasing demand for advanced digital and data capabilities; yet, the sector remains hamstrung by its inability to effectively bridge this green skills gap between available talent and evolving technical requirements <b>[I]</b>.</p><p><b>[2]</b> This deficit is rooted in multifaceted barriers to entry, chief among them being a pervasive reputational stigma. The waste management sector is frequently misconstrued as a domain of manual labour rather than a hub for professional consultancy, compliance, and technological innovation. Consequently, many high-calibre candidates overlook these career pathways, deterred by a lack of visibility and the daunting “experience trap” — whereby entry-level roles paradoxically demand beforehand work experience <b>[II]</b>. Furthermore, the long and uncertain nature of graduate recruitment processes often drives prospective recruits away from environmental sectors before they can secure a foothold <b>[III]</b>.</p><p><b>[3]</b> <u>Addressing this disconnect necessitates a holistic, whole-career approach rather than piecemeal interventions.</u> <b>[IV]</b> While intern programmes and practical placements offer vital channels for entry, long-term success hinges on robust collaboration between academia, industry, and regulators. Strategic initiatives, such as those identifying future-facing skills in artificial intelligence and resource efficiency, aim to recalibrate educational provisions with actual industry demand. Ultimately, unless the sector can successfully demystify its roles and narrow the green skills gap, the structural reform required for a sustainable future will remain frustratingly out of reach.</p><p><i>(Adapted from https://www.circularonline.co.uk)</i></p>",
+    "cau": [
+     {
+      "q": "According to paragraph 1, the \"green skills gap\" in the United Kingdom is described as a paradox because ______.",
+      "o": [
+       "it has speeded up the attainment of net-zero targets despite structural bottlenecks",
+       "the growing demand for digital data has outpaced the aging workforce’s capabilities",
+       "it persists despite the availability of a significant graduate talent pool",
+       "academic output has successfully met industry requirements for a circular economy"
+      ],
+      "a": "C",
+      "g": [
+       "K: paradox (nghịch lý) của \"green skills gap\".",
+       "S: \"Despite the existence of a substantial pool of… unemployed graduates, a stark misalignment persists\".",
+       "M: Thiếu kỹ năng dù có rất nhiều sinh viên tốt nghiệp → C.",
+       "Loại A, D ngược. B: không phải lý do được gọi là nghịch lý.",
+       "VN: Khoảng trống kỹ năng vẫn tồn tại dù có nguồn sinh viên tốt nghiệp dồi dào."
+      ]
+     },
+     {
+      "q": "The word \"hamstrung\" in paragraph 1 mostly means ______.",
+      "o": [
+       "empowered",
+       "restricted",
+       "adjusted",
+       "neglected"
+      ],
+      "a": "B",
+      "g": [
+       "K: hamstrung = bị cản trở, trói tay.",
+       "M: restricted (bị hạn chế) → B.",
+       "Loại A empowered (trao quyền, ngược), C adjusted, D neglected.",
+       "VN: ngành bị cản trở vì không thể thu hẹp khoảng trống kỹ năng."
+      ]
+     },
+     {
+      "q": "Which of the following best summarises paragraph 1?",
+      "o": [
+       "Digital and data capabilities are the only factors currently impeding the green sector.",
+       "A fundamental disconnect exists between educational output and the technical needs of the industry.",
+       "Structural bottlenecks are primarily caused by the existing talent pool failing to satisfy industry imperatives.",
+       "Attaining net-zero targets is impossible without first addressing the aging workforce in the UK."
+      ],
+      "a": "B",
+      "g": [
+       "K: summarise paragraph 1.",
+       "S: \"a stark misalignment persists between academic output and industry requirements\".",
+       "M: B: có sự lệch pha căn bản giữa đào tạo và nhu cầu kỹ thuật của ngành.",
+       "Loại A (\"only factors\"), C (đổ lỗi cho nguồn nhân lực, lệch), D (\"impossible\" quá mức).",
+       "VN: Có sự lệch pha căn bản giữa đầu ra giáo dục và nhu cầu kỹ thuật của ngành."
+      ]
+     },
+     {
+      "q": "Which of the following is NOT mentioned in paragraph 2 as a factor preventing candidates from entering the sector?",
+      "o": [
+       "The high cost of the specialized degrees required for environmental consultancy.",
+       "Misconceptions regarding the professional and innovative nature of the work.",
+       "A lack of clarity regarding the professional opportunities available to graduates.",
+       "Recruitment cycles that are perceived as being overly long or unpredictable."
+      ],
+      "a": "A",
+      "g": [
+       "K: NOT mentioned (đoạn 2).",
+       "S: đoạn 2 nêu: định kiến nghề lao động chân tay (B), thiếu thông tin nghề nghiệp \"lack of visibility\" (C), tuyển dụng dài và bất định (D).",
+       "M: chi phí bằng cấp không được nhắc → A.",
+       "VN: Chi phí học bằng chuyên ngành cao không được nêu trong bài."
+      ]
+     },
+     {
+      "q": "The word \"they\" in paragraph 2 refers to ______.",
+      "o": [
+       "recruitment processes",
+       "entry-level roles",
+       "environmental sectors",
+       "prospective recruits"
+      ],
+      "a": "D",
+      "g": [
+       "K: \"before they can secure a foothold\".",
+       "S (back-trace): \"drives prospective recruits away from environmental sectors before they can secure a foothold\".",
+       "M: they = prospective recruits (ứng viên tiềm năng) → D.",
+       "VN: khiến ứng viên rời ngành trước khi họ kịp có chỗ đứng."
+      ]
+     },
+     {
+      "q": "Which of the following best paraphrases the underlined sentence in paragraph 3?",
+      "o": [
+       "Not until piecemeal interventions are abandoned can the sector adopt a holistic approach to career development.",
+       "A holistic approach is necessary to ensure that piecemeal interventions do not threaten long-term success.",
+       "Only by focusing on separate, individual interventions can the whole-career disconnect be properly addressed.",
+       "Resolving the misalignment requires comprehensive, lifelong strategies instead of fragmented, small- scale efforts."
+      ],
+      "a": "D",
+      "g": [
+       "BREAKDOWN: addressing this disconnect · necessitates · holistic, whole-career approach · rather than piecemeal interventions.",
+       "MATCH: D \"Resolving the misalignment requires comprehensive (holistic), lifelong (whole-career) strategies instead of fragmented, small-scale (piecemeal) efforts\".",
+       "Loại A: đảo ngữ Not until đổi quan hệ logic. B: sai ý (để piecemeal không đe dọa). C: ngược (only by focusing on separate…).",
+       "VN: Giải quyết sự lệch pha cần chiến lược toàn diện, xuyên suốt sự nghiệp thay vì biện pháp manh mún."
+      ]
+     },
+     {
+      "q": "According to the passage, the view that the waste management sector is a domain of manual labour is mentioned as ______.",
+      "o": [
+       "a pervasive industry perception reflecting the sector's traditional operational focus",
+       "a widespread assumption that belies the sector's professional complexities",
+       "a strategic branding choice to attract high-calibre candidates",
+       "a structural requirement for the transition to a sustainable future"
+      ],
+      "a": "B",
+      "g": [
+       "K: \"frequently misconstrued as a domain of manual labour rather than a hub for professional consultancy…\".",
+       "M: misconstrued = hiểu sai; pervasive stigma = định kiến phổ biến → \"a widespread assumption that belies (che giấu, phủ nhận) the sector's professional complexities\" → B.",
+       "Loại A: \"reflecting… traditional focus\" coi định kiến là đúng. C, D sai hoàn toàn.",
+       "VN: Đây là một giả định phổ biến, che lấp tính chuyên nghiệp phức tạp của ngành."
+      ]
+     },
+     {
+      "q": "Which of the following can be inferred from the discussion of the \"experience trap\"?",
+      "o": [
+       "Entry-level positions are often inaccessible to the very demographic they are intended for.",
+       "Young graduates are unwilling to accept entry-level roles due to a lack of professional exposure.",
+       "The industry prioritizes practical manual labour over professional consultancy experience.",
+       "Prior professional exposure is only valuable if gained within the circular economy."
+      ],
+      "a": "A",
+      "g": [
+       "K: inferred from \"experience trap\".",
+       "S: \"entry-level roles paradoxically demand beforehand work experience\".",
+       "LOGIC: vị trí dành cho người mới lại đòi kinh nghiệm → người mới (đối tượng chính) không vào được → A.",
+       "Loại B (sinh viên không muốn, không có căn cứ), C, D không liên quan.",
+       "VN: Vị trí cấp thấp lại thường không dành được cho chính đối tượng mà nó hướng tới."
+      ]
+     },
+     {
+      "q": "Where in the passage does the following sentence best fit? \"This negative perception creates a psychological barrier that prevents top-tier students from even considering environmental engineering.\"",
+      "o": [
+       "[I]",
+       "[II]",
+       "[III]",
+       "[IV]"
+      ],
+      "a": "B",
+      "g": [
+       "K: \"This negative perception creates a psychological barrier…\"",
+       "COHESION LINK: \"This negative perception\" phải đứng sau đoạn nói về định kiến (reputational stigma, misconstrued as manual labour). Đáp án theo key của trung tâm là [II].",
+       "M: [II] nằm cuối câu về \"experience trap\", sau phần nói định kiến khiến ứng viên giỏi bỏ qua ngành → câu chèn khái quát rào cản tâm lý. Chốt B.",
+       "VN: Nhận thức tiêu cực này tạo rào cản tâm lý khiến sinh viên giỏi thậm chí không cân nhắc ngành kỹ thuật môi trường."
+      ]
+     },
+     {
+      "q": "Which of the following best summarises the passage?",
+      "o": [
+       "The UK’s green transition is failing primarily because graduates lack the digital skills required for AI.",
+       "Overcoming the green skills gap requires aligning education with industry and reforming recruitment perceptions.",
+       "Securing structural reform for a sustainable future requires successfully demystifying all professional industry roles.",
+       "The sector must abandon its focus on professional consultancy to attract the unemployed graduate pool."
+      ],
+      "a": "B",
+      "g": [
+       "K: summarise the passage.",
+       "S: Đ1 lệch pha đào tạo và ngành · Đ2 định kiến, tuyển dụng · Đ3 cần hợp tác, cách tiếp cận toàn diện.",
+       "M: B: thu hẹp khoảng trống cần gắn đào tạo với ngành và thay đổi nhận thức tuyển dụng.",
+       "Loại A (chỉ kỹ năng AI), C (\"all roles\"), D (bỏ tư vấn, ngược).",
+       "VN: Vượt qua khoảng trống kỹ năng xanh cần gắn giáo dục với nhu cầu ngành và cải thiện nhận thức về tuyển dụng."
+      ]
+     }
+    ]
+   }
+  ]
  }
 ];

@@ -17,10 +17,10 @@ var MIX_LESSONS = [
   { buoi: 5, sach: [45, 56], vo: [34, 42], ngay: '2026-12-19', gio: '14h30', ten: 'Vocabulary in Context', mo_ta: 'Tìm nghĩa của từ trong ngữ cảnh · kỹ thuật The Puzzle · chủ đề Tự lập & Học tập chủ động',
     tom: 'bai/buoi-5-puzzle.html', chua: 'bai/buoi-5-chua-bai.html', hw: 'b5' },
   { buoi: 6, sach: [57, 68], vo: [43, 51], ngay: '2026-12-20', gio: '14h30', ten: 'Reference Questions', mo_ta: 'Đọc hiểu tìm tham chiếu · kỹ thuật Back-trace · chủ đề Bình đẳng giới',
-    tom: 'bai/buoi-6-back-trace.html', chua: 'bai/buoi-6-chua-bai.html', hw: 'b6', test: ['Exam Practice Test 1'] },
-  { buoi: 7, sach: [69, 84], vo: [52, 62], ngay: '2026-12-26', gio: '14h30', ten: 'Paraphrase Questions', mo_ta: 'Tìm câu diễn đạt lại đúng nhất · kỹ thuật Breakdown – Match · chủ đề Di sản & Văn hóa' },
-  { buoi: 8, sach: [85, 100], vo: [63, 73], ngay: '2026-12-27', gio: '14h30', ten: 'Sentence Insertion', mo_ta: 'Chèn câu vào đoạn văn · kỹ thuật Cohesion Link · chủ đề Môi trường', test: ['Exam Practice Test 2'] },
-  { buoi: 9, sach: [101, 117], vo: [74, 83], ngay: '2027-01-02', gio: '14h30', ten: 'Inference Questions', mo_ta: 'Câu hỏi suy luận · kỹ thuật Logic Deduction · chủ đề Phát triển bền vững' },
+    tom: 'bai/buoi-6-back-trace.html', chua: 'bai/buoi-6-chua-bai.html', hw: 'b6', test: ['Exam Practice Test 1 + 2', 'thuc-chien.html'] },
+  { buoi: 7, sach: [69, 84], vo: [52, 62], ngay: '2026-12-26', gio: '14h30', ten: 'Paraphrase Questions', mo_ta: 'Tìm câu diễn đạt lại đúng nhất · kỹ thuật Breakdown – Match · chủ đề Di sản & Văn hóa', hw: 'b7' },
+  { buoi: 8, sach: [85, 100], vo: [63, 73], ngay: '2026-12-27', gio: '14h30', ten: 'Sentence Insertion', mo_ta: 'Chèn câu vào đoạn văn · kỹ thuật Cohesion Link · chủ đề Môi trường', hw: 'b8', test: ['Exam Practice Test 3'] },
+  { buoi: 9, sach: [101, 117], vo: [74, 83], ngay: '2027-01-02', gio: '14h30', ten: 'Inference Questions', mo_ta: 'Câu hỏi suy luận · kỹ thuật Logic Deduction · chủ đề Phát triển bền vững', hw: 'b9' },
   { buoi: 10, ngay: '2027-01-03', gio: '14h30', ten: 'Kiểm tra cuối khóa', mo_ta: 'Bài thi đánh giá năng lực theo format đề thi tốt nghiệp THPT', thi: true }
 ];
 var MIX = (function () {
