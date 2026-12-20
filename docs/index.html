@@ -7,9 +7,9 @@
 <meta name="color-scheme" content="light only">
 <meta name="robots" content="noindex,nofollow">
 <title>Lớp MIX THPT · Tóm tắt, chữa bài & bài tập</title>
-<link rel="stylesheet" href="style.css?v=9">
+<link rel="stylesheet" href="style.css?v=10">
 <link rel="icon" type="image/png" href="icons/fav-64.png">
-<script src="lich.js?v=9"></script><script src="forms.js?v=2"></script><script src="gate.js?v=2"></script>
+<script src="lich.js?v=10"></script><script src="forms.js?v=2"></script><script src="gate.js?v=2"></script>
 </head>
 <body data-nav="home">
 <div class="wrap">
@@ -18,11 +18,17 @@
     <p>Luyện các dạng bài đọc của đề thi tốt nghiệp THPT qua 10 buổi: đọc điền, tìm chi tiết, ý chính, từ vựng, tham chiếu, paraphrase, chèn câu và suy luận. Mỗi buổi có bài tóm tắt, lời giải bài tập trong sách và bài tập về nhà làm online, chấm điểm liền. Bài mới tự mở vào ngày học.</p>
   </header>
 
-  <a class="nen-card" href="nen.html"><b>🧱 Chống mất gốc</b><span>14 bài ngữ pháp nền (thì, từ loại, mệnh đề quan hệ, câu bị động…), mỗi bài khoảng 10 phút, có bài tập nhỏ kiểm tra lại.</span></a>
+  <section class="next" id="next"></section>
 
-  <a class="nen-card" href="so-tay.html"><b>📒 Sổ tay kỹ thuật</b><span>Tất cả kỹ thuật làm bài đã học trên một trang: mỗi dạng bài 3 bước, xem lại nhanh trước khi làm bài tập hay đi thi.</span></a>
+  <div class="tools">
+    <a href="tu-vung.html"><b>🃏</b><span>Từ vựng</span><i>Lật thẻ có hình, phát âm, kiểm tra nhanh</i></a>
+    <a href="so-tay.html"><b>📒</b><span>Sổ tay kỹ thuật</span><i>Mỗi dạng bài 3 bước, ôn trước khi thi</i></a>
+    <a href="nen.html"><b>🧱</b><span>Chống mất gốc</span><i>14 bài ngữ pháp nền, mỗi bài 10 phút</i></a>
+    <a href="thuc-chien.html"><b>🧪</b><span>Thực chiến</span><i>Exam Practice: làm đề, chấm điểm liền</i></a>
+  </div>
 
   <h2 class="sec">Lộ trình theo buổi học</h2>
+  <p class="sub path-hint">Chạm vào tên buổi đã học để mở lại bài.</p>
   <ol class="path" id="path"></ol>
 
   <section class="tips">
@@ -38,7 +44,8 @@
 <script>
 (function () {
   function J(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }
-  var h = '';
+  var h = '', last = null;
+  MIX_LESSONS.forEach(function (l) { if (MIX.isOpen(l) && !l.thi) last = l; });
   MIX_LESSONS.forEach(function (l) {
     var op = MIX.isOpen(l), r = l.hw ? J('mt.mixhw.' + l.hw + '.kq') : null, x = '';
     if (l.tom) x += '<a class="go" href="' + l.tom + '"><span>📘 Tóm tắt bài học</span><i>Kỹ thuật & mẹo</i></a>';
@@ -48,14 +55,34 @@
     if (l.test && l.test[1]) x += '<a class="go hw" href="' + (/\.html/.test(l.test[1]) ? l.test[1] : 'bai-tap.html?b=' + l.test[1]) + '"><span>🧪 ' + l.test[0] + '</span><i>Làm online, chấm liền</i></a>';
     if (!l.tom && !l.thi) x += '<p class="meta">📌 Tóm tắt và lời giải buổi này thầy đang soạn, sẽ có sớm nha!</p>';
     var tag = l.thi ? '<span class="badge">Thi cuối khóa</span>' : (l.test ? '<span class="badge">' + l.test[0] + '</span>' : '');
-    h += '<li class="stop ' + (op ? 'open' : 'locked') + '"><div class="dot" role="img" aria-label="Buổi ' + l.buoi + '"><small>Buổi</small><b>' + l.buoi + '</b></div><div class="body">' +
-      '<p class="name">' + l.ten + tag + (r ? '<span class="badge">BTVN ' + r.best + '/10</span>' : '') + '</p>' +
+    var st = '';
+    if (op && l.hw) st = r ? '<span class="st ok">✅ BTVN ' + r.best + '/10</span>' : '<span class="st todo">⏳ Chưa làm BTVN</span>';
+    var past = op && last && l.buoi < last.buoi && !l.thi;
+    h += '<li class="stop ' + (op ? 'open' : 'locked') + (past ? ' past' : '') + (last && l.buoi === last.buoi ? ' cur' : '') + '" id="b' + l.buoi + '"><div class="dot" role="img" aria-label="Buổi ' + l.buoi + '"><small>Buổi</small><b>' + l.buoi + '</b></div><div class="body">' +
+      '<p class="name">' + l.ten + tag + '</p>' + (st ? '<p class="meta">' + st + '</p>' : '') +
       '<p class="meta">' + MIX.fmt(l) + (l.gio ? ' · ' + l.gio : '') + ' · ' + l.mo_ta + '</p>' + (MIX.pages(l) ? '<p class="meta pg">' + MIX.pages(l) + '</p>' : '') + x +
       '<span class="soon">🔒 Mở lúc 16h00, ' + MIX.fmt(l) + '</span></div></li>';
   });
-  document.getElementById('path').innerHTML = h;
+  var P = document.getElementById('path'); P.innerHTML = h;
+  P.querySelectorAll('.stop.past .name').forEach(function (n) { n.setAttribute('role', 'button'); n.tabIndex = 0;
+    var t = function () { n.closest('.stop').classList.toggle('ex'); }; n.onclick = t; n.onkeydown = function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); t(); } }; });
+  // ô "Học tiếp": buổi vừa học + buổi kế tiếp
+  var nx = null; MIX_LESSONS.forEach(function (l) { if (!nx && !MIX.isOpen(l)) nx = l; });
+  var N = document.getElementById('next'), q = '';
+  if (last) {
+    var r2 = last.hw ? J('mt.mixhw.' + last.hw + '.kq') : null, todo = [];
+    if (last.hw && !r2) todo.push('<a class="nx-b main" href="bai-tap.html?b=' + last.hw + '">✍️ Làm bài tập về nhà Buổi ' + last.buoi + '</a>');
+    if (last.test && last.test[1]) todo.push('<a class="nx-b main" href="' + (/\.html/.test(last.test[1]) ? last.test[1] : 'bai-tap.html?b=' + last.test[1]) + '">🧪 ' + last.test[0] + '</a>');
+    if (last.tom) todo.push('<a class="nx-b" href="' + last.tom + '">📘 Ôn tóm tắt</a>');
+    if (last.chua) todo.push('<a class="nx-b" href="' + last.chua + '">📝 Lời giải bài trong sách</a>');
+    todo.push('<a class="nx-b" href="tu-vung.html?b=' + last.buoi + '">🃏 Từ vựng buổi ' + last.buoi + '</a>');
+    if (last.hw && r2) todo.push('<a class="nx-b" href="bai-tap.html?b=' + last.hw + '">✅ BTVN: ' + r2.best + '/10 · làm lại</a>');
+    q += '<p class="nx-k">📍 Buổi vừa học · Buổi ' + last.buoi + '</p><h2>' + last.ten + '</h2><div class="nx-row">' + todo.join('') + '</div>';
+  }
+  if (nx) q += '<p class="nx-n">⏭️ Buổi tới: <b>Buổi ' + nx.buoi + ' · ' + nx.ten + '</b> · ' + MIX.fmt(nx) + (nx.gio ? ' · ' + nx.gio : '') + (nx.sach ? ' · nhớ mang sách (trang ' + nx.sach[0] + '–' + nx.sach[1] + ')' : '') + '</p>';
+  if (q) N.innerHTML = q; else N.remove();
 })();
 </script>
-<script>window.MNAV_LABEL='THPT';window.MNAV_LINKS=[['home','','Bài học','book'],['nen','nen.html','Chống mất gốc','layers'],['bt','bai-tap.html','Bài tập về nhà','pen']];</script><script src="assets/ui.js?v=18" data-site="summary"></script>
+<script>window.MNAV_LABEL='THPT';window.MNAV_LINKS=[['home','','Bài học','book'],['tv','tu-vung.html','Từ vựng','cards'],['nen','nen.html','Chống mất gốc','layers'],['bt','bai-tap.html','Bài tập về nhà','pen']];</script><script src="assets/ui.js?v=18" data-site="summary"></script>
 </body>
 </html>
