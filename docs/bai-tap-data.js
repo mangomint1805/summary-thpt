@@ -4052,7 +4052,7 @@ var HW_LIST = [
     ]
    },
    {
-    "ten": "Chuẩn bị · Activity 1",
+    "ten": "Chuẩn bị Buổi 8 · Activity 1",
     "hd": "Choose the correct word in brackets to complete each sentence.",
     "cau": [
      {
@@ -4154,7 +4154,7 @@ var HW_LIST = [
     ]
    },
    {
-    "ten": "Chuẩn bị · Activity 2",
+    "ten": "Chuẩn bị Buổi 8 · Activity 2",
     "hd": "Choose the correct logical connector to complete each sentence.",
     "cau": [
      {
@@ -4256,7 +4256,7 @@ var HW_LIST = [
     ]
    },
    {
-    "ten": "Chuẩn bị · Activity 3",
+    "ten": "Chuẩn bị Buổi 8 · Activity 3",
     "hd": "Read the sentences and choose what the bolded pronoun refers to.",
     "cau": [
      {
@@ -4831,7 +4831,7 @@ var HW_LIST = [
     ]
    },
    {
-    "ten": "Chuẩn bị · Activity 1",
+    "ten": "Chuẩn bị Buổi 9 · Activity 1",
     "hd": "Choose the word/phrase OPPOSITE in meaning to the underlined word.",
     "cau": [
      {
@@ -4921,7 +4921,7 @@ var HW_LIST = [
     ]
    },
    {
-    "ten": "Chuẩn bị · Activity 2",
+    "ten": "Chuẩn bị Buổi 9 · Activity 2",
     "hd": "Read the short paragraphs and circle the letter A, B, C or D to indicate the correct answer to each question.",
     "cau": [
      {
@@ -5011,7 +5011,7 @@ var HW_LIST = [
     ]
    },
    {
-    "ten": "Chuẩn bị · Activity 3",
+    "ten": "Chuẩn bị Buổi 9 · Activity 3",
     "hd": "Choose the option that best completes each sentence.",
     "cau": [
      {
