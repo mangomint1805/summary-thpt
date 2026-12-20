@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="vi"><head>
+<script>try{var d=document.documentElement,k=JSON.parse(localStorage.getItem('mt.skin')||'""');if(k==='scifi')d.setAttribute('data-theme','dark');if(k)d.setAttribute('data-skin',k)}catch(e){}</script>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="color-scheme" content="light only">
+<meta name="robots" content="noindex,nofollow">
+<title>Exam Practice Test · Thực chiến THPT · Lớp MIX THPT</title>
+<link rel="stylesheet" href="style.css?v=9"><link rel="icon" type="image/png" href="icons/fav-64.png">
+<script src="lich.js?v=8"></script><script src="gate.js?v=2"></script><script src="thuc-chien-data.js?v=1"></script>
+<style>
+.tabs{display:flex;gap:8px;margin:14px 0 4px;flex-wrap:wrap}
+.tabs button{font:600 15.5px/1 inherit;font-family:inherit;padding:11px 16px;border-radius:12px;border:1.5px solid var(--line);background:#fff;cursor:pointer;color:var(--ink)}
+.tabs button.on{border-color:var(--amber);background:var(--amber-soft)}
+.tabs button .s{display:block;font-weight:400;font-size:13px;color:var(--dim);margin-top:4px}
+.note{background:#fbf7ef;border:1px solid #eadfca;border-radius:10px;padding:10px 14px;font-size:15px;color:var(--dim);margin:10px 0}
+.passage .ins{font-style:italic;color:var(--dim)}
+.passage .tt{text-align:center;font-weight:700}
+</style>
+</head><body data-nav="bt">
+<header class="top"><a href="./">Lớp MIX THPT · Thực chiến THPT</a></header>
+<main id="app"><p class="sub">Đang tải…</p></main>
+<script>
+(function () {
+  'use strict';
+  var app = document.getElementById('app'), P = 'mt.pt.', L = ['A', 'B', 'C', 'D'];
+  function J(k, d) { try { var v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } }
+  function S(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  document.body.classList.add('hw-wide');
+  var acc = J('mt.acc', null) || {}, ten = J(P + 'ten', '') || acc.name || '';
+  var cur = 0;
+
+  /* tách đề thành các phần: {ten, hd, doan(html), cau:[{n, q, o}]} */
+  function parse(T) {
+    var parts = [], pg = 0, p = null;
+    T.items.forEach(function (it, i) {
+      if (i < 2) return;
+      if (it.ty === 8) { pg++; return; }
+      if (it.ty === 6) {
+        var paras = it.d.split(/\n\s*\n/).map(function (x) { return x.trim(); }).filter(Boolean);
+        p = { ten: it.t, hd: paras.shift(), paras: paras, cau: [] }; parts.push(p); return;
+      }
+      var m = it.t.match(/^Câu\s+(\d+)\.\s*(.*)$/), n = m ? +m[1] : p.cau.length + 1, q = m ? m[2] : it.t;
+      p.cau.push({ n: n, e: it.e, q: /^Blank \(\d+\)$/.test(q) ? '' : q, o: it.o.map(function (x) { return x.replace(/^[A-D]\.\s*/, ''); }), full: it.o });
+    });
+    T.parts = parts; T.pages = pg; T.total = parts.reduce(function (a, b) { return a + b.cau.length; }, 0);
+  }
+  EXAM_PT.forEach(parse);
+
+  function passageHtml(p) {
+    var out = '', title = true;
+    p.paras.forEach(function (x, i) {
+      var h = esc(x).replace(/\((\d+)\)\s*_{3,}/g, function (m0, n) { return '<span class="gap" data-g="' + n + '" role="button" tabindex="0"><b>' + n + '</b><i>______</i></span>'; });
+      if (i === 0 && x.length < 90 && !/[.:]$/.test(x)) out += '<h4>' + h + '</h4>'; else out += '<p>' + h + '</p>';
+    });
+    return out;
+  }
+
+  function render() {
+    var T = EXAM_PT[cur], key = P + T.key, st = J(key + '.dang', {}), sent = J(key + '.sent', null);
+    var h = '<p class="sub"><a href="./bai-tap.html">← Bài tập về nhà</a></p>' +
+      '<div class="hw-head"><span class="kick">Thực chiến THPT</span><h1>Exam Practice Test</h1><p class="meta">📝 Làm đề, bấm <b>Nộp bài</b>: web gửi bài của em thẳng cho trung tâm.</p></div>' +
+      '<div class="tabs">' + EXAM_PT.map(function (t, i) { var d = J(P + t.key + '.sent', null); return '<button type="button" data-t="' + i + '" class="' + (i === cur ? 'on' : '') + '">' + esc(t.ten) + '<span class="s">' + t.total + ' câu' + (d ? ' · ✅ đã nộp' : '') + '</span></button>'; }).join('') + '</div>' +
+      '<section class="who" id="who"><div class="ava">' + (acc.photo ? '<img src="' + esc(acc.photo) + '" alt="">' : '👋') + '</div><div class="wf">' +
+      '<label for="ten">Họ và tên của em</label><input id="ten" value="' + esc(ten) + '" placeholder="VD: Nguyễn Văn An" autocomplete="name" enterkeyhint="done"' + (sent ? ' disabled' : '') + '><p class="wst" id="wst"></p></div></section>' +
+      '<p class="note">Đề này chưa có đáp án chính thức nên web <b>không chấm điểm ngay</b>. Thầy sẽ chấm và chữa ở buổi sau. Mỗi đề chỉ nộp <b>một lần</b>, nên em làm kỹ rồi hãy nộp nhé.</p><div id="kq">' + (sent ? '<div class="score"><p class="sent">✅ Em đã nộp ' + esc(T.ten) + ' lúc ' + new Date(sent.at).toLocaleString('vi-VN') + '. Cảm ơn em!</p></div>' : '') + '</div>';
+    var ids = [];
+    T.parts.forEach(function (p, pi) {
+      var hasGap = /data-g=/.test(passageHtml(p));
+      h += '<section class="part"><div class="ph"><h2>' + esc(p.ten) + '</h2><p class="hd">' + esc(p.hd) + '</p></div><div class="split"><div class="pane"><div class="pbar"><span>📖 Bài đọc</span><button type="button" class="pmin" aria-label="Thu nhỏ bài đọc">Thu nhỏ</button></div><div class="passage">' + passageHtml(p) + '</div></div><div class="qs">';
+      p.cau.forEach(function (c, ci) {
+        ids.push(c.n);
+        h += '<div class="q" data-id="' + c.n + '"><div class="qh"><span class="qn">' + c.n + '</span>' + (c.q ? '<span class="qt qs">' + esc(c.q) + '</span>' : '<span class="qt">Chỗ trống (' + c.n + ')</span>') + '</div><div class="opts">';
+        c.o.forEach(function (o, i) { h += '<button type="button" class="opt" data-q="' + c.n + '" data-v="' + L[i] + '"><span class="l">' + L[i] + '</span><span class="tx">' + esc(o) + '</span></button>'; });
+        h += '</div></div>';
+      });
+      h += '</div></div></section>';
+    });
+    h += '<div class="bar" id="bar"><div class="dots" id="dots">' + ids.map(function (n) { return '<button type="button" class="pdot" data-j="' + n + '"></button>'; }).join('') + '</div><span class="cnt" id="cnt"></span><button type="button" class="btn main" id="nop"' + (sent ? ' disabled' : '') + '>' + (sent ? 'Đã nộp' : 'Nộp bài') + '</button></div>';
+    app.innerHTML = h;
+    document.title = T.ten + ' · Thực chiến THPT';
+
+    var tenEl = document.getElementById('ten'), wst = document.getElementById('wst');
+    function greet() {
+      var t = tenEl.value.trim().replace(/\s+/g, ' '), ok = t.split(' ').length >= 2;
+      document.getElementById('who').classList.toggle('ok', ok);
+      wst.innerHTML = ok ? 'Chào <b>' + esc(t.split(' ').pop()) + '</b>! Làm bài vui nha 💪' : 'Điền <b>đầy đủ họ tên</b> để thầy biết ai làm bài nhé.';
+    }
+    tenEl.addEventListener('input', greet); greet();
+    function layout() { document.documentElement.style.setProperty('--barH', document.getElementById('bar').offsetHeight + 'px'); var n = document.querySelector('.mnav'); document.documentElement.style.setProperty('--navH', Math.max(0, n ? n.getBoundingClientRect().bottom : 0) + 'px'); }
+    layout(); window.addEventListener('resize', layout); setTimeout(layout, 600);
+
+    function $q(n) { return app.querySelector('.q[data-id="' + n + '"]'); }
+    function $g(n) { return app.querySelector('.gap[data-g="' + n + '"]'); }
+    function opt(n, v) { var c = null; T.parts.forEach(function (p) { p.cau.forEach(function (x) { if (x.n == n) c = x; }); }); return c.o[L.indexOf(v)]; }
+    function fill(n) {
+      var g = $g(n), v = st[n];
+      if (g) { g.querySelector('i').textContent = v ? opt(n, v) : '______'; g.classList.toggle('has', !!v); }
+      var d = app.querySelector('.pdot[data-j="' + n + '"]'); if (d) d.classList.toggle('on', !!v);
+    }
+    function count() { var d = ids.filter(function (n) { return st[n]; }).length; document.getElementById('cnt').textContent = d + '/' + ids.length + ' câu'; return d; }
+    ids.forEach(function (n) { if (st[n]) app.querySelectorAll('.opt[data-q="' + n + '"][data-v="' + st[n] + '"]').forEach(function (x) { x.classList.add('on'); }); fill(n); });
+    count();
+    var act = null;
+    function activate(n, scroll) {
+      if (act) { var a = $q(act), b = $g(act); if (a) a.classList.remove('act'); if (b) b.classList.remove('act'); }
+      act = n; var q = $q(n), g = $g(n); if (q) q.classList.add('act'); if (g) g.classList.add('act');
+      if (g) { var pa = g.closest('.passage'), r = g.getBoundingClientRect(), pr = pa.getBoundingClientRect(); if (r.top < pr.top + 8 || r.bottom > pr.bottom - 8) pa.scrollTo({ top: pa.scrollTop + (r.top - pr.top) - pa.clientHeight / 3, behavior: 'smooth' }); }
+      if (scroll && q) { var top = (parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--navH')) || 0) + 14, r2 = q.getBoundingClientRect(); if (window.innerWidth <= 900) top = q.closest('.split').querySelector('.pane').getBoundingClientRect().bottom + 10; if (r2.top < top || r2.bottom > window.innerHeight - document.getElementById('bar').offsetHeight - 10) window.scrollBy({ top: r2.top - top, behavior: 'smooth' }); }
+    }
+    app.onclick = function (e) {
+      var tb = e.target.closest('.tabs button'); if (tb) { S(P + 'ten', tenEl.value.trim()); ten = tenEl.value; cur = +tb.getAttribute('data-t'); render(); window.scrollTo(0, 0); return; }
+      var pm = e.target.closest('.pmin'); if (pm) { var pn = pm.closest('.pane'); pn.classList.toggle('mini'); pm.textContent = pn.classList.contains('mini') ? 'Mở rộng' : 'Thu nhỏ'; return; }
+      var g = e.target.closest('.gap'); if (g) { activate(g.getAttribute('data-g'), true); return; }
+      var d = e.target.closest('.pdot'); if (d) { activate(d.getAttribute('data-j'), true); return; }
+      var b = e.target.closest('.opt');
+      if (b && !sent) {
+        var n = b.getAttribute('data-q');
+        app.querySelectorAll('.opt[data-q="' + n + '"]').forEach(function (x) { x.classList.toggle('on', x === b); });
+        st[n] = b.getAttribute('data-v'); S(key + '.dang', st); fill(n); count();
+        var nx = ids[ids.indexOf(+n) + 1];
+        if (nx && !st[nx]) setTimeout(function () { activate(nx, true); }, 260); else activate(n, false);
+        return;
+      }
+      var qq = e.target.closest('.q'); if (qq) activate(qq.getAttribute('data-id'), false);
+    };
+    document.getElementById('nop').onclick = function () {
+      var name = tenEl.value.trim().replace(/\s+/g, ' ');
+      if (name.split(' ').length < 2) { window.scrollTo({ top: 0, behavior: 'smooth' }); document.getElementById('who').classList.add('need'); setTimeout(function () { tenEl.focus(); }, 350); return; }
+      var left = ids.length - count();
+      if (left) { var f = ids.filter(function (n) { return !st[n]; })[0]; activate(f, true); alert('Em còn ' + left + ' câu chưa làm (từ câu ' + f + '). Làm đủ hết rồi nộp nhé.'); return; }
+      if (!confirm('Nộp ' + T.ten + ' nhé? Mỗi đề chỉ nộp được một lần.')) return;
+      S(P + 'ten', name);
+      var btn = document.getElementById('nop'), box = document.getElementById('kq'); btn.disabled = true;
+      box.innerHTML = '<div class="score"><p class="sent">⏳ Đang gửi bài cho trung tâm…</p></div>';
+      var fd = new URLSearchParams(), pgs = []; for (var i = 0; i <= T.pages; i++) pgs.push(i);
+      fd.append('entry.' + T.items[0].e, name); fd.append('entry.' + T.items[1].e, 'Cơ sở Phan Văn Trị, TPHCM');
+      T.parts.forEach(function (p) { p.cau.forEach(function (c) { fd.append('entry.' + c.e, c.full[L.indexOf(st[c.n])]); }); });
+      fd.append('pageHistory', pgs.join(','));
+      fetch('https://docs.google.com/forms/d/' + T.id + '/formResponse', { method: 'POST', mode: 'no-cors', body: fd }).then(function () {
+        sent = { at: new Date().toISOString() }; S(key + '.sent', sent);
+        render(); window.scrollTo({ top: 0, behavior: 'smooth' });
+      }, function () { btn.disabled = false; box.innerHTML = '<div class="score"><p class="sent">⚠️ Chưa gửi được, kiểm tra mạng rồi bấm Nộp bài lại nhé.</p></div>'; });
+    };
+  }
+  var m = location.search.match(/[?&]t=([12])/); if (m) cur = +m[1] - 1;
+  render();
+})();
+</script>
+<footer>Lớp MIX THPT · High School Fighter</footer>
+<script>window.MNAV_LABEL='THPT';window.MNAV_LINKS=[['home','','Bài học','book'],['nen','nen.html','Chống mất gốc','layers'],['bt','bai-tap.html','Bài tập về nhà','pen']];</script><script src="assets/ui.js?v=18" data-site="summary"></script>
+</body></html>

@@ -21,6 +21,7 @@
 
   function list() {
     var h = '<p class="sub"><a href="./">← Trang chủ</a></p><h1>Bài tập về nhà</h1><p class="sub">Phần <b>Let\'s do homework</b> trong sách. Chọn đáp án rồi bấm <b>Nộp bài</b> để xem điểm và lời giải từng câu.</p><div class="hw-list">';
+    h += '<a class="hw-card" href="thuc-chien.html"><span class="no">★</span><span><span class="tt">Exam Practice Test 1 + 2 · Thực chiến THPT</span><div class="st">Đề thi thử, nộp thẳng cho trung tâm (' + (J('mt.pt.t1.sent', null) ? 'Đề 1 ✅' : 'Đề 1 chưa nộp') + ' · ' + (J('mt.pt.t2.sent', null) ? 'Đề 2 ✅' : 'Đề 2 chưa nộp') + ')</div></span></a>';
     HW_LIST.forEach(function (hw) {
       var l = lesson(hw), op = MIX.isOpen(l), r = J(P + hw.id + '.kq', null);
       var st = r ? 'Đã nộp ' + r.n + ' lần · lần gần nhất ' + r.got + '/' + r.total : (op ? 'Chưa làm' : '🔒 Mở lúc 16h00, ' + MIX.fmt(l));
