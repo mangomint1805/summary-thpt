@@ -87,7 +87,7 @@ var m=/[?&]b=(\d+)/.exec(location.search); if(m&&OPEN.some(function(g){return g.
 function id(g,w){return g+':'+w.w;}
 function words(){var out=[];OPEN.forEach(function(g){if(sel&&g.b!==sel)return;g.w.forEach(function(w){out.push({b:g.b,x:w});});});return out;}
 function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
-function img(x){return x.img?'img/tv/'+x.img:'';}
+function img(x){return x.img?'img/tv/'+x.img+'?v=2':'';}
 var voice=null;
 function pickVoice(){try{var v=speechSynthesis.getVoices();voice=v.filter(function(a){return /^en(-|_)(US|GB)/.test(a.lang);})[0]||v.filter(function(a){return /^en/.test(a.lang);})[0]||null;}catch(e){}}
 try{pickVoice();speechSynthesis.onvoiceschanged=pickVoice;}catch(e){}
