@@ -57,11 +57,23 @@
     return out;
   }
 
+  // Đề mở theo buổi học (giờ mở lấy trong lich.js). Em nào đã nộp trước khi khóa thì vẫn xem lại được bài của mình.
+  var MO = { t3: 8 };
+  function khoa(T) { var l = MO[T.key] && window.MIX && MIX.byBuoi(MO[T.key]); return l && !MIX.isOpen(l) && !J(P + T.key + '.sent', null) ? l : null; }
+
   function render() {
     var T = EXAM_PT[cur], key = P + T.key, st = J(key + '.dang', {}), sent = J(key + '.sent', null); if (sent && sent.a) st = sent.a;
     var h = '<p class="sub"><a href="./bai-tap.html">← Bài tập về nhà</a></p>' +
       '<div class="hw-head"><span class="kick">Thực chiến THPT</span><h1>Exam Practice Test</h1><p class="meta">📝 Làm đề, bấm <b>Nộp bài</b>: web gửi bài của em thẳng cho trung tâm.</p></div>' +
-      '<div class="tabs">' + EXAM_PT.map(function (t, i) { var d = J(P + t.key + '.sent', null); return '<button type="button" data-t="' + i + '" class="' + (i === cur ? 'on' : '') + '">' + esc(t.ten) + '<span class="s">' + t.total + ' câu' + (d ? ' · ✅ đã nộp' : '') + '</span></button>'; }).join('') + '</div>' +
+      '<div class="tabs">' + EXAM_PT.map(function (t, i) { var d = J(P + t.key + '.sent', null); return '<button type="button" data-t="' + i + '" class="' + (i === cur ? 'on' : '') + '">' + (khoa(t) ? '🔒 ' : '') + esc(t.ten) + '<span class="s">' + t.total + ' câu' + (d ? ' · ✅ đã nộp' : '') + '</span></button>'; }).join('') + '</div>';
+    var lk = khoa(T);
+    if (lk) {
+      app.innerHTML = h + '<section class="part"><div class="ph"><h2>🔒 ' + esc(T.ten) + ' chưa mở</h2><p class="hd">Đề này mở lúc <b>16h00, ' + MIX.fmt(lk) + '</b>, sau Buổi ' + lk.buoi + '. Trong lúc chờ, em làm Đề 1 và Đề 2 trước nha 💪</p></div></section>';
+      document.title = T.ten + ' · Thực chiến THPT';
+      app.onclick = function (e) { var tb = e.target.closest('.tabs button'); if (tb) { cur = +tb.getAttribute('data-t'); render(); window.scrollTo(0, 0); } };
+      return;
+    }
+    h +=
       '<section class="who" id="who"><div class="ava">' + (acc.photo ? '<img src="' + esc(acc.photo) + '" alt="">' : '👋') + '</div><div class="wf">' +
       '<label for="ten">Họ và tên của em</label><input id="ten" value="' + esc(ten) + '" placeholder="VD: Nguyễn Văn An" autocomplete="name" enterkeyhint="done"' + (sent ? ' disabled' : '') + '><p class="wst" id="wst"></p></div></section>' +
       '<p class="note">Bấm <b>Nộp bài</b> là web chấm điểm ngay, câu sai có viền đỏ và hiện đáp án đúng. Mỗi đề chỉ nộp <b>một lần</b> (gửi cho trung tâm lần đầu), nên em làm kỹ rồi hãy nộp nhé.</p><div id="kq">' + (sent ? '<div class="score"><div class="big">' + gotN(T, st) + '<small> / ' + T.total + '</small></div><p class="d">Điểm <b>' + Math.round(gotN(T, st) / T.total * 100) / 10 + ' / 10</b></p><p class="sent">✅ Đã nộp ' + esc(T.ten) + ' lúc ' + new Date(sent.at).toLocaleString('vi-VN') + '. Câu sai có viền đỏ bên dưới.</p></div>' : '') + '</div>';
