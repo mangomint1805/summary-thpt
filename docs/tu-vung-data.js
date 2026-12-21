@@ -215,7 +215,7 @@ var TU_VUNG = [
 "w": "bombard",
 "p": "v",
 "i": "/bɒmˈbɑːd/",
-"m": "dồn dập, tới tấp",
+"m": "dội tới tấp, dồn dập (thông tin, câu hỏi)",
 "e": "Teenagers are bombarded with notifications all day.",
 "ev": "Tuổi teen bị thông báo dội tới tấp cả ngày.",
 "img": "3-bombard.jpg"
@@ -624,7 +624,7 @@ var TU_VUNG = [
 "p": "phr v",
 "i": "/pʊt fɜːst/",
 "m": "đặt lên hàng đầu, ưu tiên",
-"e": "Good students put their studies first before games.",
+"e": "Good students put their studies first, before games.",
 "ev": "Học sinh giỏi đặt việc học lên trước chơi game.",
 "img": "5-put-first.jpg"
 },
@@ -1195,7 +1195,7 @@ var TU_VUNG = [
 "i": "/ˌeksplɔɪˈteɪʃn/",
 "m": "sự khai thác quá mức, trục lợi",
 "e": "Cheap souvenirs can lead to exploitation of local culture.",
-"ev": "Đồ lưu niệm rẻ tiền có thể trục lợi văn hóa địa phương.",
+"ev": "Đồ lưu niệm rẻ tiền có thể dẫn tới việc trục lợi văn hóa địa phương.",
 "img": "7-exploitation.jpg"
 },
 {
@@ -1344,8 +1344,8 @@ var TU_VUNG = [
 "p": "n",
 "i": "/ˈɡriːnwɒʃɪŋ/",
 "m": "tẩy xanh (giả vờ thân thiện môi trường)",
-"e": "A green leaf on the label does not mean the product is eco-friendly: that may be greenwashing.",
-"ev": "Hình lá xanh trên nhãn chưa chắc sản phẩm thân thiện môi trường: có thể là tẩy xanh.",
+"e": "A green leaf on the label may just be greenwashing.",
+"ev": "Hình lá xanh trên nhãn có khi chỉ là chiêu tẩy xanh.",
 "img": "8-greenwashing.jpg"
 },
 {
@@ -1458,8 +1458,8 @@ var TU_VUNG = [
 "p": "adj",
 "i": "/streɪnd/",
 "m": "căng thẳng, chịu áp lực lớn (hạ tầng)",
-"e": "Traffic in the city is strained at rush hour.",
-"ev": "Giao thông thành phố quá tải vào giờ cao điểm.",
+"e": "The city's roads are strained at rush hour.",
+"ev": "Đường sá thành phố quá tải vào giờ cao điểm.",
 "img": "9-strained.jpg"
 },
 {

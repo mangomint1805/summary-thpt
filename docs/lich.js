@@ -1,5 +1,5 @@
 /* Lịch lớp MIX THPT – sửa ở đây khi có buổi mới.
-   ngay: ngày học (YYYY-MM-DD). Bài tóm tắt và chữa bài mở từ 0h ngày học.
+   ngay: ngày học (YYYY-MM-DD). Bài tóm tắt, chữa bài, bài tập và từ vựng mở lúc 16h ngày học (sau khi tan lớp).
    hw: mã bài tập về nhà trong bai-tap-data.js (làm online, chấm điểm và xem lời giải liền).
    sach / vo: số trang trong giáo trình và vở ghi chép (in trên trang).
    tom / chua / hw bỏ trống = chưa soạn (trang chủ hiện "đang cập nhật"). test: [tên, mã bài trong bai-tap-data.js] bài kiểm tra (chưa có mã = chỉ hiện nhãn).

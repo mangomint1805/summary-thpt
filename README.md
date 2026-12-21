@@ -28,7 +28,7 @@ Web ôn bài cho lớp **MIX THPT offline** (High School Fighter, Phan Văn Tr�
 
 ## Sổ tay kỹ thuật
 
-`docs/so-tay.html`: mỗi dạng bài một thẻ (tên kỹ thuật + 3 bước). Thẻ của buổi chưa học tự ẩn, tới ngày học mới hiện. Thêm buổi mới thì thêm một dòng vào mảng `cards` trong trang.
+`docs/so-tay.html`: mỗi dạng bài một thẻ (tên kỹ thuật + 3 bước). Thẻ của buổi chưa học tự ẩn, tới ngày học mới hiện. Thêm buổi mới thì chép một khối `<details class="sec tech" data-b="…">` trong trang (mỗi buổi một thẻ).
 
 > Đáp án bài tập về nhà Buổi 4–6 và phần chuẩn bị Buổi 5–7 do Claude tự giải (chưa có file Key của trung tâm). Có Key thì đối chiếu lại `bai-tap-data.js`.
 
@@ -38,7 +38,7 @@ Web ôn bài cho lớp **MIX THPT offline** (High School Fighter, Phan Văn Tr�
 
 ## Thêm buổi mới
 
-Sửa `docs/lich.js` (`MIX_LESSONS`) thêm một dòng cho buổi mới, rồi thêm bài tập vào `docs/bai-tap-data.js`. Bài mở từ 0h ngày học. Giao diện dùng chung `style.css` với summary-new.
+Sửa `docs/lich.js` (`MIX_LESSONS`) thêm một dòng cho buổi mới, rồi thêm bài tập vào `docs/bai-tap-data.js`. Bài mở lúc 16h ngày học (sau khi tan lớp). Giao diện dùng chung `style.css` với summary-new.
 
 ## Đăng nhập & kết quả bài tập
 

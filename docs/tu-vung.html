@@ -4,25 +4,26 @@
 <meta name="robots" content="noindex,nofollow">
 <title>Từ vựng theo buổi · Lớp MIX THPT</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=10"><link rel="icon" type="image/png" href="icons/fav-64.png">
-<script src="lich.js?v=10"></script><script src="gate.js?v=2"></script><script src="tu-vung-data.js?v=1"></script>
+<link rel="stylesheet" href="style.css?v=11"><link rel="icon" type="image/png" href="icons/fav-64.png">
+<script src="lich.js?v=11"></script><script src="gate.js?v=3"></script><script src="tu-vung-data.js?v=2"></script>
 <style>
 .tv-bar{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 6px}
 @media (max-width:720px){.tv-bar{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;margin-right:-20px;scrollbar-width:none}.tv-bar::-webkit-scrollbar{display:none}.tv-chip{flex:none}}
-.tv-chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 14px;font:inherit;font-size:14.5px;cursor:pointer;color:var(--ink)}
+.tv-chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 14px;min-height:40px;font:inherit;font-size:14.5px;cursor:pointer;color:var(--ink)}
 .tv-chip.on{background:var(--amber);border-color:var(--amber);color:#fff;font-weight:600}
 .tv-chip small{opacity:.75}
 .tv-modes{display:flex;background:var(--amber-soft);border-radius:12px;padding:4px;margin:12px 0 14px;max-width:460px}
 .tv-modes button{flex:1;border:0;background:none;font:inherit;font-weight:600;padding:9px 6px;border-radius:9px;color:var(--amber-ink);cursor:pointer}
 .tv-modes button.on{background:#fff;box-shadow:0 2px 6px rgba(107,68,16,.12)}
 .tv-top{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:14px;color:var(--dim);margin-bottom:8px;flex-wrap:wrap}
+.tv-top label{display:inline-flex;align-items:center;gap:6px;min-height:40px;cursor:pointer}.tv-top input{width:18px;height:18px;margin:0}
 .tv-prog{height:8px;border-radius:9px;background:var(--amber-soft);overflow:hidden;margin:0 0 14px}
 .tv-prog i{display:block;height:100%;background:var(--teal);width:0;transition:width .3s}
 .fc{max-width:460px;margin:0 auto;perspective:1200px}
-.fc-in{position:relative;min-height:440px;transition:transform .45s;transform-style:preserve-3d;cursor:pointer}
+.fc-in{position:relative;min-height:490px;transition:transform .45s;transform-style:preserve-3d;cursor:pointer}
 .fc.flip .fc-in{transform:rotateY(180deg)}
 .fc-f,.fc-b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 10px 28px rgba(107,68,16,.08);overflow:hidden;display:flex;flex-direction:column}
-.fc-b{transform:rotateY(180deg);padding:22px;justify-content:center;gap:12px}
+.fc-b{transform:rotateY(180deg);padding:22px;justify-content:center;justify-content:safe center;gap:12px;overflow-y:auto}
 .fc-f img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#eee}
 .fc-f .w{padding:16px 18px 6px;font-family:'Fraunces',serif;font-size:32px;font-weight:600;color:#b3261e;line-height:1.15}
 .fc-f .pi{padding:0 18px;color:var(--dim);font-size:16px}
@@ -36,13 +37,13 @@
 .fc-row button{flex:1;font:inherit;font-weight:600;padding:13px 8px;border-radius:12px;cursor:pointer;border:1px solid var(--line);background:#fff}
 .fc-row .no{color:#b3261e}.fc-row .ok{background:var(--teal);border-color:var(--teal);color:#fff}
 .fc-nav{display:flex;justify-content:space-between;max-width:460px;margin:10px auto 0;font-size:14px}
-.fc-nav button{border:0;background:none;color:var(--amber-ink);font:inherit;cursor:pointer;padding:6px}
+.fc-nav button{border:0;background:none;color:var(--amber-ink);font:inherit;cursor:pointer;padding:6px;min-height:40px}
 .tv-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
 .tv-it{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
 .tv-it img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#eee}
 .tv-it div{padding:10px 12px;display:flex;flex-direction:column;gap:3px}
 .tv-it b{font-size:17px;color:#b3261e;display:flex;justify-content:space-between;align-items:center;gap:6px}
-.tv-it b .say{width:32px;height:32px;font-size:15px}
+.tv-it b .say{font-size:15px}
 .tv-it small{color:var(--dim)}
 .tv-it.known{border-color:var(--teal)}
 .tv-it.known b::after{content:"✓ thuộc";font-size:12px;color:var(--teal);font-weight:600;margin-left:auto}
@@ -58,7 +59,7 @@
 .qz-end{text-align:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
 .qz-end .big{font-family:'Fraunces',serif;font-size:44px;color:var(--amber-ink)}
 .qz-end ul{text-align:left;margin:12px auto;max-width:400px}
-@media (max-width:720px){.fc-in{min-height:400px}.fc-f img{aspect-ratio:16/10}.fc-f .w{font-size:28px;padding-top:12px}}
+@media (max-width:720px){.fc-in{min-height:400px}.fc-b{padding:14px 18px;gap:9px}.fc-f img{aspect-ratio:16/10}.fc-f .w{font-size:28px;padding-top:12px}}
 .tv-empty{text-align:center;color:var(--dim);padding:30px}
 </style>
 </head><body data-nav="tv">
@@ -126,7 +127,7 @@ function ls(v){
 var Q=null;
 function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t;}return a;}
 function newQuiz(){var all=words();var pool=shuffle(all.slice()).slice(0,Math.min(10,all.length));
-  Q={i:0,ok:0,wrong:[],qs:pool.map(function(o,k){var rev=k%2===1;var others=shuffle(all.filter(function(z){return z.x.m!==o.x.m&&z.x.w!==o.x.w;})).slice(0,3);
+  Q={i:0,ok:0,wrong:[],qs:pool.map(function(o,k){var rev=k%2===1;var seen={};var others=shuffle(all.filter(function(z){return z.x.m!==o.x.m&&z.x.w!==o.x.w;})).filter(function(z){if(seen['w'+z.x.w]||seen['m'+z.x.m])return false;seen['w'+z.x.w]=seen['m'+z.x.m]=1;return true;}).slice(0,3);
     var opts=shuffle([o].concat(others));return {o:o,rev:rev,opts:opts};})};}
 function qz(v){
   if(!Q||Q.sel!==sel){newQuiz();Q.sel=sel;}
@@ -142,7 +143,7 @@ function qz(v){
     v.querySelectorAll('.qz-o button').forEach(function(z){if(q.opts[+z.dataset.k]===q.o)z.classList.add('r');});
     if(right)Q.ok++;else{b.classList.add('x');Q.wrong.push(x);}
     if(q.rev)tvSay(x.w);
-    setTimeout(function(){Q.i++;render();},right?700:1600);};});
+    var me=Q;setTimeout(function(){me.i++;if(Q===me&&mode==='qz')render();},right?700:1600);};});
 }
 render();
 })();

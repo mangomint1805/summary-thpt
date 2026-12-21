@@ -118,7 +118,7 @@ var HW_LIST = [
    {
     "ten": "Exercise 2 ⭐⭐",
     "hd": "Read the following announcement and mark the letter A, B, C or D on your answer sheet to indicate the option that best fits each of the numbered blanks from 1 to 6.",
-    "doan": "<h4>Youth Leadership Camp 2025 – Empowering Tomorrow’s Visionaries</h4><p>Are you a student <b class=\"bl\">(1)</b> ________ aspires to create meaningful change in your school or community? The Youth Leadership Camp 2025 provides an immersive week of collaboration, innovation, and self- discovery in the tranquil highlands of Da Lat.</p><p>The camp <b class=\"bl\">(2)</b> ________ under the supervision of the Ministry of Education and Youth Development unites aspiring young leaders from various provinces to cultivate essential life competencies. Participants will engage in a diverse <b class=\"bl\">(3)</b> ________ of activities, including strategic problem-solving workshops, intercultural dialogues, and outdoor leadership challenges. Throughout the program, students can <b class=\"bl\">(4)</b> ________ their confidence, communication, and teamwork through real-world simulations. Exceptional participants will be recognized for their <b class=\"bl\">(5)</b> ________ leadership and visionary thinking during the closing ceremony.</p><p>If you’re ready to embrace growth, inspire others, and redefine your potential, register today and <b class=\"bl\">(6)</b> ________ the leader within you!</p>",
+    "doan": "<h4>Youth Leadership Camp 2025 – Empowering Tomorrow’s Visionaries</h4><p>Are you a student <b class=\"bl\">(1)</b> ________ aspires to create meaningful change in your school or community? The Youth Leadership Camp 2025 provides an immersive week of collaboration, innovation, and self-discovery in the tranquil highlands of Da Lat.</p><p>The camp <b class=\"bl\">(2)</b> ________ under the supervision of the Ministry of Education and Youth Development unites aspiring young leaders from various provinces to cultivate essential life competencies. Participants will engage in a diverse <b class=\"bl\">(3)</b> ________ of activities, including strategic problem-solving workshops, intercultural dialogues, and outdoor leadership challenges. Throughout the program, students can <b class=\"bl\">(4)</b> ________ their confidence, communication, and teamwork through real-world simulations. Exceptional participants will be recognized for their <b class=\"bl\">(5)</b> ________ leadership and visionary thinking during the closing ceremony.</p><p>If you’re ready to embrace growth, inspire others, and redefine your potential, register today and <b class=\"bl\">(6)</b> ________ the leader within you!</p>",
     "cau": [
      {
       "o": [
@@ -2138,11 +2138,11 @@ var HW_LIST = [
    },
    {
     "ten": "Chuẩn bị Buổi 5 · Activity 1",
-    "hd": "Choose the word(s) OPPOSITE in meaning to the underlined word in each sentence (từ in nghiêng ghi trong ngoặc).",
+    "hd": "Choose the word(s) OPPOSITE in meaning to the word in CAPITALS in each sentence (nghĩa của từ đó ghi trong ngoặc).",
     "doan": "",
     "cau": [
      {
-      "q": "The new financial aid package is intended to alleviate (giảm bớt) the financial burden on low-income households.",
+      "q": "The new financial aid package is intended to ALLEVIATE (giảm bớt) the financial burden on low-income households.",
       "o": [
        "ease",
        "intensify",
@@ -2155,7 +2155,7 @@ var HW_LIST = [
       ]
      },
      {
-      "q": "Wearing a helmet is compulsory (bắt buộc) for all motorcyclists under the new traffic regulations.",
+      "q": "Wearing a helmet is COMPULSORY (bắt buộc) for all motorcyclists under the new traffic regulations.",
       "o": [
        "obligatory",
        "temporary",
@@ -2168,7 +2168,7 @@ var HW_LIST = [
       ]
      },
      {
-      "q": "Fresh drinking water remains scarce (khan hiếm) in many remote areas, especially during the dry season.",
+      "q": "Fresh drinking water remains SCARCE (khan hiếm) in many remote areas, especially during the dry season.",
       "o": [
        "abundant",
        "limited",
@@ -2181,7 +2181,7 @@ var HW_LIST = [
       ]
      },
      {
-      "q": "The company has introduced several policies to retain (giữ chân) its most talented employees and reduce staff turnover.",
+      "q": "The company has introduced several policies to RETAIN (giữ chân) its most talented employees and reduce staff turnover.",
       "o": [
        "preserve",
        "recruit",
@@ -2194,7 +2194,7 @@ var HW_LIST = [
       ]
      },
      {
-      "q": "The organization is committed to maintaining a transparent (minh bạch) recruitment process to ensure fairness for all applicants.",
+      "q": "The organization is committed to maintaining a TRANSPARENT (minh bạch) recruitment process to ensure fairness for all applicants.",
       "o": [
        "clear",
        "opaque",
@@ -3168,7 +3168,7 @@ var HW_LIST = [
     "doan": "<h4>Choosing a Career</h4><p><b>[1]</b> Choosing a career is a pivotal moment in life, a decision that can profoundly influence one's overall well-being and life satisfaction. It's a multifaceted undertaking that demands careful introspection and a comprehensive understanding of oneself. While passion and motivation are undoubtedly crucial driving forces, a discerning individual must also meticulously consider their unique set of skills, values, and aspirations.</p><p><b>[2]</b> Aptitude, often overlooked in the initial excitement of pursuing a passion, plays a pivotal role in determining long-term career success. It signifies an inherent inclination or talent for a particular domain – a natural knack for certain tasks or activities. This encompasses a broad spectrum of abilities, ranging from cognitive faculties such as critical thinking, problem-solving, and creativity, to psychomotor skills like manual dexterity, coordination, and spatial awareness. By accurately assessing their individual strengths and weaknesses, individuals can make informed decisions about career paths that are not only fulfilling but also sustainable in the long run.</p><p><b>[3]</b> Personality tests, such as the Myers-Briggs Type Indicator (MBTI), can shed light on individual preferences, work styles, and interpersonal interactions. Aptitude tests, on the other hand, evaluate specific skills and abilities relevant to various professions, such as numerical reasoning, verbal comprehension, and spatial visualization. Career counseling sessions with qualified professionals can provide valuable guidance, offering personalized insights and helping individuals navigate the complexities of career exploration.</p><p><b>[4]</b> It's crucial to remember that aptitude is not an immutable destiny. While it provides a valuable foundation, it does not dictate the limits of one's potential. With consistent effort, dedication, and a commitment to lifelong learning, individuals can cultivate new skills, acquire new knowledge, and successfully pursue careers that may not have initially seemed within their grasp. Moreover, the modern workplace increasingly values adaptability, creativity, and the ability to learn new things quickly. These skills are highly transferable across different career paths, allowing individuals to navigate career transitions with greater ease and confidence.</p><p><b>[5]</b> Overall, the most fulfilling career path is one that harmonizes with one's passions, values, and aptitudes. By conducting a thorough self-assessment, exploring various career options, and seeking guidance when necessary, individuals can make informed decisions that lead to rewarding and enriching professional journeys.</p>",
     "cau": [
      {
-      "q": "The word \"pivotal\" in paragraph 2 is OPPOSITE in meaning to________.",
+      "q": "The word \"pivotal\" in paragraph 2 is OPPOSITE in meaning to ________.",
       "o": [
        "insignificant",
        "important",
@@ -3184,7 +3184,7 @@ var HW_LIST = [
       ]
      },
      {
-      "q": "The word \"It\" in paragraph 2 refers to________.",
+      "q": "The word \"It\" in paragraph 2 refers to ________.",
       "o": [
        "role",
        "aptitude",
@@ -3200,7 +3200,7 @@ var HW_LIST = [
       ]
      },
      {
-      "q": "The word \"dictate\" in paragraph 4 could be best replaced by________.",
+      "q": "The word \"dictate\" in paragraph 4 could be best replaced by ________.",
       "o": [
        "ignore",
        "determine",
@@ -3645,7 +3645,7 @@ var HW_LIST = [
    {
     "ten": "Exercise 1 ⭐",
     "hd": "Read the following passage about ethnic identity and mark the letter A, B, C, or D to indicate the correct answer to each of the questions from 1 to 8.",
-    "doan": "<h4>VIETNAMESE CULTURAL IDENTITY</h4><p><b>[1]</b> Vietnamese cultural identity is a rich and intricate tapestry that reflects the nation's long and storied history. Rooted in over a thousand years of civilization, Vietnam's cultural identity is a fusion of indigenous traditions and external influences, shaped by its geographical location and historical interactions.</p><p><b>[2]</b> First and foremost, at the heart of Vietnamese culture is a deep reverence for family and community. Confucian values emphasizing respect for elders, filial piety, and social harmony have played a pivotal role in shaping Vietnamese society. These values are reflected in the close-knit family structures, hierarchical relationships, and communal rituals that are integral to daily life.</p><p><b>[3]</b> Secondly, Vietnamese cuisine is celebrated worldwide for its exquisite flavors and diversity. With its emphasis on fresh ingredients, fragrant herbs, and balanced flavors, Vietnamese food tells a story of the country's agricultural heritage and regional variations. Iconic dishes like pho, banh mi, and spring rolls have become global favorites, representing the culinary artistry deeply ingrained in Vietnamese culture. Also, Vietnam's artistic expressions are equally captivating. Traditional art forms like water puppetry, silk painting, and folk music continue to thrive alongside contemporary artistic movements. <u>Ao dài, a graceful traditional dress, exemplifies the fusion of elegance and modesty in Vietnamese fashion, symbolizing cultural pride and identity.</u></p><p><b>[4]</b> Today, in the face of modernization and globalization, Vietnamese cultural identity remains resilient. While adapting to the challenges of the 21st century, the Vietnamese people continue to honor their traditions, celebrate their unique cultural expressions, and pass on their heritage to future generations, ensuring that their cultural identity remains vibrant and enduring.</p><p><i>(Adapted from Saigoneer)</i></p>",
+    "doan": "<h4>VIETNAMESE CULTURAL IDENTITY</h4><p><b>[1]</b> Vietnamese cultural identity is a rich and intricate tapestry that reflects the nation's long and storied history. Rooted in over a thousand years of civilization, Vietnam's cultural identity is a fusion of indigenous traditions and external influences, shaped by its geographical location and historical interactions.</p><p><b>[2]</b> First and foremost, at the heart of Vietnamese culture is a deep reverence for family and community. Confucian values emphasizing respect for elders, filial piety, and social harmony have played a pivotal role in shaping Vietnamese society. These values are reflected in the close-knit family structures, hierarchical relationships, and communal rituals that are integral to daily life.</p><p><b>[3]</b> Secondly, Vietnamese cuisine is celebrated worldwide for its exquisite flavors and diversity. With its emphasis on fresh ingredients, fragrant herbs, and balanced flavors, Vietnamese food tells a story of the country's agricultural heritage and regional variations. Iconic dishes like pho, banh mi, and spring rolls have become global favorites, representing the culinary artistry deeply ingrained in Vietnamese culture. Also, Vietnam's artistic expressions are equally captivating. Traditional art forms like water puppetry, silk painting, and folk music continue to thrive alongside contemporary artistic movements. <u>Áo dài, a graceful traditional dress, exemplifies the fusion of elegance and modesty in Vietnamese fashion, symbolizing cultural pride and identity.</u></p><p><b>[4]</b> Today, in the face of modernization and globalization, Vietnamese cultural identity remains resilient. While adapting to the challenges of the 21st century, the Vietnamese people continue to honor their traditions, celebrate their unique cultural expressions, and pass on their heritage to future generations, ensuring that their cultural identity remains vibrant and enduring.</p><p><i>(Adapted from Saigoneer)</i></p>",
     "cau": [
      {
       "q": "The word \"indigenous\" in paragraph 1 is OPPOSITE in meaning to",
@@ -3705,7 +3705,7 @@ var HW_LIST = [
       ],
       "a": "B",
       "g": [
-       "BREAKDOWN: ao dài + graceful traditional dress · fusion of elegance and modesty · symbolizing cultural pride and identity.",
+       "BREAKDOWN: áo dài + graceful traditional dress · fusion of elegance and modesty · symbolizing cultural pride and identity.",
        "MATCH: B đủ 3 ý: graceful/traditional attire · blend of elegance and restraint (modesty ≈ restraint) · pride and identity.",
        "Loại A: \"sophistication and simplicity\" lệch nghĩa, \"cultural values\" chung chung. Loại C: sai hoàn toàn (modern, Western). Loại D: \"a blend of Vietnamese fashion\" sai, gốc là hòa quyện giữa thanh lịch và kín đáo.",
        "VN: Áo dài, trang phục truyền thống duyên dáng, thể hiện sự hòa quyện giữa thanh lịch và kín đáo, tượng trưng cho niềm tự hào và bản sắc văn hóa."
@@ -3779,7 +3779,7 @@ var HW_LIST = [
    },
    {
     "ten": "Exercise 2 ⭐⭐",
-    "hd": "Read the following passage about ethnic identity and mark the letter A, B, C, or D to indicate the correct answer to each of the questions from 1 to 8.",
+    "hd": "Read the following passage about multiculturalism and mark the letter A, B, C, or D to indicate the correct answer to each of the questions from 1 to 8.",
     "doan": "<p><b>[1]</b> In today’s interconnected world, multiculturalism has become increasingly prevalent as people from diverse cultural backgrounds live and work together in the same communities. Multiculturalism fosters cultural diversity, promoting understanding and tolerance among individuals with different perspectives and traditions. However, while multiculturalism brings many benefits, it also poses certain challenges that need to be addressed to achieve a harmonious society.</p><p><b>[2]</b> One of the key benefits of multiculturalism is the enrichment of society through diverse perspectives. Different cultural backgrounds contribute unique ideas, art forms, and traditions, which can lead to a more vibrant and innovative community. For instance, diverse viewpoints in the workplace often drive creativity and lead to better problem-solving solutions. Additionally, exposure to various cultures can increase people's awareness and acceptance of others, thus reducing discrimination and promoting social cohesion.</p><p><b>[3]</b> However, a multicultural society is not without its challenges. Language barriers, for example, can hinder communication and understanding among individuals. Miscommunication due to language differences can lead to misunderstandings or even conflicts. Furthermore, people may feel divided by their cultural identities, which can create a sense of “us versus them”. Some argue that without efforts to bridge cultural differences, multiculturalism might unintentionally lead to social fragmentation.</p><p><b>[4]</b> To foster a successful multicultural society, it is essential to promote inclusive policies and encourage intercultural dialogue. Schools and workplaces can play a significant role by celebrating diversity and teaching cultural understanding. <u>When people actively engage with different cultures, they are more likely to find common ground and develop mutual respect, which helps create a stronger, more unified community.</u></p>",
     "cau": [
      {
@@ -3916,7 +3916,7 @@ var HW_LIST = [
    },
    {
     "ten": "Exercise 3 ⭐⭐⭐",
-    "hd": "Read the following passage about the urban shift and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following Questions.",
+    "hd": "Read the following passage about living in a multicultural world and mark the letter A, B, C or D on your answer sheet to indicate the best answer to each of the following Questions.",
     "doan": "<h4>LIVING IN A MULTICULTURAL WORLD</h4><p><b>[1]</b> In today's interconnected society, multiculturalism has become a defining feature of many countries. It refers to the coexistence of diverse cultural, ethnic, and religious groups within a community. This diversity enriches societies, fostering creativity, innovation, and global understanding. However, living in a multicultural world also presents challenges, such as the need to balance cultural preservation with social integration.</p><p><b>[2]</b> One significant advantage of multiculturalism is the opportunity for cultural exchange. People from different backgrounds can share traditions, cuisine, art, and perspectives, broadening their understanding of the world. For example, international festivals and food markets often showcase the vibrant diversity of a community, promoting appreciation and respect for different cultures. Such exchanges contribute to a richer, more inclusive society.</p><p><b>[3]</b> However, multiculturalism also requires individuals and societies to navigate potential challenges. Misunderstandings, cultural clashes, and prejudice can arise in multicultural settings. For instance, differing values or customs might lead to tensions or conflicts. To address these issues, <u>education and dialogue are essential to resolving cultural misunderstandings.</u> Schools and workplaces can play a critical role by fostering inclusivity and teaching cultural awareness.</p><p><b>[4]</b> Multiculturalism also brings economic benefits. Diverse teams in workplaces often bring unique skills and perspectives, leading to increased creativity and problem-solving abilities. Moreover, tourism thrives in multicultural areas, as visitors are drawn to the rich tapestry of cultures and traditions.</p><p><b>[5]</b> Living in a multicultural world teaches us that diversity is not something to fear but to celebrate. By embracing and learning from our differences, we can build stronger, more harmonious communities. While challenges exist, the benefits of multiculturalism far outweigh the difficulties, making it a vital component of a thriving modern society.</p>",
     "cau": [
      {
@@ -4001,7 +4001,7 @@ var HW_LIST = [
       ]
      },
      {
-      "q": "Which of the following best paraphrases the sentence in bold in paragraph 3? \"Education and dialogue are essential to resolving cultural misunderstandings.\"",
+      "q": "Which of the following best paraphrases the underlined sentence in paragraph 3? \"Education and dialogue are essential to resolving cultural misunderstandings.\"",
       "o": [
        "Education alone can eliminate cultural misunderstandings.",
        "Schools should focus on promoting one culture over others.",
@@ -4257,10 +4257,10 @@ var HW_LIST = [
    },
    {
     "ten": "Chuẩn bị Buổi 8 · Activity 3",
-    "hd": "Read the sentences and choose what the bolded pronoun refers to.",
+    "hd": "Read the sentences and choose what the bolded pronoun refers to (từ in đậm ghi ở cuối câu).",
     "cau": [
      {
-      "q": "Scientists have studied coral reefs for decades. They have found that rising sea temperatures cause coral bleaching.",
+      "q": "Scientists have studied coral reefs for decades. They have found that rising sea temperatures cause coral bleaching.\n→ Từ in đậm: \"They\"",
       "o": [
        "scientists",
        "coral reefs",
@@ -4273,7 +4273,7 @@ var HW_LIST = [
       ]
      },
      {
-      "q": "Plastic waste is a growing problem. It harms wildlife and pollutes beaches.",
+      "q": "Plastic waste is a growing problem. It harms wildlife and pollutes beaches.\n→ Từ in đậm: \"It\"",
       "o": [
        "plastic waste",
        "wildlife",
@@ -4286,7 +4286,7 @@ var HW_LIST = [
       ]
      },
      {
-      "q": "More than 190 countries have signed the Paris Agreement. This shows a global commitment to fighting climate change.",
+      "q": "More than 190 countries have signed the Paris Agreement. This shows a global commitment to fighting climate change.\n→ Từ in đậm: \"This\"",
       "o": [
        "the Paris Agreement",
        "the fact that many countries have signed the agreement",
@@ -4299,7 +4299,7 @@ var HW_LIST = [
       ]
      },
      {
-      "q": "Farmers use pesticides to protect their crops, but these can pollute nearby rivers.",
+      "q": "Farmers use pesticides to protect their crops, but these can pollute nearby rivers.\n→ Từ in đậm: \"these\"",
       "o": [
        "farmers",
        "crops",
@@ -4312,7 +4312,7 @@ var HW_LIST = [
       ]
      },
      {
-      "q": "Wind turbines produce electricity without burning fuel. Their main disadvantage is the noise they make.",
+      "q": "Wind turbines produce electricity without burning fuel. Their main disadvantage is the noise they make.\n→ Từ in đậm: \"Their\"",
       "o": [
        "wind turbines",
        "electricity",
@@ -4325,7 +4325,7 @@ var HW_LIST = [
       ]
      },
      {
-      "q": "Some factories dump waste into rivers, which kills fish and damages ecosystems.",
+      "q": "Some factories dump waste into rivers, which kills fish and damages ecosystems.\n→ Từ in đậm: \"which\"",
       "o": [
        "some factories",
        "dumping waste into rivers",
@@ -4338,7 +4338,7 @@ var HW_LIST = [
       ]
      },
      {
-      "q": "The air in big cities is often more polluted than that in rural areas.",
+      "q": "The air in big cities is often more polluted than that in rural areas.\n→ Từ in đậm: \"that\"",
       "o": [
        "big cities",
        "the air",
@@ -4351,7 +4351,7 @@ var HW_LIST = [
       ]
      },
      {
-      "q": "Recycling and composting reduce landfill waste. Both are easy to do at home.",
+      "q": "Recycling and composting reduce landfill waste. Both are easy to do at home.\n→ Từ in đậm: \"Both\"",
       "o": [
        "recycling and composting",
        "landfill waste",
@@ -4374,11 +4374,11 @@ var HW_LIST = [
   "phan": [
    {
     "ten": "Exercise 1 ⭐",
-    "hd": "Read the following passage and mark the letter A, B, C, or D to indicate the correct answer to each of the questions from 1 to 8.",
+    "hd": "Read the following passage and mark the letter A, B, C, or D to indicate the correct answer to each of the questions from 1 to 9.",
     "doan": "<p><b>[1]</b> <b>(I)</b> Climate change is one of the most pressing challenges of our time, affecting ecosystems, biodiversity, and human communities across the globe. <b>(II)</b> Scientists warn that unless greenhouse gas emissions are significantly reduced, the Earth's climate may experience irreversible damage. <b>(III)</b> The consequences of climate change are widespread, impacting weather patterns, agricultural productivity, and health conditions worldwide. <b>(IV)</b></p><p><b>[2]</b> One of the primary causes of climate change is the burning of fossil fuels, such as coal, oil, and gas, which releases large amounts of carbon dioxide (CO2) into the atmosphere. This gas traps heat, leading to a rise in global temperatures, a phenomenon known as global warming. Another major contributor is deforestation as trees play a critical role in absorbing CO2. When forests are destroyed, that CO2 is released, adding to the atmosphere's greenhouse effect.</p><p><b>[3]</b> The impacts of climate change are already evident in various forms. Rising sea levels are causing coastal erosion and increasing the frequency of flooding, which endangers millions living in low-lying areas. Additionally, extreme weather events like hurricanes, droughts, and heatwaves are becoming more common and severe. These events not only damage infrastructure but also pose serious risks to human health and food security.</p><p><b>[4]</b> <u>Addressing climate change requires a collaborative global response.</u> Many governments have joined international agreements, like the Paris Agreement, aiming to limit global temperature rise and reduce emissions. However, it is crucial for individuals and businesses to also play a part by reducing their carbon footprint through actions such as conserving energy, reducing waste, and supporting renewable energy sources.</p><p><i>(Adapted from Climate and Human Impact)</i></p>",
     "cau": [
      {
-      "q": "Where in paragraph 1 does the following sentence best fit? Rapid industrial-development and population growth have accelerated the accumulation of greenhouse gases.",
+      "q": "Where in paragraph 1 does the following sentence best fit? Rapid industrial development and population growth have accelerated the accumulation of greenhouse gases.",
       "o": [
        "(I)",
        "(II)",
@@ -4528,7 +4528,7 @@ var HW_LIST = [
    {
     "ten": "Exercise 2 ⭐⭐",
     "hd": "Read the following passage and mark the letter A, B, C, or D to indicate the correct answer to each of the questions from 1 to 9.",
-    "doan": "<p><b>[1]</b> The rapid development of industry has been a driving force behind economic growth worldwide, providing employment and improving living standards. <b>[I]</b>. From manufacturing to energy production, industries contribute significantly to modern society's infrastructure. <b>[II]</b>. Industrial activities release large amounts of greenhouse gases and pollutants, contaminate water sources, and contribute to deforestation. <b>[III]</b>. The damage inflicted by industry is now a major concern for scientists and policymakers alike, as it endangers ecosystems and public health. <b>[IV]</b>.</p><p><b>[2]</b> One of the most pressing issues linked to industrial growth is air pollution. Factories and power plants release vast quantities of carbon dioxide, sulfur dioxide, and other harmful emissions into the atmosphere, fueling climate change and contributing to respiratory diseases in humans. Water pollution is equally severe, with toxic industrial waste often dumped into rivers and oceans, damaging marine life and contaminating water supplies. Furthermore, the heavy reliance on non-renewable resources, such as coal and oil, is taking a toll on natural resources, intensifying environmental degradation. Combined, these factors underscore the urgent need to address the environmental repercussions of industrial activities.</p><p><b>[3]</b> To mitigate these effects, industries must adopt sustainable practices that reduce their environmental impact. One effective approach is the transition to clean energy sources, such as solar and wind, which produce minimal emissions compared to fossil fuels. Another solution is the implementation of stricter waste management practices to prevent hazardous materials from contaminating water bodies. Additionally, investing in technology that improves energy efficiency in manufacturing processes can significantly reduce pollution. Governments can also enforce regulations that limit emissions and incentivize companies to adopt green practices, further promoting sustainable industrial development.</p><p><b>[4]</b> <u>While these changes require substantial investment and collective effort, they are essential for the long-term health of our planet.</u> By committing to sustainable practices, industries can balance growth with environmental responsibility, creating a future where both the economy and the natural world can thrive.</p>",
+    "doan": "<p><b>[1]</b> The rapid development of industry has been a driving force behind economic growth worldwide, providing employment and improving living standards. <b>[I]</b> From manufacturing to energy production, industries contribute significantly to modern society's infrastructure. <b>[II]</b> Industrial activities release large amounts of greenhouse gases and pollutants, contaminate water sources, and contribute to deforestation. <b>[III]</b> The damage inflicted by industry is now a major concern for scientists and policymakers alike, as it endangers ecosystems and public health. <b>[IV]</b></p><p><b>[2]</b> One of the most pressing issues linked to industrial growth is air pollution. Factories and power plants release vast quantities of carbon dioxide, sulfur dioxide, and other harmful emissions into the atmosphere, fueling climate change and contributing to respiratory diseases in humans. Water pollution is equally severe, with toxic industrial waste often dumped into rivers and oceans, damaging marine life and contaminating water supplies. Furthermore, the heavy reliance on non-renewable resources, such as coal and oil, is taking a toll on natural resources, intensifying environmental degradation. Combined, these factors underscore the urgent need to address the environmental repercussions of industrial activities.</p><p><b>[3]</b> To mitigate these effects, industries must adopt sustainable practices that reduce their environmental impact. One effective approach is the transition to clean energy sources, such as solar and wind, which produce minimal emissions compared to fossil fuels. Another solution is the implementation of stricter waste management practices to prevent hazardous materials from contaminating water bodies. Additionally, investing in technology that improves energy efficiency in manufacturing processes can significantly reduce pollution. Governments can also enforce regulations that limit emissions and incentivize companies to adopt green practices, further promoting sustainable industrial development.</p><p><b>[4]</b> <u>While these changes require substantial investment and collective effort, they are essential for the long-term health of our planet.</u> By committing to sustainable practices, industries can balance growth with environmental responsibility, creating a future where both the economy and the natural world can thrive.</p>",
     "cau": [
      {
       "q": "Where in paragraph 1 does the following sentence best fit? However, this progress has come at a high cost to the environment.",
@@ -4649,7 +4649,7 @@ var HW_LIST = [
        "Not until these changes are implemented will the long-term health of our planet be achieved in spite of the high cost and individual effort.",
        "Were these changes to be implemented for the long-term health of our planet, they would demand much investment or combined effort.",
        "These changes are important for the long-term health of our planet despite demanding significant investment and combined efforts.",
-       "Because these changes are costly and require combined efforts, they are not vital for the long- term health of our planet."
+       "Because these changes are costly and require combined efforts, they are not vital for the long-term health of our planet."
       ],
       "a": "C",
       "g": [
@@ -4680,7 +4680,7 @@ var HW_LIST = [
    },
    {
     "ten": "Exercise 3 ⭐⭐⭐",
-    "hd": "Read the following passage about ethnic identity and mark the letter A, B, C, or D to indicate the correct answer to each of the questions from 1 to 9.",
+    "hd": "Read the following passage about climate change and mark the letter A, B, C, or D to indicate the correct answer to each of the questions from 1 to 9.",
     "doan": "<p><b>[1]</b> Experts in climatology and other scientists are becoming extremely concerned about the changes to our climate which are taking place.</p><p><b>[2]</b> Admittedly, climate changes have occurred on our planet before. For example, there have been several ice ages or glacial periods. These climatic changes, however, were a far cry from the modern ones in that they occurred gradually and, as far as we know, naturally. The changes currently being monitored are said to be the result not of natural causes, but of human activity. Furthermore, the rate of change is becoming alarmingly rapid.</p><p><b>[3]</b> <u>The major problem is that the planet appears to be warming up, which is causing widespread concern.</u> According to some experts, this warming process, known as global warming, is occurring at a rate unprecedented in the last 10,000 years. The implications for the planet are very serious. Rising global temperatures could give rise to such ecological disasters as extremely high increases in the incidence of floods, droughts and storms. These in turn could have a harmful effect on agriculture.</p><p><b>[4]</b> It is thought that this unusual warming of the Earth has been caused by so-called greenhouse gases, such as carbon dioxide, being emitted into the atmosphere by car engines and modern industrial processes, for example. Such gases not only add to the pollution of the atmosphere, but they also create a greenhouse effect, by which the heat of the sun is trapped. This leads to the warming up of the planet.</p><p><b>[5]</b> <b>(I)</b> Politicians are also concerned about climate change. <b>(II)</b> These summits are attended by representatives from around 180 of the world's industrialized countries. <b>(III)</b> Of these summits, the most important took place in Kyoto in Japan in 1997. <b>(IV)</b> There it was agreed that the most industrialized countries would try to reduce the volume of greenhouse gas emissions and were given targets for this reduction of emissions.</p><p><b>[6]</b> It was also suggested that more forests should be planted to create so-called sinks to absorb greenhouse gases. At least part of the problem of rapid climate change has been caused by too drastic deforestation. Sadly, the targets are not being met. Even more sadly, global warnings about climate changes are often still being regarded as scaremongering.</p><p><i>(Adapted from Read and Understand 2)</i></p>",
     "cau": [
      {
@@ -4832,7 +4832,7 @@ var HW_LIST = [
    },
    {
     "ten": "Chuẩn bị Buổi 9 · Activity 1",
-    "hd": "Choose the word/phrase OPPOSITE in meaning to the underlined word.",
+    "hd": "Choose the word/phrase OPPOSITE in meaning to the word in CAPITALS.",
     "cau": [
      {
       "q": "In many dry regions, water SCARCITY represents a major threat to agricultural development.",
@@ -4939,7 +4939,7 @@ var HW_LIST = [
       ]
      },
      {
-      "q": "Green washing occurs when a company spends more time and money marketing itself as environmentally friendly than on actually minimizing its environmental impact. This misleading practice makes it difficult for consumers to identify truly sustainable brands. What does the writer imply about green washing?",
+      "q": "Greenwashing occurs when a company spends more time and money marketing itself as environmentally friendly than on actually minimizing its environmental impact. This misleading practice makes it difficult for consumers to identify truly sustainable brands. What does the writer imply about greenwashing?",
       "o": [
        "It is an effective way to protect the environment.",
        "It helps consumers easily find sustainable brands.",
@@ -4949,11 +4949,11 @@ var HW_LIST = [
       "a": "C",
       "g": [
        "S: \"This misleading practice…\"",
-       "P: tác giả gọi green washing là chiêu trò gây hiểu lầm. Chốt C."
+       "P: tác giả gọi greenwashing là chiêu trò gây hiểu lầm. Chốt C."
       ]
      },
      {
-      "q": "A circular economy aims to eliminate waste by keeping products in use. Unlike the traditional \"take- make-waste\" model, this system focuses on repairing, reusing, and recycling materials to minimize resource depletion. According to the passage, what is the main focus of a circular economy?",
+      "q": "A circular economy aims to eliminate waste by keeping products in use. Unlike the traditional \"take-make-waste\" model, this system focuses on repairing, reusing, and recycling materials to minimize resource depletion. According to the passage, what is the main focus of a circular economy?",
       "o": [
        "Repairing, reusing, and recycling materials.",
        "Expanding landfills to store more waste.",
@@ -5143,7 +5143,7 @@ var HW_LIST = [
       ]
      },
      {
-      "q": "The phrase minimizes reliance on in paragraph 2 could be best replaced by",
+      "q": "The phrase \"minimizes reliance on\" in paragraph 2 could be best replaced by",
       "o": [
        "reduces dependence on",
        "completely eliminates",
@@ -5194,7 +5194,7 @@ var HW_LIST = [
       "q": "Which of the following best summarises paragraph 4?",
       "o": [
        "Green living involves small steps, such as using public transportation and switching to reusable items, to help conserve resources.",
-       "The main focus of green living is to increase individual energy consumption by switching to energy- efficient products.",
+       "The main focus of green living is to increase individual energy consumption by switching to energy-efficient products.",
        "Green living requires individuals to only use eco-friendly items, such as reusable shopping bags.",
        "The main goal of green living is to decrease pollution and the use of natural resources by making environmentally conscious choices."
       ],
@@ -5208,7 +5208,7 @@ var HW_LIST = [
       ]
      },
      {
-      "q": "The word substantial in paragraph 1 is OPPOSITE in meaning to",
+      "q": "The word \"substantial\" in paragraph 1 is OPPOSITE in meaning to",
       "o": [
        "insignificant",
        "essential",
@@ -5313,7 +5313,7 @@ var HW_LIST = [
       ]
      },
      {
-      "q": "The phrase dependency on in paragraph I could be best replaced by",
+      "q": "The phrase \"dependency on\" in paragraph 1 could be best replaced by",
       "o": [
        "agreement on",
        "disregard for",
@@ -5329,7 +5329,7 @@ var HW_LIST = [
       ]
      },
      {
-      "q": "The word It in paragraph 2 refers to",
+      "q": "The word \"It\" in paragraph 2 refers to",
       "o": [
        "promoting fair labor practices",
        "a solution to social concerns",
@@ -5554,7 +5554,7 @@ var HW_LIST = [
        "Not until piecemeal interventions are abandoned can the sector adopt a holistic approach to career development.",
        "A holistic approach is necessary to ensure that piecemeal interventions do not threaten long-term success.",
        "Only by focusing on separate, individual interventions can the whole-career disconnect be properly addressed.",
-       "Resolving the misalignment requires comprehensive, lifelong strategies instead of fragmented, small- scale efforts."
+       "Resolving the misalignment requires comprehensive, lifelong strategies instead of fragmented, small-scale efforts."
       ],
       "a": "D",
       "g": [

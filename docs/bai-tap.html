@@ -4,15 +4,15 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="color-scheme" content="light only">
 <meta name="robots" content="noindex,nofollow">
 <title>Bài tập về nhà · Lớp MIX THPT</title>
-<link rel="stylesheet" href="style.css?v=10"><link rel="icon" type="image/png" href="icons/fav-64.png">
-<script src="lich.js?v=10"></script><script src="gate.js?v=2"></script><script src="bai-tap-data.js?v=6"></script><script src="forms.js?v=3"></script>
+<link rel="stylesheet" href="style.css?v=11"><link rel="icon" type="image/png" href="icons/fav-64.png">
+<script src="lich.js?v=11"></script><script src="gate.js?v=3"></script><script src="bai-tap-data.js?v=7"></script><script src="forms.js?v=4"></script>
 </head><body data-nav="bt">
 <header class="top"><a href="./">Lớp MIX THPT · Bài tập về nhà</a></header>
 <main id="app"><p class="sub">Đang tải…</p></main>
 <script>
 (function () {
   'use strict';
-  var app = document.getElementById('app'), P = 'mt.mixhw.', L = ['A', 'B', 'C', 'D', 'E'];
+  var app = document.getElementById('app'), P = 'mt.mixhw.', L = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H'];
   function J(k, d) { try { var v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } }
   function S(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -65,6 +65,7 @@
       fd.append('pageHistory', FM.pg);
       return fetch('https://docs.google.com/forms/d/' + FM.id + '/formResponse', { method: 'POST', mode: 'no-cors', body: fd }).then(function () { S(TT, { at: new Date().toISOString() }); });
     }
+    Object.keys(st).forEach(function (k) { if (L.indexOf(st[k]) < 0) delete st[k]; }); // lựa chọn hỏng lưu từ bản cũ (câu có phương án F)
     var nq = 0; hw.phan.forEach(function (p) { nq += p.cau.length; });
     var h = '<p class="sub"><a href="./bai-tap.html">← Tất cả bài tập</a> · <a href="' + l.tom + '">📘 Xem lại tóm tắt</a></p>' +
       '<div class="hw-head"><span class="kick">Buổi ' + hw.buoi + ' · ' + (hw.kick || 'Bài tập về nhà') + '</span><h1>' + esc(hw.tieuDe.replace(/^Buổi \d+ · /, '')) + '</h1>' +

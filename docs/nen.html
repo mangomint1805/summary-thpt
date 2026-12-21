@@ -28,7 +28,7 @@ h1{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:clamp(30px,5vw
 .btn:hover{background:#94590f}.btn.alt{background:var(--card);color:var(--brand-ink);border-color:var(--line2)}.btn.alt:hover{border-color:var(--brand)}
 .btn:focus-visible,.lesson:focus-visible,.chips button:focus-visible{outline:3px solid #f2c879;outline-offset:2px}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:22px 0 4px}
-.chips button{font:600 13.5px/1 'IBM Plex Sans',sans-serif;border:1px solid var(--line2);background:var(--card);color:var(--dim);border-radius:999px;padding:8px 13px;cursor:pointer}
+.chips button{font:600 13.5px/1 'IBM Plex Sans',sans-serif;border:1px solid var(--line2);background:var(--card);color:var(--dim);border-radius:999px;padding:8px 13px;min-height:40px;cursor:pointer}
 .chips button[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff}
 .grp{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:23px;margin:26px 0 10px;display:flex;align-items:baseline;gap:10px}.grp small{font:500 13px 'IBM Plex Sans',sans-serif;color:var(--dim)}
 .list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
@@ -97,7 +97,7 @@ html[data-theme=dark] .opts button.right{background:var(--ok-soft)!important}htm
 html[data-theme=dark] .ex,html[data-theme=dark] .exp{background:var(--panel2)!important}
 @media (max-width:620px){.boxes{grid-template-columns:1fr}.sec,.quiz{padding:4px 15px 12px}.progress{flex-wrap:wrap}.progress .btn{width:100%;justify-content:center}}
 </style>
-<script src="gate.js?v=2"></script>
+<script src="gate.js?v=3"></script>
 </head>
 <body data-nav="nen">
 <div class="wrap" id="app"></div>

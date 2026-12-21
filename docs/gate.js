@@ -59,7 +59,10 @@
     };
   }
   function lock() { locked = true; root.classList.add('sn-auth'); if (document.body) draw(); else document.addEventListener('DOMContentLoaded', draw); }
-  function unlock() { locked = false; root.classList.remove('sn-auth'); if (box) { box.remove(); box = null; } }
+  function unlock() {
+    var was = locked; locked = false; root.classList.remove('sn-auth'); if (box) { box.remove(); box = null; }
+    if (was) window.dispatchEvent(new Event('resize')); // trang vừa hiện ra: đo lại thanh Nộp bài để không bị thanh dưới che
+  }
   function fail() {
     if (!locked) return; draw();
     var acc = box && box.querySelector('.mp-acc'); if (!acc) return;
