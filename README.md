@@ -23,8 +23,8 @@ Web ôn bài cho lớp **MIX THPT offline** (High School Fighter, Phan Văn Tr�
 | 6 | CN 20/12/2026 | Reference Questions · Back-trace | ✅ đủ · Exam Practice Test 1 (chưa có đề) |
 | 7 | T7 26/12/2026 | Paraphrase · Breakdown – Match | ⏳ |
 | 8 | CN 27/12/2026 | Sentence Insertion · Cohesion Link | ⏳ · Exam Practice Test 2 |
-| 9 | T7 02/01/2027 | Inference · Logic Deduction | ⏳ |
-| 10 | CN 03/01/2027 | Kiểm tra cuối khóa | — |
+| 9 | T7 09/01/2027 (dự kiến) | Inference · Logic Deduction | ⏳ |
+| 10 | CN 10/01/2027 (dự kiến) | Kiểm tra cuối khóa | — |
 
 ## Sổ tay kỹ thuật
 

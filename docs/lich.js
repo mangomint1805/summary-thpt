@@ -22,9 +22,9 @@ var MIX_LESSONS = [
     tom: 'bai/buoi-7-breakdown-match.html', chua: 'bai/buoi-7-chua-bai.html', hw: 'b7' },
   { buoi: 8, sach: [85, 100], vo: [63, 73], ngay: '2026-12-27', gio: '14h30', ten: 'Sentence Insertion', mo_ta: 'Chèn câu vào đoạn văn · kỹ thuật Cohesion Link · chủ đề Môi trường',
     tom: 'bai/buoi-8-cohesion-link.html', chua: 'bai/buoi-8-chua-bai.html', hw: 'b8', test: ['Exam Practice Test 3', 'thuc-chien.html?t=3'] },
-  { buoi: 9, sach: [101, 117], vo: [74, 83], ngay: '2027-01-02', gio: '14h30', ten: 'Inference Questions', mo_ta: 'Câu hỏi suy luận · kỹ thuật Logic Deduction · chủ đề Phát triển bền vững',
+  { buoi: 9, sach: [101, 117], vo: [74, 83], ngay: '2027-01-09', gio: '14h30', ten: 'Inference Questions', mo_ta: 'Câu hỏi suy luận · kỹ thuật Logic Deduction · chủ đề Phát triển bền vững · nghỉ Tết Dương lịch 01–03/01, ngày học dự kiến',
     tom: 'bai/buoi-9-logic-deduction.html', chua: 'bai/buoi-9-chua-bai.html', hw: 'b9' },
-  { buoi: 10, ngay: '2027-01-03', gio: '14h30', ten: 'Kiểm tra cuối khóa', mo_ta: 'Bài thi đánh giá năng lực theo format đề thi tốt nghiệp THPT', thi: true }
+  { buoi: 10, ngay: '2027-01-10', gio: '14h30', ten: 'Kiểm tra cuối khóa', mo_ta: 'Bài thi đánh giá năng lực theo format đề thi tốt nghiệp THPT · ngày thi dự kiến', thi: true }
 ];
 var MIX = (function () {
   var gv = false;
