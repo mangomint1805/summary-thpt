@@ -58,7 +58,7 @@
   }
 
   // Đề mở theo buổi học (giờ mở lấy trong lich.js). Em nào đã nộp trước khi khóa thì vẫn xem lại được bài của mình.
-  var MO = { t3: 8 };
+  var MO = {};
   function khoa(T) { var l = MO[T.key] && window.MIX && MIX.byBuoi(MO[T.key]); return l && !MIX.isOpen(l) && !J(P + T.key + '.sent', null) ? l : null; }
 
   function render() {
