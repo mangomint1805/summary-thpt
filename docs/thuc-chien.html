@@ -15,7 +15,7 @@
 .passage .ins{font-style:italic;color:var(--dim)}
 .passage .tt{text-align:center;font-weight:700}
 </style>
-<style>mark.tu{background:#ffe58a;color:inherit;font-weight:700;padding:0 .18em;border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}</style>
+<style>mark.hltu{display:inline!important;background:#ffe58a;color:inherit;font-weight:700;padding:0 .18em;border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}</style>
 </head><body data-nav="bt">
 <header class="top"><a href="./">Lớp MIX THPT · Thực chiến THPT</a></header>
 <main id="app"><p class="sub">Đang tải…</p></main>
@@ -32,7 +32,7 @@
 
   /* tách đề thành các phần: {ten, hd, doan(html), cau:[{n, q, o}]} */
   var TU = /((?:word|phrase)\s+[“"‘'])([^”"’']+)([”"’'])(?:\s+in\s+(?:paragraph\s+(\d+)|the last paragraph))?/i;
-  function hl(s) { return '<mark class="tu">' + s + '</mark>'; }
+  function hl(s) { return '<mark class="hltu">' + s + '</mark>'; }
   function stem(q) { var m = q.match(TU); if (!m) return esc(q); var i = m.index + m[1].length; return esc(q.slice(0, i)) + hl(esc(m[2])) + esc(q.slice(i + m[2].length)); }
   // tô từ trong đúng đoạn đề hỏi (chỉ lần xuất hiện đầu tiên, khớp nguyên từ)
   function toTu(h, w) { var r = new RegExp('(^|[^A-Za-z])(' + esc(w).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')(?![A-Za-z])'); return h.replace(r, function (m, a, b) { return a + hl(b); }); }
